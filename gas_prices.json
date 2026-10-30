@@ -1,15 +1,24 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-10-30T05:00:05.114362",
-  "last_updated_human": "Friday, October 30, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-10-30T15:15:16.778210",
+  "last_updated_human": "Friday, October 30, 2026 - 03:15 PM",
   "date_header": "Friday, Oct 30, 2026",
   "cheapest_station": {
-    "name": "AAFES Express",
-    "loc": "Main Post (Ft. Leavenworth)",
-    "price": 3.8
+    "name": "Murphy USA (Walmart)",
+    "loc": "10th Ave / Eisenhower (Leavenworth)",
+    "price": 3.79
   },
-  "max_tank_savings": 1.65,
+  "max_tank_savings": 1.8,
   "stations": [
+    {
+      "id": "186732",
+      "name": "Murphy USA (Walmart)",
+      "loc": "10th Ave / Eisenhower (Leavenworth)",
+      "address": "1050 Eisenhower Road (Leavenworth)",
+      "price": 3.79,
+      "updated": "2026-10-30T19:31:36.319Z",
+      "is_estimate": false
+    },
     {
       "id": "96594",
       "name": "AAFES Express",
@@ -24,17 +33,8 @@
       "name": "Sunoco",
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
-      "price": 3.82,
-      "updated": "2026-10-29T20:43:19.880Z",
-      "is_estimate": false
-    },
-    {
-      "id": "186732",
-      "name": "Murphy USA (Walmart)",
-      "loc": "10th Ave / Eisenhower (Leavenworth)",
-      "address": "1050 Eisenhower Road (Leavenworth)",
-      "price": 3.82,
-      "updated": "2026-10-30T09:01:37.927Z",
+      "price": 3.83,
+      "updated": "2026-10-30T12:14:25.926Z",
       "is_estimate": false
     },
     {
@@ -61,7 +61,7 @@
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.86,
-      "updated": "2026-10-30T08:47:07.381Z",
+      "updated": "2026-10-30T18:46:04.017Z",
       "is_estimate": false
     },
     {
@@ -70,7 +70,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.86,
-      "updated": "2026-10-30T08:46:21.536Z",
+      "updated": "2026-10-30T18:45:47.056Z",
       "is_estimate": false
     },
     {
@@ -88,7 +88,7 @@
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.87,
-      "updated": "2026-10-29T22:24:28.332Z",
+      "updated": "2026-10-30T10:16:56.715Z",
       "is_estimate": false
     },
     {
@@ -106,7 +106,7 @@
       "loc": "109 4H Rd (Lansing)",
       "address": "109 4H Rd (Lansing)",
       "price": 3.89,
-      "updated": "2026-10-29T14:46:56.401Z",
+      "updated": "2026-10-30T11:08:32.360Z",
       "is_estimate": false
     },
     {
