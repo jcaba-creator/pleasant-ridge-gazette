@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Falcon Horizon · Cockpit Control & Mission Telemetry</title>
+  
+  <!-- Prevent search engine indexing -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Google Fonts: Cormorant Garamond, JetBrains Mono, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            moss: {
+              50: '#F4F7F4',
+              100: '#E6EDE7',
+              600: '#3D6B4F',
+              700: '#2D523C',
+              800: '#213E2D',
+              900: '#172C20',
+            },
+            parchment: {
+              50: '#FDFBF7',
+              100: '#F7F4EC',
+              200: '#EFE9DC',
+              300: '#DFD5C0',
+              border: '#E2D9C8',
+            },
+            amberbrass: {
+              DEFAULT: '#B88636',
+              light: '#FAF3E8',
+              border: '#E8D5B5',
+              dark: '#8C6018',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(230, 237, 231, 0.6) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(247, 244, 236, 0.7) 0px, transparent 50%);
+      color: #212D24;
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+    }
+
+    .cockpit-card {
+      background: #FFFFFF;
+      border: 1px solid #E2D9C8;
+      box-shadow: 0 4px 16px -2px rgba(45, 82, 60, 0.05), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .selected-hotel-card {
+      border-color: #2D523C !important;
+      background: #F4F8F5 !important;
+      box-shadow: 0 0 0 2px #2D523C, 0 8px 24px -2px rgba(45, 82, 60, 0.16) !important;
+      transform: translateY(-2px);
+    }
+
+    /* Range slider custom styling */
+    input[type=range] {
+      -webkit-appearance: none;
+      background: transparent;
+    }
+    input[type=range]:focus {
+      outline: none;
+    }
+    input[type=range]::-webkit-slider-runnable-track {
+      width: 100%;
+      height: 10px;
+      cursor: pointer;
+      background: #E2D9C8;
+      border-radius: 9999px;
+      border: 1px solid #D5C9B3;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      height: 24px;
+      width: 24px;
+      border-radius: 50%;
+      background: #2D523C;
+      cursor: pointer;
+      -webkit-appearance: none;
+      margin-top: -7px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+      border: 2px solid #FFFFFF;
+      transition: transform 0.1s;
+    }
+    input[type=range]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    /* Collapsible summary arrow */
+    details summary {
+      cursor: pointer;
+      list-style: none;
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased pb-24 selection:bg-moss-100 selection:text-moss-900">
+
+  <!-- COCKPIT CONTROL HEADER -->
+  <header class="border-b border-[#E2D9C8] bg-white/95 sticky top-0 z-40 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center space-x-3">
+        <span class="w-9 h-9 rounded-full bg-moss-50 border border-moss-200 text-moss-700 flex items-center justify-center font-bold text-sm shadow-xs">
+          <i class="fa-solid fa-sliders"></i>
+        </span>
+        <div>
+          <span class="text-[10px] font-mono tracking-widest text-amberbrass-dark uppercase font-bold block flex items-center gap-1">
+            <span>✦</span> MISSION SPEC: COCKPIT UPFRONT, TELEMETRY IN THE BACK
+          </span>
+          <h1 class="text-base sm:text-lg font-serif font-bold text-moss-900 tracking-tight leading-none">
+            Falcon Horizon · Operational Decision Engine
+          </h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 font-mono text-xs">
+        <span class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold flex items-center gap-1.5 shadow-2xs">
+          <span class="w-2 h-2 rounded-full bg-emerald-600 animate-ping"></span>
+          DROPZONE: NOAH'S ARK (06MO)
+        </span>
+        <span class="hidden sm:inline-block px-3 py-1 rounded-full bg-amberbrass-light border border-amberbrass-border text-amberbrass-dark font-semibold">
+          SUNSET: 16:58 CST
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- 1. MULTI-SELECT BINARY FILTER STRIP -->
+    <section class="flex flex-wrap items-center gap-2 pt-1">
+      <span class="text-xs font-mono font-bold uppercase text-[#6B7971] mr-1 flex items-center gap-1">
+        <i class="fa-solid fa-filter text-amberbrass"></i> Filters:
+      </span>
+      <button id="filter-hottub" onclick="toggleFilter('hottub')" class="px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all border flex items-center gap-1.5 bg-moss-700 text-white border-moss-800 shadow-xs">
+        <span>♨️</span> Hydro-Recovery (Indoor Hot Tub Required)
+      </button>
+      <button id="filter-subsidized" onclick="toggleFilter('subsidized')" class="px-3.5 py-1.5 rounded-full text-xs font-mono font-semibold transition-all border flex items-center gap-1.5 bg-white hover:bg-moss-50 text-[#3C4A42] border-[#D5C9B3]">
+        <span>🍲</span> Zero-Friction Dining (Included Dinner + Drinks)
+      </button>
+      <button id="filter-antigridlock" onclick="toggleFilter('antigridlock')" class="px-3.5 py-1.5 rounded-full text-xs font-mono font-semibold transition-all border flex items-center gap-1.5 bg-white hover:bg-moss-50 text-[#3C4A42] border-[#D5C9B3]">
+        <span>🛡️</span> Anti-Gridlock Corridor (Avoid I-29 Terminal Flow)
+      </button>
+      <button id="filter-sub20" onclick="toggleFilter('sub20')" class="px-3.5 py-1.5 rounded-full text-xs font-mono font-semibold transition-all border flex items-center gap-1.5 bg-white hover:bg-moss-50 text-[#3C4A42] border-[#D5C9B3]">
+        <span>🚗</span> Sub-20 Min Transit to Drop Zone
+      </button>
+    </section>
+
+    <!-- 2. TOP-LEVEL LEVERS (THE COCKPIT) -->
+    <section class="cockpit-card rounded-2xl p-5 sm:p-6 space-y-5 bg-gradient-to-br from-white to-[#FBF9F5]">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- LEVER A: TARGET CHECK-IN WINDOW -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <label for="input-time" class="text-xs font-mono font-bold uppercase tracking-wider text-moss-900 flex items-center gap-1.5">
+              <i class="fa-regular fa-clock text-amberbrass"></i> Primary Lever: Target Check-In (Wed, Nov 25)
+            </label>
+            <span id="display-time" class="text-base font-mono font-extrabold text-moss-800 bg-moss-50 px-2.5 py-0.5 rounded-lg border border-moss-200">
+              16:30 (4:30 PM)
+            </span>
+          </div>
+
+          <input 
+            type="range" 
+            id="input-time" 
+            min="14.0" 
+            max="20.0" 
+            step="0.5" 
+            value="16.5" 
+            class="w-full"
+            oninput="handleLeverChange()"
+          >
+
+          <div class="flex justify-between text-[11px] font-mono text-[#78887F]">
+            <span>14:00 (2 PM Early)</span>
+            <span class="text-amber-700 font-bold">16:58 Sunset</span>
+            <span class="text-rose-700 font-bold">17:30 Kickback</span>
+            <span>20:00 (8 PM Late)</span>
+          </div>
+
+          <!-- TIME DERIVATIVES STATUS BADGES -->
+          <div class="grid grid-cols-2 gap-2 pt-1 text-xs font-mono">
+            <div id="badge-traffic" class="p-2 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 leading-tight">
+              <span class="font-bold block text-[10px] uppercase text-amber-700">Traffic Congestion:</span>
+              <span id="text-traffic">+20 min Peak I-29 Terminal Crush</span>
+            </div>
+            <div id="badge-daylight" class="p-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 leading-tight">
+              <span class="font-bold block text-[10px] uppercase text-emerald-700">Daylight Delta:</span>
+              <span id="text-daylight">+28 min daylight remaining</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- LEVER B: EVENING DINING PLAN -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <label class="text-xs font-mono font-bold uppercase tracking-wider text-moss-900 flex items-center gap-1.5">
+              <i class="fa-solid fa-utensils text-amberbrass"></i> Secondary Lever: Evening Dining Plan
+            </label>
+            <span id="display-dining-val" class="text-xs font-mono font-bold text-moss-700">
+              $0 Out-of-Pocket
+            </span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 p-1.5 rounded-xl bg-[#F4EFE6] border border-[#DDD3C0]">
+            <label class="cursor-pointer">
+              <input type="radio" name="dining_plan" value="subsidized" checked onchange="handleLeverChange()" class="peer sr-only">
+              <div class="py-2.5 px-2 rounded-lg text-center font-mono text-xs font-semibold peer-checked:bg-moss-700 peer-checked:text-white peer-checked:shadow-xs transition-all text-[#4A574F]">
+                Included ($0)
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="dining_plan" value="casual" onchange="handleLeverChange()" class="peer sr-only">
+              <div class="py-2.5 px-2 rounded-lg text-center font-mono text-xs font-semibold peer-checked:bg-moss-700 peer-checked:text-white peer-checked:shadow-xs transition-all text-[#4A574F]">
+                Casual (+$55)
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="dining_plan" value="upscale" onchange="handleLeverChange()" class="peer sr-only">
+              <div class="py-2.5 px-2 rounded-lg text-center font-mono text-xs font-semibold peer-checked:bg-moss-700 peer-checked:text-white peer-checked:shadow-xs transition-all text-[#4A574F]">
+                Fine Dining (+$140)
+              </div>
+            </label>
+          </div>
+
+          <div class="p-2.5 rounded-xl bg-white border border-[#E2D9C8] text-xs font-mono text-[#526357] leading-relaxed">
+            <span class="font-bold text-moss-900" id="dining-desc-title">Drury 5:30 Kickback® Capture:</span>
+            <span id="dining-desc-body">100% Captured ($60 Value). Hot buffet & 3 complimentary adult drinks.</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. REAL-TIME VIEWPORT TELEMETRY SCORECARDS -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="cockpit-card rounded-2xl p-5 border-l-4 border-l-moss-700 space-y-1">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#6B7971] block font-bold">Total Outlay Delta</span>
+        <div class="text-3xl font-mono font-extrabold text-moss-900" id="card-total-outlay">$151.99</div>
+        <span class="text-xs font-mono text-[#526357] block" id="card-outlay-subtitle">Lodging + Meals + RT Fuel (06MO)</span>
+      </div>
+
+      <div class="cockpit-card rounded-2xl p-5 border-l-4 border-l-amberbrass space-y-1">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#6B7971] block font-bold">Transit Exposure (To 06MO)</span>
+        <div class="text-3xl font-mono font-extrabold text-moss-900" id="card-transit-time">38 min / 12 mi</div>
+        <span class="text-xs font-mono text-[#526357] block" id="card-transit-subtitle">(18m base + 20m peak rush)</span>
+      </div>
+
+      <div class="cockpit-card rounded-2xl p-5 border-l-4 border-l-emerald-600 space-y-1">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#6B7971] block font-bold">Facility Hydro Status</span>
+        <div class="text-2xl sm:text-3xl font-mono font-extrabold text-emerald-700" id="card-facility-status">HOT TUB: YES</div>
+        <span class="text-xs font-mono text-[#526357] block" id="card-facility-desc">Active Indoor 104° Whirlpool</span>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE HORIZONTAL TIMELINE (GANTT BRACKET) -->
+    <section class="cockpit-card rounded-2xl p-5 sm:p-6 space-y-3">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xs font-mono font-bold uppercase tracking-wider text-moss-900 flex items-center gap-2">
+          <i class="fa-solid fa-chart-gantt text-moss-700"></i> Thanksgiving Eve Operational Gantt Bracket (14:00 – 22:00)
+        </h3>
+        <span class="text-[11px] font-mono text-[#78887F]">Synchronized with Active Levers</span>
+      </div>
+
+      <!-- SVG RESPONSIVE GANTT TIMELINE -->
+      <div class="relative w-full h-24 select-none">
+        <svg id="timeline-svg" class="w-full h-full" viewBox="0 0 800 90" preserveAspectRatio="none">
+          <defs>
+            <!-- Red Hatched Pattern for Traffic -->
+            <pattern id="trafficPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="0" y2="10" stroke="#FCA5A5" stroke-width="3" />
+            </pattern>
+          </defs>
+
+          <!-- Timeline Background Track -->
+          <rect x="0" y="24" width="800" height="28" rx="6" fill="#EDE6D8" />
+
+          <!-- Traffic Hatch Band (15:30 - 18:30: 150 to 450) -->
+          <rect x="150" y="24" width="300" height="28" fill="url(#trafficPattern)" stroke="#F87171" stroke-width="1" />
+          <text x="300" y="42" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#991B1B" text-anchor="middle">PEAK I-29 TRAFFIC (15:30 - 18:30)</text>
+
+          <!-- Drury Kickback Window (17:30 - 19:00: 350 to 500) -->
+          <rect id="svg-kickback-bar" x="350" y="26" width="150" height="24" rx="4" fill="#34D399" fill-opacity="0.85" stroke="#059669" stroke-width="1.5" />
+          <text id="svg-kickback-text" x="425" y="42" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#064E3B" text-anchor="middle">KICKBACK (17:30-19:00)</text>
+
+          <!-- Sunset Tick (16:58: 297px) -->
+          <line x1="297" y1="12" x2="297" y2="62" stroke="#D97706" stroke-width="2.5" stroke-dasharray="3 2" />
+          <polygon points="297,12 292,4 302,4" fill="#D97706" />
+          <text x="297" y="74" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#B45309" text-anchor="middle">SUNSET 16:58</text>
+
+          <!-- Hour Markers & Labels -->
+          <text x="10" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#6B7971">14:00</text>
+          <text x="200" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#6B7971">16:00</text>
+          <text x="400" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#6B7971">18:00</text>
+          <text x="600" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#6B7971">20:00</text>
+          <text x="770" y="18" font-family="JetBrains Mono, monospace" font-size="10" fill="#6B7971">22:00</text>
+
+          <!-- Interactive Slider Cursor Marker -->
+          <g id="svg-cursor-group" transform="translate(250, 0)">
+            <line x1="0" y1="8" x2="0" y2="60" stroke="#2D523C" stroke-width="3" />
+            <circle cx="0" cy="24" r="7" fill="#2D523C" stroke="#FFFFFF" stroke-width="2" />
+            <polygon points="0,58 -6,68 6,68" fill="#2D523C" />
+            <rect x="-30" y="70" width="60" height="18" rx="4" fill="#2D523C" />
+            <text id="svg-cursor-text" x="0" y="83" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">16:30</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 5. HOTEL CONTENDERS (FILTERABLE BASE CARDS) -->
+    <section class="space-y-3">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xs font-mono font-bold uppercase tracking-wider text-moss-900 flex items-center gap-1.5">
+          <i class="fa-solid fa-hotel text-amberbrass"></i> Candidate Hotel Bases (Select to Route Cockpit)
+        </h3>
+        <span id="filtered-count" class="text-xs font-mono text-[#6B7971]">Showing 4 of 6 candidates</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="hotel-grid">
+        <!-- Dynamically injected via JS based on filters & levers -->
+      </div>
+    </section>
+
+    <!-- 6. AUDIT TELEMETRY DRAWERS (<details> IN THE BACK) -->
+    <section class="space-y-3 pt-4 border-t border-[#E2D9C8]">
+      
+      <!-- DRAWER A: COLD HARD MATH AUDIT -->
+      <details id="drawer-math" class="cockpit-card rounded-2xl overflow-hidden group">
+        <summary class="p-4 font-mono text-xs font-bold uppercase tracking-wider text-moss-900 flex items-center justify-between bg-[#FDFBF7] hover:bg-moss-50/50">
+          <span class="flex items-center gap-2">
+            <i class="fa-solid fa-calculator text-amberbrass"></i> Detailed Outlay Ledger (Cold Hard Math Audit)
+          </span>
+          <span class="text-moss-700 group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
+        </summary>
+        <div class="p-5 border-t border-[#E2D9C8] space-y-4 text-xs font-mono bg-white">
+          <p class="text-[#55645B]">Exact formula calculation based on active levers: <code>Total = Room Base * 1.185 (18.5% tax) + Meal Outlay + Breakfast + (RT Miles * $0.26)</code></p>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-[#E2D9C8] text-[#78887F]">
+                  <th class="py-2">Line Item Component</th>
+                  <th class="py-2">Active Formula</th>
+                  <th class="py-2 text-right">Computed Cost</th>
+                </tr>
+              </thead>
+              <tbody id="math-table-body" class="divide-y divide-[#EDE5D6]">
+                <!-- Injected via JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <!-- DRAWER B: HARDWARE & FACILITY SPECS -->
+      <details id="drawer-specs" class="cockpit-card rounded-2xl overflow-hidden group">
+        <summary class="p-4 font-mono text-xs font-bold uppercase tracking-wider text-moss-900 flex items-center justify-between bg-[#FDFBF7] hover:bg-moss-50/50">
+          <span class="flex items-center gap-2">
+            <i class="fa-solid fa-temperature-arrow-up text-emerald-700"></i> Hardware & Facility Verification Specs
+          </span>
+          <span class="text-moss-700 group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
+        </summary>
+        <div class="p-5 border-t border-[#E2D9C8] space-y-3 text-xs font-mono bg-white text-[#45544B] leading-relaxed">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-3.5 rounded-xl bg-[#FAF8F2] border border-[#E2D9C8] space-y-1.5">
+              <span class="font-bold text-moss-900 block">Hydro-Recovery Baseline:</span>
+              <ul class="space-y-1 list-disc list-inside">
+                <li><strong>Drury KCI:</strong> 104°F verified indoor whirlpool with high-flow jets & adjacent indoor pool.</li>
+                <li><strong>Courtyard Briarcliff:</strong> Indoor heated Saltwater whirlpool hot tub (skin and tendon soothing).</li>
+                <li><strong>The Elms:</strong> Historic Grotto mineral hydrotherapy baths & dry sauna.</li>
+                <li><strong class="text-rose-700">Embassy Suites KCI:</strong> <span class="line-through">Whirlpool</span> permanently decommissioned & concreted over.</li>
+              </ul>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#FAF8F2] border border-[#E2D9C8] space-y-1.5">
+              <span class="font-bold text-moss-900 block">Parking & Transit Access:</span>
+              <ul class="space-y-1 list-disc list-inside">
+                <li><strong>Drury KCI:</strong> Surface lot, direct ground level access, zero parking deck delays.</li>
+                <li><strong>Courtyard Briarcliff:</strong> Open surface hilltop lot with bluff panorama.</li>
+                <li><strong>Fleet Wear Constant:</strong> Fuel calibrated at $0.26 / mi for 4x4 operational transit.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- DRAWER C: AIRFIELD OPERATION TELEMETRY (06MO) -->
+      <details id="drawer-flight" class="cockpit-card rounded-2xl overflow-hidden group">
+        <summary class="p-4 font-mono text-xs font-bold uppercase tracking-wider text-moss-900 flex items-center justify-between bg-[#FDFBF7] hover:bg-moss-50/50">
+          <span class="flex items-center gap-2">
+            <i class="fa-solid fa-parachute-box text-moss-700"></i> Airfield Operation Telemetry · Falcon Skydiving (06MO)
+          </span>
+          <span class="text-moss-700 group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
+        </summary>
+        <div class="p-5 border-t border-[#E2D9C8] space-y-3 text-xs font-mono bg-white text-[#45544B] leading-relaxed">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class="p-3 rounded-xl bg-[#FAF8F2] border border-[#E2D9C8]">
+              <span class="font-bold text-moss-900 block">Target Dropzone:</span>
+              <div>Noah's Ark Airport (06MO), Waldron, MO</div>
+              <div class="text-[11px] text-[#78887F]">River bluff ascent over Missouri bend</div>
+            </div>
+            <div class="p-3 rounded-xl bg-[#FAF8F2] border border-[#E2D9C8]">
+              <span class="font-bold text-moss-900 block">Landing Protocol:</span>
+              <div class="text-emerald-800 font-semibold">Seated Turf Slide-In Only</div>
+              <div class="text-[11px] text-[#78887F]">Signed KU Health clearance verified</div>
+            </div>
+            <div class="p-3 rounded-xl bg-[#FAF8F2] border border-[#E2D9C8]">
+              <span class="font-bold text-moss-900 block">Operating Minimums:</span>
+              <div>Ceiling > 3,000 ft AGL · Winds < 18 kts</div>
+              <div class="text-[11px] text-amber-700 font-semibold">Nov 25 thermal floor ~51°F (layering req)</div>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- DRAWER D: THE SASSENACH SCRATCH PAD -->
+      <details id="drawer-scratchpad" class="cockpit-card rounded-2xl overflow-hidden group" open>
+        <summary class="p-4 font-mono text-xs font-bold uppercase tracking-wider text-moss-900 flex items-center justify-between bg-[#FDFBF7] hover:bg-moss-50/50">
+          <span class="flex items-center gap-2">
+            <i class="fa-solid fa-pen-fancy text-amberbrass"></i> Sassenach Field Scratch Pad & Live Notes
+          </span>
+          <span class="text-xs font-mono text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200" id="scratch-status">
+            <i class="fa-solid fa-check"></i> Auto-saved locally
+          </span>
+        </summary>
+        <div class="p-5 border-t border-[#E2D9C8] space-y-3 bg-white">
+          <textarea 
+            id="scratchpad-text" 
+            rows="4" 
+            class="w-full p-3.5 rounded-xl border border-[#D5C9B3] font-mono text-xs text-[#212D24] focus:outline-none focus:ring-2 focus:ring-moss-600/20 resize-y"
+            placeholder="Jot down notes, timing adjustments, packing thoughts, or surprise plans..."
+            oninput="handleScratchInput()"
+          ></textarea>
+          <div class="flex items-center justify-between text-xs font-mono">
+            <span id="scratch-count" class="text-[#78887F]">0 words · 0 chars</span>
+            <div class="flex gap-2">
+              <button onclick="copyScratch()" class="px-3 py-1 rounded-lg bg-white border border-[#D5C9B3] hover:bg-moss-50 text-[#3C4A42] font-semibold">Copy Notes</button>
+              <button onclick="clearScratch()" class="px-3 py-1 rounded-lg text-[#88978E] hover:text-rose-600">Clear</button>
+            </div>
+          </div>
+        </div>
+      </details>
+
+    </section>
+
+  </main>
+
+  <!-- JAVASCRIPT CALCULATION ENGINE & REACTIVE CONTROLS -->
+  <script>
+    // 1. HOTEL DATABASE SPECIFICATION
+    const HOTELS = [
+      {
+        id: 'drury_kci',
+        name: 'Drury Inn & Suites KC Airport',
+        address: '7900 NW Tiffany Springs Pkwy, KCMO 64153',
+        phone: '(816) 880-9700',
+        base_rate: 123.00,
+        has_hot_tub: true,
+        tub_type: 'Active Indoor 104°',
+        kickback_start: 17.5,
+        kickback_end: 19.0,
+        distance_06mo: 12,
+        base_drive_time: 18,
+        corridor: 'i29',
+        bfast_included: true,
+        bfast_cost: 0,
+        tag: 'Recommended Hub'
+      },
+      {
+        id: 'courtyard_briarcliff',
+        name: 'Courtyard by Marriott KC Briarcliff',
+        address: '4000 N Mulberry Dr, KCMO 64116',
+        phone: '(816) 841-3300',
+        base_rate: 139.00,
+        has_hot_tub: true,
+        tub_type: 'Saltwater Whirlpool',
+        kickback_start: null,
+        kickback_end: null,
+        distance_06mo: 17,
+        base_drive_time: 20,
+        corridor: 'briarcliff',
+        bfast_included: false,
+        bfast_cost: 25.00,
+        tag: 'Saltwater Hydro'
+      },
+      {
+        id: 'elms_excelsior',
+        name: 'The Elms Hotel & Historic Mineral Spa',
+        address: '401 Regent St, Excelsior Springs, MO 64024',
+        phone: '(816) 630-5500',
+        base_rate: 249.00,
+        has_hot_tub: true,
+        tub_type: 'Historic Mineral Grotto',
+        kickback_start: null,
+        kickback_end: null,
+        distance_06mo: 38,
+        base_drive_time: 42,
+        corridor: 'east',
+        bfast_included: false,
+        bfast_cost: 35.00,
+        tag: 'Luxury Grotto Spa'
+      },
+      {
+        id: 'embassy_kci',
+        name: 'Embassy Suites by Hilton KCI',
+        address: '7640 NW Tiffany Springs Pkwy, KCMO 64153',
+        phone: '(816) 891-7788',
+        base_rate: 159.00,
+        has_hot_tub: false,
+        tub_type: 'Decommissioned (Concreted Over)',
+        kickback_start: null,
+        kickback_end: null,
+        distance_06mo: 14,
+        base_drive_time: 16,
+        corridor: 'i29',
+        bfast_included: true,
+        bfast_cost: 0,
+        tag: 'Hot Tub Decommissioned'
+      },
+      {
+        id: 'drury_op',
+        name: 'Drury Inn & Suites Overland Park',
+        address: '10963 Metcalf Ave, Overland Park, KS 66210',
+        phone: '(913) 345-1500',
+        base_rate: 132.00,
+        has_hot_tub: true,
+        tub_type: 'Active Indoor 104°',
+        kickback_start: 17.5,
+        kickback_end: 19.0,
+        distance_06mo: 30,
+        base_drive_time: 32,
+        corridor: 'south',
+        bfast_included: true,
+        bfast_cost: 0,
+        tag: 'Loot Run Hub (8m to TCG)'
+      },
+      {
+        id: 'drury_indep',
+        name: 'Drury Inn & Suites KC Independence',
+        address: '20300 East 42nd St, Blue Springs, MO 64015',
+        phone: '(816) 795-9393',
+        base_rate: 111.00,
+        has_hot_tub: true,
+        tub_type: 'Verified Hydro-Jet Whirlpool',
+        kickback_start: 17.5,
+        kickback_end: 19.0,
+        distance_06mo: 36,
+        base_drive_time: 38,
+        corridor: 'east',
+        bfast_included: true,
+        bfast_cost: 0,
+        tag: 'Best Value ($111)'
+      }
+    ];
+
+    // 2. COCKPIT STATE
+    const state = {
+      selected_hotel_id: 'drury_kci',
+      check_in: 16.5, // 16:30
+      dining_plan: 'subsidized',
+      filters: {
+        hottub: true,
+        subsidized: false,
+        antigridlock: false,
+        sub20: false
+      }
+    };
+
+    const SUNSET_HOUR = 16.97; // 16:58 CST
+    const FUEL_RATE = 0.26;    // $0.26 / mile
+    const TAX_RATE = 0.185;    // 18.5% lodging tax
+
+    // 3. FILTER CONTROLS
+    function toggleFilter(filterKey) {
+      state.filters[filterKey] = !state.filters[filterKey];
+      const btn = document.getElementById(`filter-${filterKey}`);
+      if (state.filters[filterKey]) {
+        btn.classList.add('bg-moss-700', 'text-white', 'border-moss-800');
+        btn.classList.remove('bg-white', 'text-[#3C4A42]', 'border-[#D5C9B3]');
+      } else {
+        btn.classList.remove('bg-moss-700', 'text-white', 'border-moss-800');
+        btn.classList.add('bg-white', 'text-[#3C4A42]', 'border-[#D5C9B3]');
+      }
+      recalculateEngine();
+    }
+
+    // 4. LEVER CHANGE HANDLER
+    function handleLeverChange() {
+      state.check_in = parseFloat(document.getElementById('input-time').value);
+      const diningEl = document.querySelector('input[name="dining_plan"]:checked');
+      if (diningEl) state.dining_plan = diningEl.value;
+
+      recalculateEngine();
+    }
+
+    function selectHotel(hotelId) {
+      state.selected_hotel_id = hotelId;
+      recalculateEngine();
+    }
+
+    // 5. CORE MATHEMATICAL & TELEMETRY ENGINE
+    function recalculateEngine() {
+      const checkIn = state.check_in;
+      const hotel = HOTELS.find(h => h.id === state.selected_hotel_id) || HOTELS[0];
+
+      // A. TIME FORMATTING
+      const hours = Math.floor(checkIn);
+      const mins = (checkIn % 1 === 0.5) ? '30' : '00';
+      const ampmHours = hours > 12 ? hours - 12 : hours;
+      const ampm = hours >= 12 ? 'PM' : 'AM';
+      document.getElementById('display-time').innerText = `${hours}:${mins} (${ampmHours}:${mins} ${ampm})`;
+
+      // B. TRAFFIC CONGESTION CALCULATION
+      let trafficPenalty = 0;
+      if (checkIn >= 14.0 && checkIn <= 15.5) {
+        trafficPenalty = 0;
+      } else if (checkIn >= 16.0 && checkIn <= 18.5) {
+        trafficPenalty = (hotel.corridor === 'i29') ? 20 : 10;
+      } else if (checkIn >= 19.0) {
+        trafficPenalty = 5;
+      }
+
+      const trafficText = trafficPenalty > 0 
+        ? `+${trafficPenalty} min (${hotel.corridor === 'i29' ? 'I-29 KCI Terminal Crush' : 'Corridor Slowdown'})` 
+        : '0 min Free Flow (Pre-Rush)';
+      document.getElementById('text-traffic').innerText = trafficText;
+      const badgeTraffic = document.getElementById('badge-traffic');
+      if (trafficPenalty >= 20) {
+        badgeTraffic.className = 'p-2 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 leading-tight';
+      } else if (trafficPenalty > 0) {
+        badgeTraffic.className = 'p-2 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 leading-tight';
+      } else {
+        badgeTraffic.className = 'p-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 leading-tight';
+      }
+
+      // C. DAYLIGHT CALCULATION (Sunset 16:58 = 16.97)
+      const diffMinutes = Math.round((SUNSET_HOUR - checkIn) * 60);
+      const textDaylight = document.getElementById('text-daylight');
+      const badgeDaylight = document.getElementById('badge-daylight');
+      if (diffMinutes > 0) {
+        textDaylight.innerText = `+${diffMinutes} min daylight remaining`;
+        badgeDaylight.className = 'p-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 leading-tight';
+      } else {
+        textDaylight.innerText = `Arriving ${Math.abs(diffMinutes)} min post-sunset (Dark)`;
+        badgeDaylight.className = 'p-2 rounded-xl bg-stone-100 border border-stone-300 text-stone-800 leading-tight';
+      }
+
+      // D. DINING PLAN PRICING & SUBSIDY DERIVATION
+      let diningOutlay = 0;
+      let diningStatusTitle = '';
+      let diningStatusBody = '';
+
+      if (state.dining_plan === 'subsidized') {
+        if (hotel.kickback_start) {
+          if (checkIn <= 18.0) {
+            diningOutlay = 0;
+            diningStatusTitle = 'Drury 5:30 Kickback® Capture:';
+            diningStatusBody = '100% Captured ($60 Value). Hot buffet & 3 complimentary adult drinks.';
+          } else if (checkIn === 18.5) {
+            diningOutlay = 0;
+            diningStatusTitle = 'Drury Kickback Closing Queue:';
+            diningStatusBody = 'Rush arrival (Closes 19:00). Must head straight to lounge.';
+          } else {
+            diningOutlay = 65.00;
+            diningStatusTitle = 'Kickback Kitchen Forfeited / Closed:';
+            diningStatusBody = 'Arrival after 19:00. Incurring +$65 local restaurant penalty.';
+          }
+        } else {
+          diningOutlay = 55.00;
+          diningStatusTitle = 'No Hotel Evening Food Included:';
+          diningStatusBody = `Defaulting to casual local dinner (+${formatMoney(diningOutlay)}).`;
+        }
+      } else if (state.dining_plan === 'casual') {
+        diningOutlay = 55.00;
+        diningStatusTitle = 'Casual Local Dinner Selected:';
+        diningStatusBody = `Fixed +$55.00 line item (e.g. Tin Kitchen BBQ or Mildred's).`;
+      } else if (state.dining_plan === 'upscale') {
+        diningOutlay = 140.00;
+        diningStatusTitle = 'Fine Dining / Date Night:';
+        diningStatusBody = `Fixed +$140.00 line item (e.g. Trezo Mare or Piropos Skyline).`;
+      }
+
+      document.getElementById('display-dining-val').innerText = formatMoney(diningOutlay);
+      document.getElementById('dining-desc-title').innerText = diningStatusTitle;
+      document.getElementById('dining-desc-body').innerText = diningStatusBody;
+
+      // E. SCORECARD METRICS CALCULATION
+      const roomWithTax = hotel.base_rate * (1 + TAX_RATE);
+      const rtMiles = hotel.distance_06mo * 2;
+      const fuelCost = rtMiles * FUEL_RATE;
+      const bfastCost = hotel.bfast_included ? 0 : hotel.bfast_cost;
+      const totalOutlay = roomWithTax + diningOutlay + bfastCost + fuelCost;
+
+      const totalTransitMinutes = hotel.base_drive_time + trafficPenalty;
+
+      // UPDATE SCORECARD 1: OUTLAY
+      document.getElementById('card-total-outlay').innerText = formatMoney(totalOutlay);
+      document.getElementById('card-outlay-subtitle').innerText = `${hotel.name.split(' ')[0]} Room ($${hotel.base_rate}) + Meals + Fuel`;
+
+      // UPDATE SCORECARD 2: TRANSIT
+      document.getElementById('card-transit-time').innerText = `${totalTransitMinutes} min / ${hotel.distance_06mo} mi`;
+      document.getElementById('card-transit-subtitle').innerText = `(${hotel.base_drive_time}m base + ${trafficPenalty}m traffic exposure)`;
+
+      // UPDATE SCORECARD 3: FACILITY STATUS
+      const statusEl = document.getElementById('card-facility-status');
+      const descEl = document.getElementById('card-facility-desc');
+      if (hotel.has_hot_tub) {
+        statusEl.innerText = 'HOT TUB: YES';
+        statusEl.className = 'text-2xl sm:text-3xl font-mono font-extrabold text-emerald-700';
+        descEl.innerText = hotel.tub_type;
+      } else {
+        statusEl.innerText = 'HOT TUB: NO';
+        statusEl.className = 'text-2xl sm:text-3xl font-mono font-extrabold text-rose-700';
+        descEl.innerText = hotel.tub_type;
+      }
+
+      // F. UPDATE TIMELINE SVG GANTT
+      updateTimelineSvg(checkIn);
+
+      // G. RENDER FILTERED HOTEL CARDS
+      renderHotelCards(trafficPenalty);
+
+      // H. RENDER AUDIT MATH TABLE
+      renderMathTable(hotel, roomWithTax, diningOutlay, bfastCost, fuelCost, rtMiles, totalOutlay);
+    }
+
+    // 6. SVG TIMELINE GANTT BRACKET UPDATER
+    function updateTimelineSvg(checkIn) {
+      // 14:00 (0px) to 22:00 (800px) -> 8 hours = 100px per hour
+      const cursorX = (checkIn - 14.0) * 100;
+      const cursorGroup = document.getElementById('svg-cursor-group');
+      if (cursorGroup) {
+        cursorGroup.setAttribute('transform', `translate(${cursorX}, 0)`);
+      }
+
+      const hours = Math.floor(checkIn);
+      const mins = (checkIn % 1 === 0.5) ? '30' : '00';
+      const cursorText = document.getElementById('svg-cursor-text');
+      if (cursorText) {
+        cursorText.textContent = `${hours}:${mins}`;
+      }
+
+      // Drury kickback visual state (green if <= 18.5, red if >= 19.0)
+      const kickbackBar = document.getElementById('svg-kickback-bar');
+      const kickbackText = document.getElementById('svg-kickback-text');
+      if (kickbackBar && kickbackText) {
+        if (checkIn <= 18.5) {
+          kickbackBar.setAttribute('fill', '#34D399');
+          kickbackBar.setAttribute('stroke', '#059669');
+          kickbackText.setAttribute('fill', '#064E3B');
+          kickbackText.textContent = 'KICKBACK (17:30-19:00)';
+        } else {
+          kickbackBar.setAttribute('fill', '#F87171');
+          kickbackBar.setAttribute('stroke', '#DC2626');
+          kickbackText.setAttribute('fill', '#7F1D1D');
+          kickbackText.textContent = 'CLOSED / MISSED';
+        }
+      }
+    }
+
+    // 7. RENDER FILTERED HOTEL CARDS
+    function renderHotelCards(trafficPenalty) {
+      const grid = document.getElementById('hotel-grid');
+      let visibleHotels = HOTELS.filter(h => {
+        if (state.filters.hottub && !h.has_hot_tub) return false;
+        if (state.filters.subsidized && !h.kickback_start) return false;
+        if (state.filters.antigridlock && h.corridor === 'i29') return false;
+        if (state.filters.sub20 && h.distance_06mo > 18) return false;
+        return true;
+      });
+
+      document.getElementById('filtered-count').innerText = `Showing ${visibleHotels.length} of ${HOTELS.length} candidates`;
+
+      if (visibleHotels.length === 0) {
+        grid.innerHTML = `<div class="col-span-full p-8 text-center text-xs font-mono text-[#8C9C92] bg-white rounded-2xl border border-[#E2D9C8]">No hotel candidates match all active filter criteria. Relax a filter above.</div>`;
+        return;
+      }
+
+      grid.innerHTML = visibleHotels.map(h => {
+        const isSelected = h.id === state.selected_hotel_id;
+        
+        // Compute hotel specific outlay
+        const roomTax = h.base_rate * (1 + TAX_RATE);
+        const fuel = (h.distance_06mo * 2) * FUEL_RATE;
+        const bfast = h.bfast_included ? 0 : h.bfast_cost;
+        let dining = 0;
+        if (state.dining_plan === 'subsidized') {
+          dining = h.kickback_start ? (state.check_in <= 18.5 ? 0 : 65.00) : 55.00;
+        } else if (state.dining_plan === 'casual') {
+          dining = 55.00;
+        } else {
+          dining = 140.00;
+        }
+        const total = roomTax + fuel + bfast + dining;
+        const transitMin = h.base_drive_time + (h.corridor === 'i29' && state.check_in >= 16.0 && state.check_in <= 18.5 ? 20 : (state.check_in >= 16.0 && state.check_in <= 18.5 ? 10 : 0));
+
+        return `
+          <div 
+            class="cockpit-card rounded-2xl p-5 cursor-pointer flex flex-col justify-between space-y-4 ${isSelected ? 'selected-hotel-card' : ''}"
+            onclick="selectHotel('${h.id}')"
+          >
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold ${h.has_hot_tub ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-rose-50 text-rose-800 border border-rose-200'}">
+                  ${h.tag}
+                </span>
+                <span class="text-xs font-mono font-extrabold text-moss-900">${formatMoney(total)}</span>
+              </div>
+
+              <h4 class="font-serif font-bold text-lg text-moss-950 leading-snug">${h.name}</h4>
+              
+              <div class="space-y-1 text-xs font-mono text-[#526357]">
+                <div class="flex items-center justify-between">
+                  <span>🚗 Transit to 06MO:</span>
+                  <span class="font-bold text-moss-900">${transitMin} min (${h.distance_06mo} mi)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span>♨️ Hot Tub Basin:</span>
+                  <span class="font-bold ${h.has_hot_tub ? 'text-emerald-700' : 'text-rose-700'}">${h.tub_type}</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span>🍲 Evening Dining:</span>
+                  <span class="font-bold text-moss-900">${h.kickback_start ? '5:30 Kickback® ($0)' : 'Restaurant Outlay'}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-[#EAE3D5] flex items-center justify-between text-xs font-mono">
+              <a href="tel:${h.phone.replace(/[^0-9]/g, '')}" class="text-amberbrass-dark hover:underline font-semibold" onclick="event.stopPropagation()">
+                <i class="fa-solid fa-phone mr-1"></i> ${h.phone}
+              </a>
+              <span class="px-3 py-1 rounded-lg text-xs font-mono uppercase font-bold ${isSelected ? 'bg-moss-700 text-white' : 'bg-[#EFE9DC] text-[#45544B]'}">
+                ${isSelected ? 'Active Base ✓' : 'Select Base'}
+              </span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 8. RENDER AUDIT MATH TABLE
+    function renderMathTable(hotel, roomWithTax, diningOutlay, bfastCost, fuelCost, rtMiles, totalOutlay) {
+      const tbody = document.getElementById('math-table-body');
+      tbody.innerHTML = `
+        <tr>
+          <td class="py-2.5 font-bold text-moss-950">Room Base Rate (1 Night)</td>
+          <td class="py-2.5 text-[#6B7971]">${hotel.name} Rack/Mil Rate</td>
+          <td class="py-2.5 text-right font-mono font-semibold">${formatMoney(hotel.base_rate)}</td>
+        </tr>
+        <tr>
+          <td class="py-2.5 font-bold text-moss-950">Lodging Taxes & Fees</td>
+          <td class="py-2.5 text-[#6B7971]">18.5% Municipal & Tourism Surcharge</td>
+          <td class="py-2.5 text-right font-mono font-semibold">${formatMoney(hotel.base_rate * TAX_RATE)}</td>
+        </tr>
+        <tr>
+          <td class="py-2.5 font-bold text-moss-950">Evening Dining Outlay</td>
+          <td class="py-2.5 text-[#6B7971]">Plan: ${state.dining_plan.toUpperCase()} ${state.dining_plan === 'subsidized' && hotel.kickback_start ? (state.check_in <= 18.5 ? '(Free Kickback Buffet)' : '(Late Penalty)') : ''}</td>
+          <td class="py-2.5 text-right font-mono font-semibold">${formatMoney(diningOutlay)}</td>
+        </tr>
+        <tr>
+          <td class="py-2.5 font-bold text-moss-950">Morning Fuel / Breakfast</td>
+          <td class="py-2.5 text-[#6B7971]">${hotel.bfast_included ? 'Complimentary Hot Buffet ($0)' : 'Out-of-Pocket Breakfast'}</td>
+          <td class="py-2.5 text-right font-mono font-semibold">${formatMoney(bfastCost)}</td>
+        </tr>
+        <tr>
+          <td class="py-2.5 font-bold text-moss-950">Transit Mileage Cost (06MO RT)</td>
+          <td class="py-2.5 text-[#6B7971]">${rtMiles} mi round-trip @ $0.26 / mi 4x4 wear</td>
+          <td class="py-2.5 text-right font-mono font-semibold">${formatMoney(fuelCost)}</td>
+        </tr>
+        <tr class="bg-moss-50/60 font-bold text-sm">
+          <td class="py-3 text-moss-950">NET TOTAL ESTIMATED OUTLAY</td>
+          <td class="py-3 text-moss-700">All Hard Inclusions Counted</td>
+          <td class="py-3 text-right font-mono text-moss-900 font-extrabold text-base">${formatMoney(totalOutlay)}</td>
+        </tr>
+      `;
+    }
+
+    function formatMoney(amount) {
+      return '$' + amount.toFixed(2);
+    }
+
+    // 9. SCRATCH PAD STORAGE LOGIC
+    const SCRATCH_KEY = "cockpit_birthday_scratchpad_v2";
+
+    function initScratchpad() {
+      const saved = localStorage.getItem(SCRATCH_KEY);
+      if (saved !== null) {
+        document.getElementById('scratchpad-text').value = saved;
+      }
+      updateScratchCounter();
+    }
+
+    let scratchTimer = null;
+    function handleScratchInput() {
+      updateScratchCounter();
+      const statusEl = document.getElementById('scratch-status');
+      statusEl.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Saving...`;
+      clearTimeout(scratchTimer);
+      scratchTimer = setTimeout(() => {
+        const text = document.getElementById('scratchpad-text').value;
+        localStorage.setItem(SCRATCH_KEY, text);
+        statusEl.innerHTML = `<i class="fa-solid fa-check"></i> Auto-saved locally`;
+      }, 350);
+    }
+
+    function updateScratchCounter() {
+      const text = document.getElementById('scratchpad-text').value;
+      const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+      document.getElementById('scratch-count').innerText = `${words} words · ${text.length} chars`;
+    }
+
+    function copyScratch() {
+      const text = document.getElementById('scratchpad-text').value;
+      navigator.clipboard.writeText(text);
+      alert('Scratch pad notes copied to clipboard!');
+    }
+
+    function clearScratch() {
+      if (confirm('Clear scratch pad?')) {
+        document.getElementById('scratchpad-text').value = '';
+        localStorage.removeItem(SCRATCH_KEY);
+        updateScratchCounter();
+      }
+    }
+
+    // INITIALIZATION ON LOAD
+    document.addEventListener('DOMContentLoaded', () => {
+      initScratchpad();
+      recalculateEngine();
+    });
+  </script>
+</body>
+</html>
