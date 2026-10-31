@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-10-31T05:00:04.219745",
-  "last_updated_human": "Saturday, October 31, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-10-31T15:00:05.533295",
+  "last_updated_human": "Saturday, October 31, 2026 - 03:00 PM",
   "date_header": "Saturday, Oct 31, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
@@ -16,7 +16,7 @@
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.79,
-      "updated": "2026-10-31T09:01:39.518Z",
+      "updated": "2026-10-31T19:31:08.691Z",
       "is_estimate": false
     },
     {
@@ -29,12 +29,30 @@
       "is_estimate": false
     },
     {
+      "id": "132625",
+      "name": "Dillons Fuel Center",
+      "loc": "Eisenhower Rd (Leavenworth)",
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.83,
+      "updated": "2026-10-31T15:04:36.415Z",
+      "is_estimate": false
+    },
+    {
+      "id": "204958",
+      "name": "7-Eleven",
+      "loc": "Metropolitan Ave (Leavenworth)",
+      "address": "609 Metropolitan Ave (Leavenworth)",
+      "price": 3.83,
+      "updated": "2026-10-31T16:20:45.186Z",
+      "is_estimate": false
+    },
+    {
       "id": "124378",
       "name": "Casey's General Store",
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.83,
-      "updated": "2026-10-31T08:48:20.862Z",
+      "updated": "2026-10-31T18:46:26.745Z",
       "is_estimate": false
     },
     {
@@ -43,7 +61,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.83,
-      "updated": "2026-10-31T08:47:04.176Z",
+      "updated": "2026-10-31T18:46:11.321Z",
       "is_estimate": false
     },
     {
@@ -56,30 +74,12 @@
       "is_estimate": false
     },
     {
-      "id": "204958",
-      "name": "7-Eleven",
-      "loc": "Metropolitan Ave (Leavenworth)",
-      "address": "609 Metropolitan Ave (Leavenworth)",
-      "price": 3.85,
-      "updated": "2026-10-29T21:10:45.815Z",
-      "is_estimate": false
-    },
-    {
       "id": "202132",
       "name": "QuikTrip",
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.86,
       "updated": "2026-10-30T21:40:20.709Z",
-      "is_estimate": false
-    },
-    {
-      "id": "132625",
-      "name": "Dillons Fuel Center",
-      "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "720 Eisenhower Rd (Leavenworth)",
-      "price": 3.86,
-      "updated": "2026-10-29T17:29:19.549Z",
       "is_estimate": false
     },
     {
