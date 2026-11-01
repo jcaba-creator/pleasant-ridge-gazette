@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-11-01T05:00:04.074077",
-  "last_updated_human": "Sunday, November 01, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-11-01T15:00:05.197517",
+  "last_updated_human": "Sunday, November 01, 2026 - 03:00 PM",
   "date_header": "Sunday, Nov 01, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
@@ -16,7 +16,7 @@
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.79,
-      "updated": "2026-11-01T09:31:33.724Z",
+      "updated": "2026-11-01T19:31:07.381Z",
       "is_estimate": false
     },
     {
@@ -24,8 +24,8 @@
       "name": "Sunoco",
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
-      "price": 3.83,
-      "updated": "2026-10-30T12:14:25.926Z",
+      "price": 3.81,
+      "updated": "2026-11-01T12:34:42.015Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.83,
-      "updated": "2026-11-01T10:52:57.214Z",
+      "updated": "2026-11-01T20:46:42.749Z",
       "is_estimate": false
     },
     {
@@ -61,7 +61,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.83,
-      "updated": "2026-11-01T10:49:21.620Z",
+      "updated": "2026-11-01T20:46:07.281Z",
       "is_estimate": false
     },
     {
@@ -83,21 +83,21 @@
       "is_estimate": false
     },
     {
+      "id": "155402",
+      "name": "Sam's Club Fuel",
+      "loc": "Parallel Pkwy Corridor",
+      "address": "10580 Parallel Pkwy (Kansas City)",
+      "price": 3.84,
+      "updated": "2026-11-01T17:52:55.490Z",
+      "is_estimate": false
+    },
+    {
       "id": "202132",
       "name": "QuikTrip",
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.86,
       "updated": "2026-10-31T21:01:40.912Z",
-      "is_estimate": false
-    },
-    {
-      "id": "155402",
-      "name": "Sam's Club Fuel",
-      "loc": "Parallel Pkwy Corridor",
-      "address": "10580 Parallel Pkwy (Kansas City)",
-      "price": 3.87,
-      "updated": "2026-11-01T10:20:22.431Z",
       "is_estimate": false
     },
     {
