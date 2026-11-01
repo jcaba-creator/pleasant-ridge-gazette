@@ -2,6 +2,54 @@
   "trailingSlash": true,
   "rewrites": [
     {
+      "source": "/arcade/parent_commands/",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/arcade/parent_commands",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/arcade/parent/",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/arcade/parent",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/commands/",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/commands",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/parent/",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/parent",
+      "destination": "/arcade/parent_commands.html"
+    },
+    {
+      "source": "/falcon",
+      "destination": "/falcon.html"
+    },
+    {
+      "source": "/falcon/",
+      "destination": "/falcon.html"
+    },
+    {
+      "source": "/birthday-trip",
+      "destination": "/falcon.html"
+    },
+    {
+      "source": "/birthday-trip/",
+      "destination": "/falcon.html"
+    },
+    {
       "source": "/trooper",
       "destination": "/trooper.html"
     },
