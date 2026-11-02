@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-01T15:00:05.197517",
-  "last_updated_human": "Sunday, November 01, 2026 - 03:00 PM",
-  "date_header": "Sunday, Nov 01, 2026",
+  "last_updated_iso": "2026-11-02T05:00:04.637109",
+  "last_updated_human": "Monday, November 02, 2026 - 05:00 AM",
+  "date_header": "Monday, Nov 02, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
     "loc": "10th Ave / Eisenhower (Leavenworth)",
@@ -16,7 +16,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.79,
-      "updated": "2026-11-01T19:31:07.381Z",
+      "updated": "2026-11-02T10:31:19.235Z",
       "is_estimate": false
     },
     {
@@ -43,7 +43,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.83,
-      "updated": "2026-11-01T01:52:16.789Z",
+      "updated": "2026-11-01T23:46:19.823Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.83,
-      "updated": "2026-11-01T20:46:42.749Z",
+      "updated": "2026-11-02T10:47:27.549Z",
       "is_estimate": false
     },
     {
@@ -61,7 +61,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.83,
-      "updated": "2026-11-01T20:46:07.281Z",
+      "updated": "2026-11-02T10:46:09.802Z",
       "is_estimate": false
     },
     {
@@ -71,15 +71,6 @@ window.GAZETTE_GAS_FEED = {
       "address": "601 S Main St (Lansing)",
       "price": 3.83,
       "updated": "2026-10-31T23:53:00.602Z",
-      "is_estimate": false
-    },
-    {
-      "id": "96594",
-      "name": "AAFES Express",
-      "loc": "Main Post (Ft. Leavenworth)",
-      "address": "335 Kansas Ave (Fort Leavenworth)",
-      "price": 3.84,
-      "updated": "2026-10-30T23:01:13.977Z",
       "is_estimate": false
     },
     {
@@ -99,6 +90,15 @@ window.GAZETTE_GAS_FEED = {
       "price": 3.86,
       "updated": "2026-10-31T21:01:40.912Z",
       "is_estimate": false
+    },
+    {
+      "id": "96594",
+      "name": "AAFES Express",
+      "loc": "Main Post (Ft. Leavenworth)",
+      "address": "335 Kansas Ave (Fort Leavenworth)",
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
     },
     {
       "id": "129028",
