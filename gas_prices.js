@@ -1,22 +1,40 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-05T05:00:05.425864",
-  "last_updated_human": "Thursday, November 05, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-11-05T15:00:05.605044",
+  "last_updated_human": "Thursday, November 05, 2026 - 03:00 PM",
   "date_header": "Thursday, Nov 05, 2026",
   "cheapest_station": {
-    "name": "Murphy USA (Walmart)",
-    "loc": "10th Ave / Eisenhower (Leavenworth)",
-    "price": 3.71
+    "name": "Casey's General Store",
+    "loc": "2100 S 4th St (Leavenworth)",
+    "price": 3.69
   },
-  "max_tank_savings": 4.2,
+  "max_tank_savings": 4.5,
   "stations": [
+    {
+      "id": "124378",
+      "name": "Casey's General Store",
+      "loc": "2100 S 4th St (Leavenworth)",
+      "address": "2100 S 4th St (Leavenworth)",
+      "price": 3.69,
+      "updated": "2026-11-05T20:45:53.023Z",
+      "is_estimate": false
+    },
+    {
+      "id": "35573",
+      "name": "Casey's",
+      "loc": "2004 Spruce St (Leavenworth)",
+      "address": "2004 Spruce St (Leavenworth)",
+      "price": 3.69,
+      "updated": "2026-11-05T19:46:30.105Z",
+      "is_estimate": false
+    },
     {
       "id": "186732",
       "name": "Murphy USA (Walmart)",
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.71,
-      "updated": "2026-11-05T10:01:51.070Z",
+      "updated": "2026-11-05T20:30:42.176Z",
       "is_estimate": false
     },
     {
@@ -29,21 +47,21 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": false
     },
     {
-      "id": "124378",
-      "name": "Casey's General Store",
-      "loc": "2100 S 4th St (Leavenworth)",
-      "address": "2100 S 4th St (Leavenworth)",
+      "id": "49808",
+      "name": "Sunoco",
+      "loc": "501 Limit St (Leavenworth)",
+      "address": "501 Limit St (Leavenworth)",
       "price": 3.74,
-      "updated": "2026-11-05T10:47:18.215Z",
+      "updated": "2026-11-05T18:32:16.285Z",
       "is_estimate": false
     },
     {
-      "id": "35573",
-      "name": "Casey's",
-      "loc": "2004 Spruce St (Leavenworth)",
-      "address": "2004 Spruce St (Leavenworth)",
+      "id": "202132",
+      "name": "QuikTrip",
+      "loc": "1205 N Main St (Lansing)",
+      "address": "1205 N Main St (Lansing)",
       "price": 3.74,
-      "updated": "2026-11-05T10:46:34.364Z",
+      "updated": "2026-11-05T18:35:32.717Z",
       "is_estimate": false
     },
     {
@@ -53,15 +71,6 @@ window.GAZETTE_GAS_FEED = {
       "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.78,
       "updated": "2026-11-04T17:38:24.436Z",
-      "is_estimate": false
-    },
-    {
-      "id": "49808",
-      "name": "Sunoco",
-      "loc": "501 Limit St (Leavenworth)",
-      "address": "501 Limit St (Leavenworth)",
-      "price": 3.79,
-      "updated": "2026-11-05T02:17:56.367Z",
       "is_estimate": false
     },
     {
@@ -79,7 +88,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.79,
-      "updated": "2026-11-04T22:23:37.328Z",
+      "updated": "2026-11-05T18:13:20.695Z",
       "is_estimate": false
     },
     {
@@ -88,16 +97,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "601 S Main St (Lansing)",
       "address": "601 S Main St (Lansing)",
       "price": 3.79,
-      "updated": "2026-11-04T23:11:12.656Z",
-      "is_estimate": false
-    },
-    {
-      "id": "202132",
-      "name": "QuikTrip",
-      "loc": "1205 N Main St (Lansing)",
-      "address": "1205 N Main St (Lansing)",
-      "price": 3.83,
-      "updated": "2026-11-03T22:53:08.067Z",
+      "updated": "2026-11-05T18:37:59.033Z",
       "is_estimate": false
     },
     {
@@ -105,8 +105,8 @@ window.GAZETTE_GAS_FEED = {
       "name": "Cenex",
       "loc": "109 4H Rd (Lansing)",
       "address": "109 4H Rd (Lansing)",
-      "price": 3.83,
-      "updated": "2026-11-03T12:11:39.548Z",
+      "price": 3.79,
+      "updated": "2026-11-05T18:38:23.352Z",
       "is_estimate": false
     },
     {
@@ -114,8 +114,8 @@ window.GAZETTE_GAS_FEED = {
       "name": "Fav Trip",
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
-      "price": 3.89,
-      "updated": "2026-11-04T06:39:14.394Z",
+      "price": 3.79,
+      "updated": "2026-11-05T15:29:43.477Z",
       "is_estimate": false
     },
     {
