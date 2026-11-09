@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-11-09T05:00:05.512961",
-  "last_updated_human": "Monday, November 09, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-11-09T15:00:04.502065",
+  "last_updated_human": "Monday, November 09, 2026 - 03:00 PM",
   "date_header": "Monday, Nov 09, 2026",
   "cheapest_station": {
     "name": "Sunoco",
@@ -16,7 +16,7 @@
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
       "price": 3.62,
-      "updated": "2026-11-09T06:32:45.703Z",
+      "updated": "2026-11-09T16:26:27.912Z",
       "is_estimate": false
     },
     {
@@ -24,8 +24,17 @@
       "name": "Murphy USA (Walmart)",
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
-      "price": 3.64,
-      "updated": "2026-11-07T19:30:41.210Z",
+      "price": 3.62,
+      "updated": "2026-11-09T17:44:36.124Z",
+      "is_estimate": false
+    },
+    {
+      "id": "155402",
+      "name": "Sam's Club Fuel",
+      "loc": "Parallel Pkwy Corridor",
+      "address": "10580 Parallel Pkwy (Kansas City)",
+      "price": 3.62,
+      "updated": "2026-11-09T20:11:48.689Z",
       "is_estimate": false
     },
     {
@@ -34,7 +43,7 @@
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.64,
-      "updated": "2026-11-08T03:52:57.589Z",
+      "updated": "2026-11-09T15:20:40.545Z",
       "is_estimate": false
     },
     {
@@ -52,7 +61,7 @@
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.64,
-      "updated": "2026-11-09T10:46:05.199Z",
+      "updated": "2026-11-09T20:46:01.948Z",
       "is_estimate": false
     },
     {
@@ -61,7 +70,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.64,
-      "updated": "2026-11-09T09:46:28.611Z",
+      "updated": "2026-11-09T19:46:01.199Z",
       "is_estimate": false
     },
     {
@@ -70,16 +79,7 @@
       "loc": "601 S Main St (Lansing)",
       "address": "601 S Main St (Lansing)",
       "price": 3.64,
-      "updated": "2026-11-07T18:24:03.971Z",
-      "is_estimate": false
-    },
-    {
-      "id": "155402",
-      "name": "Sam's Club Fuel",
-      "loc": "Parallel Pkwy Corridor",
-      "address": "10580 Parallel Pkwy (Kansas City)",
-      "price": 3.65,
-      "updated": "2026-11-09T02:40:46.612Z",
+      "updated": "2026-11-09T16:30:12.270Z",
       "is_estimate": false
     },
     {
