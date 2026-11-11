@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-10T15:00:04.867956",
-  "last_updated_human": "Tuesday, November 10, 2026 - 03:00 PM",
-  "date_header": "Tuesday, Nov 10, 2026",
+  "last_updated_iso": "2026-11-11T05:00:04.581057",
+  "last_updated_human": "Wednesday, November 11, 2026 - 05:00 AM",
+  "date_header": "Wednesday, Nov 11, 2026",
   "cheapest_station": {
     "name": "Casey's General Store",
     "loc": "2100 S 4th St (Leavenworth)",
@@ -16,7 +16,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.59,
-      "updated": "2026-11-10T20:32:28.574Z",
+      "updated": "2026-11-11T09:46:57.906Z",
       "is_estimate": false
     },
     {
@@ -25,7 +25,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.59,
-      "updated": "2026-11-10T19:45:59.072Z",
+      "updated": "2026-11-11T09:46:03.124Z",
       "is_estimate": false
     },
     {
@@ -43,7 +43,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.62,
-      "updated": "2026-11-10T19:01:16.085Z",
+      "updated": "2026-11-11T02:11:33.853Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.62,
-      "updated": "2026-11-10T16:46:31.807Z",
+      "updated": "2026-11-11T06:26:14.997Z",
       "is_estimate": false
     },
     {
@@ -61,7 +61,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.62,
-      "updated": "2026-11-10T16:16:18.111Z",
+      "updated": "2026-11-10T23:46:43.779Z",
       "is_estimate": false
     },
     {
@@ -83,21 +83,12 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": false
     },
     {
-      "id": "132625",
-      "name": "Dillons Fuel Center",
-      "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "720 Eisenhower Rd (Leavenworth)",
-      "price": 3.64,
-      "updated": "2026-11-08T23:13:45.034Z",
-      "is_estimate": false
-    },
-    {
       "id": "204958",
       "name": "7-Eleven",
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.64,
-      "updated": "2026-11-10T11:33:46.863Z",
+      "updated": "2026-11-11T06:28:05.818Z",
       "is_estimate": false
     },
     {
@@ -126,6 +117,15 @@ window.GAZETTE_GAS_FEED = {
       "price": 3.79,
       "updated": "2026-11-10T07:59:42.962Z",
       "is_estimate": false
+    },
+    {
+      "id": "132625",
+      "name": "Dillons Fuel Center",
+      "loc": "Eisenhower Rd (Leavenworth)",
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
     },
     {
       "id": "143099",
