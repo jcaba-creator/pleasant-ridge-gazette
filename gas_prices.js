@@ -1,22 +1,22 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-11T05:00:04.581057",
-  "last_updated_human": "Wednesday, November 11, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-11-11T15:00:07.357885",
+  "last_updated_human": "Wednesday, November 11, 2026 - 03:00 PM",
   "date_header": "Wednesday, Nov 11, 2026",
   "cheapest_station": {
     "name": "Casey's General Store",
     "loc": "2100 S 4th St (Leavenworth)",
-    "price": 3.59
+    "price": 3.49
   },
-  "max_tank_savings": 4.8,
+  "max_tank_savings": 6.3,
   "stations": [
     {
       "id": "124378",
       "name": "Casey's General Store",
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
-      "price": 3.59,
-      "updated": "2026-11-11T09:46:57.906Z",
+      "price": 3.49,
+      "updated": "2026-11-11T19:46:13.517Z",
       "is_estimate": false
     },
     {
@@ -24,8 +24,8 @@ window.GAZETTE_GAS_FEED = {
       "name": "Casey's",
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
-      "price": 3.59,
-      "updated": "2026-11-11T09:46:03.124Z",
+      "price": 3.49,
+      "updated": "2026-11-11T19:45:46.226Z",
       "is_estimate": false
     },
     {
@@ -33,8 +33,8 @@ window.GAZETTE_GAS_FEED = {
       "name": "Sunoco",
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
-      "price": 3.62,
-      "updated": "2026-11-09T16:26:27.912Z",
+      "price": 3.59,
+      "updated": "2026-11-11T12:58:03.462Z",
       "is_estimate": false
     },
     {
@@ -42,8 +42,26 @@ window.GAZETTE_GAS_FEED = {
       "name": "Murphy USA (Walmart)",
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
-      "price": 3.62,
-      "updated": "2026-11-11T02:11:33.853Z",
+      "price": 3.59,
+      "updated": "2026-11-11T15:30:47.452Z",
+      "is_estimate": false
+    },
+    {
+      "id": "202132",
+      "name": "QuikTrip",
+      "loc": "1205 N Main St (Lansing)",
+      "address": "1205 N Main St (Lansing)",
+      "price": 3.59,
+      "updated": "2026-11-11T15:38:06.197Z",
+      "is_estimate": false
+    },
+    {
+      "id": "155402",
+      "name": "Sam's Club Fuel",
+      "loc": "Parallel Pkwy Corridor",
+      "address": "10580 Parallel Pkwy (Kansas City)",
+      "price": 3.61,
+      "updated": "2026-11-11T19:51:02.837Z",
       "is_estimate": false
     },
     {
@@ -56,30 +74,12 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": false
     },
     {
-      "id": "155402",
-      "name": "Sam's Club Fuel",
-      "loc": "Parallel Pkwy Corridor",
-      "address": "10580 Parallel Pkwy (Kansas City)",
-      "price": 3.62,
-      "updated": "2026-11-10T23:46:43.779Z",
-      "is_estimate": false
-    },
-    {
       "id": "96594",
       "name": "AAFES Express",
       "loc": "Main Post (Ft. Leavenworth)",
       "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.64,
       "updated": "2026-11-10T16:41:22.949Z",
-      "is_estimate": false
-    },
-    {
-      "id": "202132",
-      "name": "QuikTrip",
-      "loc": "1205 N Main St (Lansing)",
-      "address": "1205 N Main St (Lansing)",
-      "price": 3.64,
-      "updated": "2026-11-10T14:03:52.406Z",
       "is_estimate": false
     },
     {
