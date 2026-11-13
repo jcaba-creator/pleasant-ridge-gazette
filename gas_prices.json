@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-11-13T05:00:04.743574",
-  "last_updated_human": "Friday, November 13, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-11-13T15:00:04.947605",
+  "last_updated_human": "Friday, November 13, 2026 - 03:00 PM",
   "date_header": "Friday, Nov 13, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
@@ -29,12 +29,30 @@
       "is_estimate": false
     },
     {
+      "id": "202132",
+      "name": "QuikTrip",
+      "loc": "1205 N Main St (Lansing)",
+      "address": "1205 N Main St (Lansing)",
+      "price": 3.49,
+      "updated": "2026-11-13T15:24:29.734Z",
+      "is_estimate": false
+    },
+    {
+      "id": "204958",
+      "name": "7-Eleven",
+      "loc": "Metropolitan Ave (Leavenworth)",
+      "address": "609 Metropolitan Ave (Leavenworth)",
+      "price": 3.49,
+      "updated": "2026-11-13T11:47:16.457Z",
+      "is_estimate": false
+    },
+    {
       "id": "124378",
       "name": "Casey's General Store",
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-13T09:47:39.613Z",
+      "updated": "2026-11-13T20:45:51.763Z",
       "is_estimate": false
     },
     {
@@ -43,7 +61,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-13T09:46:43.688Z",
+      "updated": "2026-11-13T19:46:05.291Z",
       "is_estimate": false
     },
     {
@@ -65,30 +83,12 @@
       "is_estimate": false
     },
     {
-      "id": "202132",
-      "name": "QuikTrip",
-      "loc": "1205 N Main St (Lansing)",
-      "address": "1205 N Main St (Lansing)",
-      "price": 3.59,
-      "updated": "2026-11-11T15:38:06.197Z",
-      "is_estimate": false
-    },
-    {
       "id": "103082",
       "name": "Fav Trip",
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.62,
       "updated": "2026-11-11T06:26:14.997Z",
-      "is_estimate": false
-    },
-    {
-      "id": "204958",
-      "name": "7-Eleven",
-      "loc": "Metropolitan Ave (Leavenworth)",
-      "address": "609 Metropolitan Ave (Leavenworth)",
-      "price": 3.64,
-      "updated": "2026-11-12T12:21:27.345Z",
       "is_estimate": false
     },
     {
