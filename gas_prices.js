@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-13T15:00:04.947605",
-  "last_updated_human": "Friday, November 13, 2026 - 03:00 PM",
-  "date_header": "Friday, Nov 13, 2026",
+  "last_updated_iso": "2026-11-14T05:00:05.197004",
+  "last_updated_human": "Saturday, November 14, 2026 - 05:00 AM",
+  "date_header": "Saturday, Nov 14, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
     "loc": "10th Ave / Eisenhower (Leavenworth)",
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-13T20:45:51.763Z",
+      "updated": "2026-11-14T10:46:38.922Z",
       "is_estimate": false
     },
     {
@@ -61,7 +61,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-13T19:46:05.291Z",
+      "updated": "2026-11-14T09:46:04.167Z",
       "is_estimate": false
     },
     {
@@ -69,8 +69,8 @@ window.GAZETTE_GAS_FEED = {
       "name": "Sam's Club Fuel",
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
-      "price": 3.57,
-      "updated": "2026-11-13T00:48:06.872Z",
+      "price": 3.54,
+      "updated": "2026-11-14T00:35:35.645Z",
       "is_estimate": false
     },
     {
@@ -80,15 +80,6 @@ window.GAZETTE_GAS_FEED = {
       "address": "501 Limit St (Leavenworth)",
       "price": 3.59,
       "updated": "2026-11-12T22:02:12.375Z",
-      "is_estimate": false
-    },
-    {
-      "id": "103082",
-      "name": "Fav Trip",
-      "loc": "1300 S 4th St (Leavenworth)",
-      "address": "1300 S 4th St (Leavenworth)",
-      "price": 3.62,
-      "updated": "2026-11-11T06:26:14.997Z",
       "is_estimate": false
     },
     {
@@ -114,6 +105,15 @@ window.GAZETTE_GAS_FEED = {
       "name": "Cenex",
       "loc": "109 4H Rd (Lansing)",
       "address": "109 4H Rd (Lansing)",
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
+    },
+    {
+      "id": "103082",
+      "name": "Fav Trip",
+      "loc": "1300 S 4th St (Leavenworth)",
+      "address": "1300 S 4th St (Leavenworth)",
       "price": 3.89,
       "updated": null,
       "is_estimate": true
