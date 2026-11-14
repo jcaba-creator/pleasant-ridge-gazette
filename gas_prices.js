@@ -1,7 +1,7 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-14T05:00:05.197004",
-  "last_updated_human": "Saturday, November 14, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-11-14T15:00:05.442384",
+  "last_updated_human": "Saturday, November 14, 2026 - 03:00 PM",
   "date_header": "Saturday, Nov 14, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
@@ -20,21 +20,21 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": false
     },
     {
-      "id": "96594",
-      "name": "AAFES Express",
-      "loc": "Main Post (Ft. Leavenworth)",
-      "address": "335 Kansas Ave (Fort Leavenworth)",
-      "price": 3.49,
-      "updated": "2026-11-12T18:03:14.238Z",
-      "is_estimate": false
-    },
-    {
       "id": "202132",
       "name": "QuikTrip",
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.49,
       "updated": "2026-11-13T15:24:29.734Z",
+      "is_estimate": false
+    },
+    {
+      "id": "132625",
+      "name": "Dillons Fuel Center",
+      "loc": "Eisenhower Rd (Leavenworth)",
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.49,
+      "updated": "2026-11-14T15:22:10.045Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-14T10:46:38.922Z",
+      "updated": "2026-11-14T20:46:46.015Z",
       "is_estimate": false
     },
     {
@@ -61,7 +61,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-14T09:46:04.167Z",
+      "updated": "2026-11-14T19:45:38.548Z",
       "is_estimate": false
     },
     {
@@ -70,7 +70,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.54,
-      "updated": "2026-11-14T00:35:35.645Z",
+      "updated": "2026-11-14T17:01:27.314Z",
       "is_estimate": false
     },
     {
@@ -83,10 +83,10 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": false
     },
     {
-      "id": "132625",
-      "name": "Dillons Fuel Center",
-      "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "720 Eisenhower Rd (Leavenworth)",
+      "id": "96594",
+      "name": "AAFES Express",
+      "loc": "Main Post (Ft. Leavenworth)",
+      "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.89,
       "updated": null,
       "is_estimate": true
