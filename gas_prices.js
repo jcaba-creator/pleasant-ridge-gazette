@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-14T15:00:05.442384",
-  "last_updated_human": "Saturday, November 14, 2026 - 03:00 PM",
-  "date_header": "Saturday, Nov 14, 2026",
+  "last_updated_iso": "2026-11-15T05:00:05.248363",
+  "last_updated_human": "Sunday, November 15, 2026 - 05:00 AM",
+  "date_header": "Sunday, Nov 15, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
     "loc": "10th Ave / Eisenhower (Leavenworth)",
@@ -16,7 +16,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-13T03:38:23.187Z",
+      "updated": "2026-11-15T00:13:48.731Z",
       "is_estimate": false
     },
     {
@@ -43,7 +43,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-13T11:47:16.457Z",
+      "updated": "2026-11-15T03:20:17.369Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-14T20:46:46.015Z",
+      "updated": "2026-11-15T10:47:19.312Z",
       "is_estimate": false
     },
     {
@@ -61,7 +61,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.49,
-      "updated": "2026-11-14T19:45:38.548Z",
+      "updated": "2026-11-15T09:45:43.900Z",
       "is_estimate": false
     },
     {
@@ -70,7 +70,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.54,
-      "updated": "2026-11-14T17:01:27.314Z",
+      "updated": "2026-11-15T04:15:53.123Z",
       "is_estimate": false
     },
     {
