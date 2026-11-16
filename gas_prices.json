@@ -1,22 +1,22 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-11-15T15:00:05.979662",
-  "last_updated_human": "Sunday, November 15, 2026 - 03:00 PM",
-  "date_header": "Sunday, Nov 15, 2026",
+  "last_updated_iso": "2026-11-16T05:00:05.114808",
+  "last_updated_human": "Monday, November 16, 2026 - 05:00 AM",
+  "date_header": "Monday, Nov 16, 2026",
   "cheapest_station": {
     "name": "Sunoco",
     "loc": "501 Limit St (Leavenworth)",
-    "price": 3.45
+    "price": 3.47
   },
-  "max_tank_savings": 8.1,
+  "max_tank_savings": 7.8,
   "stations": [
     {
       "id": "49808",
       "name": "Sunoco",
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
-      "price": 3.45,
-      "updated": "2026-11-15T13:17:59.639Z",
+      "price": 3.47,
+      "updated": "2026-11-15T23:07:31.760Z",
       "is_estimate": false
     },
     {
@@ -25,7 +25,7 @@
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.47,
-      "updated": "2026-11-15T20:47:01.937Z",
+      "updated": "2026-11-16T10:48:27.810Z",
       "is_estimate": false
     },
     {
@@ -34,7 +34,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.47,
-      "updated": "2026-11-15T20:46:21.233Z",
+      "updated": "2026-11-16T10:46:52.287Z",
       "is_estimate": false
     },
     {
@@ -87,8 +87,8 @@
       "name": "Sam's Club Fuel",
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
-      "price": 3.53,
-      "updated": "2026-11-15T15:27:57.683Z",
+      "price": 3.49,
+      "updated": "2026-11-15T22:45:08.547Z",
       "is_estimate": false
     },
     {
