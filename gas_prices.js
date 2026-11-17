@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-16T15:00:05.635867",
-  "last_updated_human": "Monday, November 16, 2026 - 03:00 PM",
-  "date_header": "Monday, Nov 16, 2026",
+  "last_updated_iso": "2026-11-17T05:00:05.466221",
+  "last_updated_human": "Tuesday, November 17, 2026 - 05:00 AM",
+  "date_header": "Tuesday, Nov 17, 2026",
   "cheapest_station": {
     "name": "Sunoco",
     "loc": "501 Limit St (Leavenworth)",
@@ -43,7 +43,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.47,
-      "updated": "2026-11-16T19:46:47.919Z",
+      "updated": "2026-11-17T09:46:09.350Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.47,
-      "updated": "2026-11-16T20:45:56.970Z",
+      "updated": "2026-11-17T10:47:03.610Z",
       "is_estimate": false
     },
     {
@@ -62,15 +62,6 @@ window.GAZETTE_GAS_FEED = {
       "address": "601 S Main St (Lansing)",
       "price": 3.47,
       "updated": "2026-11-16T15:29:01.053Z",
-      "is_estimate": false
-    },
-    {
-      "id": "186732",
-      "name": "Murphy USA (Walmart)",
-      "loc": "10th Ave / Eisenhower (Leavenworth)",
-      "address": "1050 Eisenhower Road (Leavenworth)",
-      "price": 3.49,
-      "updated": "2026-11-15T00:13:48.731Z",
       "is_estimate": false
     },
     {
@@ -97,7 +88,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.49,
-      "updated": "2026-11-15T22:45:08.547Z",
+      "updated": "2026-11-17T05:57:25.925Z",
       "is_estimate": false
     },
     {
@@ -108,6 +99,15 @@ window.GAZETTE_GAS_FEED = {
       "price": 3.59,
       "updated": "2026-11-16T17:29:21.454Z",
       "is_estimate": false
+    },
+    {
+      "id": "186732",
+      "name": "Murphy USA (Walmart)",
+      "loc": "10th Ave / Eisenhower (Leavenworth)",
+      "address": "1050 Eisenhower Road (Leavenworth)",
+      "price": 3.87,
+      "updated": null,
+      "is_estimate": true
     },
     {
       "id": "132625",
