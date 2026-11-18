@@ -1,22 +1,40 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-18T05:00:06.028585",
-  "last_updated_human": "Wednesday, November 18, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-11-18T15:00:06.966017",
+  "last_updated_human": "Wednesday, November 18, 2026 - 03:00 PM",
   "date_header": "Wednesday, Nov 18, 2026",
   "cheapest_station": {
-    "name": "Sunoco",
-    "loc": "501 Limit St (Leavenworth)",
-    "price": 3.45
+    "name": "Casey's General Store",
+    "loc": "2100 S 4th St (Leavenworth)",
+    "price": 3.44
   },
-  "max_tank_savings": 8.1,
+  "max_tank_savings": 8.25,
   "stations": [
+    {
+      "id": "124378",
+      "name": "Casey's General Store",
+      "loc": "2100 S 4th St (Leavenworth)",
+      "address": "2100 S 4th St (Leavenworth)",
+      "price": 3.44,
+      "updated": "2026-11-18T20:46:41.002Z",
+      "is_estimate": false
+    },
+    {
+      "id": "35573",
+      "name": "Casey's",
+      "loc": "2004 Spruce St (Leavenworth)",
+      "address": "2004 Spruce St (Leavenworth)",
+      "price": 3.44,
+      "updated": "2026-11-18T19:45:43.627Z",
+      "is_estimate": false
+    },
     {
       "id": "49808",
       "name": "Sunoco",
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
       "price": 3.45,
-      "updated": "2026-11-16T13:18:55.567Z",
+      "updated": "2026-11-18T12:43:10.004Z",
       "is_estimate": false
     },
     {
@@ -65,48 +83,12 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": false
     },
     {
-      "id": "124378",
-      "name": "Casey's General Store",
-      "loc": "2100 S 4th St (Leavenworth)",
-      "address": "2100 S 4th St (Leavenworth)",
-      "price": 3.47,
-      "updated": "2026-11-18T09:47:24.997Z",
-      "is_estimate": false
-    },
-    {
-      "id": "35573",
-      "name": "Casey's",
-      "loc": "2004 Spruce St (Leavenworth)",
-      "address": "2004 Spruce St (Leavenworth)",
-      "price": 3.47,
-      "updated": "2026-11-18T09:46:23.999Z",
-      "is_estimate": false
-    },
-    {
-      "id": "147917",
-      "name": "BP / Amoco",
-      "loc": "601 S Main St (Lansing)",
-      "address": "601 S Main St (Lansing)",
-      "price": 3.47,
-      "updated": "2026-11-16T15:29:01.053Z",
-      "is_estimate": false
-    },
-    {
-      "id": "129028",
-      "name": "Cenex",
-      "loc": "109 4H Rd (Lansing)",
-      "address": "109 4H Rd (Lansing)",
-      "price": 3.49,
-      "updated": "2026-11-16T15:27:23.513Z",
-      "is_estimate": false
-    },
-    {
       "id": "155402",
       "name": "Sam's Club Fuel",
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.49,
-      "updated": "2026-11-18T00:38:46.483Z",
+      "updated": "2026-11-18T20:17:42.040Z",
       "is_estimate": false
     },
     {
@@ -117,6 +99,24 @@ window.GAZETTE_GAS_FEED = {
       "price": 3.59,
       "updated": "2026-11-18T06:18:02.559Z",
       "is_estimate": false
+    },
+    {
+      "id": "147917",
+      "name": "BP / Amoco",
+      "loc": "601 S Main St (Lansing)",
+      "address": "601 S Main St (Lansing)",
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
+    },
+    {
+      "id": "129028",
+      "name": "Cenex",
+      "loc": "109 4H Rd (Lansing)",
+      "address": "109 4H Rd (Lansing)",
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
     },
     {
       "id": "143099",
