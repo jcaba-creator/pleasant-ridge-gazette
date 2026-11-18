@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-17T15:00:06.735432",
-  "last_updated_human": "Tuesday, November 17, 2026 - 03:00 PM",
-  "date_header": "Tuesday, Nov 17, 2026",
+  "last_updated_iso": "2026-11-18T05:00:06.028585",
+  "last_updated_human": "Wednesday, November 18, 2026 - 05:00 AM",
+  "date_header": "Wednesday, Nov 18, 2026",
   "cheapest_station": {
     "name": "Sunoco",
     "loc": "501 Limit St (Leavenworth)",
@@ -34,7 +34,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Main Post (Ft. Leavenworth)",
       "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.45,
-      "updated": "2026-11-17T17:28:20.711Z",
+      "updated": "2026-11-17T21:02:36.722Z",
       "is_estimate": false
     },
     {
@@ -43,7 +43,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.45,
-      "updated": "2026-11-17T11:39:15.911Z",
+      "updated": "2026-11-18T06:17:23.797Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,16 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.47,
-      "updated": "2026-11-17T12:11:39.687Z",
+      "updated": "2026-11-18T06:17:40.682Z",
+      "is_estimate": false
+    },
+    {
+      "id": "132625",
+      "name": "Dillons Fuel Center",
+      "loc": "Eisenhower Rd (Leavenworth)",
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.47,
+      "updated": "2026-11-18T02:52:35.138Z",
       "is_estimate": false
     },
     {
@@ -61,7 +70,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.47,
-      "updated": "2026-11-17T19:46:59.253Z",
+      "updated": "2026-11-18T09:47:24.997Z",
       "is_estimate": false
     },
     {
@@ -70,7 +79,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.47,
-      "updated": "2026-11-17T19:46:39.601Z",
+      "updated": "2026-11-18T09:46:23.999Z",
       "is_estimate": false
     },
     {
@@ -97,7 +106,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.49,
-      "updated": "2026-11-17T05:57:25.925Z",
+      "updated": "2026-11-18T00:38:46.483Z",
       "is_estimate": false
     },
     {
@@ -106,17 +115,8 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.59,
-      "updated": "2026-11-16T17:29:21.454Z",
+      "updated": "2026-11-18T06:18:02.559Z",
       "is_estimate": false
-    },
-    {
-      "id": "132625",
-      "name": "Dillons Fuel Center",
-      "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "720 Eisenhower Rd (Leavenworth)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
     },
     {
       "id": "143099",
