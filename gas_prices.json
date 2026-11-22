@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-11-22T03:24:48.044708",
-  "last_updated_human": "Sunday, November 22, 2026 - 03:24 AM",
+  "last_updated_iso": "2026-11-22T05:00:06.146255",
+  "last_updated_human": "Sunday, November 22, 2026 - 05:00 AM",
   "date_header": "Sunday, Nov 22, 2026",
   "cheapest_station": {
     "name": "Sunoco",
@@ -25,7 +25,7 @@
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.37,
-      "updated": "2026-11-22T09:02:12.726Z",
+      "updated": "2026-11-22T10:33:14.818Z",
       "is_estimate": false
     },
     {
@@ -43,7 +43,7 @@
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.39,
-      "updated": "2026-11-22T08:46:22.248Z",
+      "updated": "2026-11-22T10:53:01.086Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.39,
-      "updated": "2026-11-22T08:45:27.982Z",
+      "updated": "2026-11-22T10:46:11.562Z",
       "is_estimate": false
     },
     {
