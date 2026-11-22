@@ -1,22 +1,40 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-11-21T05:00:05.179643",
-  "last_updated_human": "Saturday, November 21, 2026 - 05:00 AM",
-  "date_header": "Saturday, Nov 21, 2026",
+  "last_updated_iso": "2026-11-22T03:24:48.044708",
+  "last_updated_human": "Sunday, November 22, 2026 - 03:24 AM",
+  "date_header": "Sunday, Nov 22, 2026",
   "cheapest_station": {
-    "name": "Murphy USA (Walmart)",
-    "loc": "10th Ave / Eisenhower (Leavenworth)",
+    "name": "Sunoco",
+    "loc": "501 Limit St (Leavenworth)",
     "price": 3.37
   },
-  "max_tank_savings": 9.3,
+  "max_tank_savings": 8.1,
   "stations": [
+    {
+      "id": "49808",
+      "name": "Sunoco",
+      "loc": "501 Limit St (Leavenworth)",
+      "address": "501 Limit St (Leavenworth)",
+      "price": 3.37,
+      "updated": "2026-11-21T20:35:30.142Z",
+      "is_estimate": false
+    },
     {
       "id": "186732",
       "name": "Murphy USA (Walmart)",
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.37,
-      "updated": "2026-11-21T09:31:16.692Z",
+      "updated": "2026-11-22T09:02:12.726Z",
+      "is_estimate": false
+    },
+    {
+      "id": "202132",
+      "name": "QuikTrip",
+      "loc": "1205 N Main St (Lansing)",
+      "address": "1205 N Main St (Lansing)",
+      "price": 3.39,
+      "updated": "2026-11-22T00:20:47.286Z",
       "is_estimate": false
     },
     {
@@ -25,7 +43,7 @@
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.39,
-      "updated": "2026-11-21T09:46:00.428Z",
+      "updated": "2026-11-22T08:46:22.248Z",
       "is_estimate": false
     },
     {
@@ -34,16 +52,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.39,
-      "updated": "2026-11-21T10:46:42.888Z",
-      "is_estimate": false
-    },
-    {
-      "id": "49808",
-      "name": "Sunoco",
-      "loc": "501 Limit St (Leavenworth)",
-      "address": "501 Limit St (Leavenworth)",
-      "price": 3.42,
-      "updated": "2026-11-19T13:47:32.597Z",
+      "updated": "2026-11-22T08:45:27.982Z",
       "is_estimate": false
     },
     {
@@ -52,7 +61,7 @@
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.42,
-      "updated": "2026-11-20T22:47:53.185Z",
+      "updated": "2026-11-21T21:15:26.756Z",
       "is_estimate": false
     },
     {
@@ -61,16 +70,7 @@
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.43,
-      "updated": "2026-11-21T10:24:19.844Z",
-      "is_estimate": false
-    },
-    {
-      "id": "202132",
-      "name": "QuikTrip",
-      "loc": "1205 N Main St (Lansing)",
-      "address": "1205 N Main St (Lansing)",
-      "price": 3.44,
-      "updated": "2026-11-19T18:15:20.451Z",
+      "updated": "2026-11-22T00:57:58.076Z",
       "is_estimate": false
     },
     {
@@ -101,12 +101,12 @@
       "is_estimate": false
     },
     {
-      "id": "103082",
-      "name": "Fav Trip",
-      "loc": "1300 S 4th St (Leavenworth)",
-      "address": "1300 S 4th St (Leavenworth)",
-      "price": 3.44,
-      "updated": "2026-11-19T11:54:17.288Z",
+      "id": "132624",
+      "name": "Shell",
+      "loc": "Spruce St (Leavenworth)",
+      "address": "788 Spruce St (Leavenworth)",
+      "price": 3.49,
+      "updated": "2026-11-22T00:58:09.087Z",
       "is_estimate": false
     },
     {
@@ -114,9 +114,18 @@
       "name": "AAFES Express",
       "loc": "Main Post (Ft. Leavenworth)",
       "address": "335 Kansas Ave (Fort Leavenworth)",
-      "price": 3.45,
-      "updated": "2026-11-18T23:50:15.019Z",
-      "is_estimate": false
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
+    },
+    {
+      "id": "103082",
+      "name": "Fav Trip",
+      "loc": "1300 S 4th St (Leavenworth)",
+      "address": "1300 S 4th St (Leavenworth)",
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
     },
     {
       "id": "143099",
@@ -124,15 +133,6 @@
       "loc": "Easton-Tongie Loop (Easton)",
       "address": "21315 Easton Rd (Easton)",
       "price": 3.91,
-      "updated": null,
-      "is_estimate": true
-    },
-    {
-      "id": "132624",
-      "name": "Shell",
-      "loc": "Spruce St (Leavenworth)",
-      "address": "788 Spruce St (Leavenworth)",
-      "price": 3.99,
       "updated": null,
       "is_estimate": true
     }
