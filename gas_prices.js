@@ -1,95 +1,122 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-24T07:43:09.363355",
-  "last_updated_human": "Tuesday, November 24, 2026 - 07:43 AM",
+  "last_updated_iso": "2026-11-24T15:00:06.381475",
+  "last_updated_human": "Tuesday, November 24, 2026 - 03:00 PM",
   "date_header": "Tuesday, Nov 24, 2026",
   "cheapest_station": {
-    "name": "Sunoco",
-    "loc": "501 Limit St (Leavenworth)",
-    "price": 3.85
+    "name": "Fav Trip",
+    "loc": "1300 S 4th St (Leavenworth)",
+    "price": 3.29
   },
-  "max_tank_savings": 2.1,
+  "max_tank_savings": 9.3,
   "stations": [
     {
-      "id": "49808",
-      "name": "Sunoco",
-      "loc": "501 Limit St (Leavenworth)",
-      "address": "501 Limit St (Leavenworth)",
-      "price": 3.85,
-      "updated": null,
-      "is_estimate": true
+      "id": "103082",
+      "name": "Fav Trip",
+      "loc": "1300 S 4th St (Leavenworth)",
+      "address": "1300 S 4th St (Leavenworth)",
+      "price": 3.29,
+      "updated": "2026-11-24T14:12:44.163Z",
+      "is_estimate": false
     },
     {
       "id": "186732",
       "name": "Murphy USA (Walmart)",
       "loc": "10th Ave / Eisenhower (Leavenworth)",
-      "address": "10th Ave / Eisenhower (Leavenworth)",
-      "price": 3.87,
-      "updated": null,
-      "is_estimate": true
+      "address": "1050 Eisenhower Road (Leavenworth)",
+      "price": 3.33,
+      "updated": "2026-11-24T19:30:40.889Z",
+      "is_estimate": false
+    },
+    {
+      "id": "49808",
+      "name": "Sunoco",
+      "loc": "501 Limit St (Leavenworth)",
+      "address": "501 Limit St (Leavenworth)",
+      "price": 3.34,
+      "updated": "2026-11-22T16:04:40.995Z",
+      "is_estimate": false
     },
     {
       "id": "96594",
       "name": "AAFES Express",
       "loc": "Main Post (Ft. Leavenworth)",
-      "address": "Main Post (Ft. Leavenworth)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
+      "address": "335 Kansas Ave (Fort Leavenworth)",
+      "price": 3.35,
+      "updated": "2026-11-24T16:03:48.690Z",
+      "is_estimate": false
+    },
+    {
+      "id": "204958",
+      "name": "7-Eleven",
+      "loc": "Metropolitan Ave (Leavenworth)",
+      "address": "609 Metropolitan Ave (Leavenworth)",
+      "price": 3.35,
+      "updated": "2026-11-24T16:13:19.827Z",
+      "is_estimate": false
+    },
+    {
+      "id": "155402",
+      "name": "Sam's Club Fuel",
+      "loc": "Parallel Pkwy Corridor",
+      "address": "10580 Parallel Pkwy (Kansas City)",
+      "price": 3.38,
+      "updated": "2026-11-24T16:00:37.118Z",
+      "is_estimate": false
     },
     {
       "id": "202132",
       "name": "QuikTrip",
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
+      "price": 3.39,
+      "updated": "2026-11-24T16:37:31.676Z",
+      "is_estimate": false
     },
     {
       "id": "132625",
       "name": "Dillons Fuel Center",
       "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "Eisenhower Rd (Leavenworth)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
-    },
-    {
-      "id": "204958",
-      "name": "7-Eleven",
-      "loc": "Metropolitan Ave (Leavenworth)",
-      "address": "Metropolitan Ave (Leavenworth)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.39,
+      "updated": "2026-11-24T17:33:53.472Z",
+      "is_estimate": false
     },
     {
       "id": "124378",
       "name": "Casey's General Store",
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
+      "price": 3.39,
+      "updated": "2026-11-24T20:46:23.740Z",
+      "is_estimate": false
     },
     {
       "id": "35573",
       "name": "Casey's",
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
+      "price": 3.39,
+      "updated": "2026-11-24T20:45:38.723Z",
+      "is_estimate": false
     },
     {
       "id": "147917",
       "name": "BP / Amoco",
       "loc": "601 S Main St (Lansing)",
       "address": "601 S Main St (Lansing)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
+      "price": 3.39,
+      "updated": "2026-11-24T19:01:16.993Z",
+      "is_estimate": false
+    },
+    {
+      "id": "132624",
+      "name": "Shell",
+      "loc": "Spruce St (Leavenworth)",
+      "address": "788 Spruce St (Leavenworth)",
+      "price": 3.49,
+      "updated": "2026-11-24T12:03:10.884Z",
+      "is_estimate": false
     },
     {
       "id": "129028",
@@ -101,38 +128,11 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": true
     },
     {
-      "id": "103082",
-      "name": "Fav Trip",
-      "loc": "1300 S 4th St (Leavenworth)",
-      "address": "1300 S 4th St (Leavenworth)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
-    },
-    {
       "id": "143099",
       "name": "Hilltop Market / 66",
       "loc": "Easton-Tongie Loop (Easton)",
-      "address": "Easton-Tongie Loop (Easton)",
+      "address": "21315 Easton Rd (Easton)",
       "price": 3.91,
-      "updated": null,
-      "is_estimate": true
-    },
-    {
-      "id": "155402",
-      "name": "Sam's Club Fuel",
-      "loc": "Parallel Pkwy Corridor",
-      "address": "Parallel Pkwy Corridor",
-      "price": 3.97,
-      "updated": null,
-      "is_estimate": true
-    },
-    {
-      "id": "132624",
-      "name": "Shell",
-      "loc": "Spruce St (Leavenworth)",
-      "address": "Spruce St (Leavenworth)",
-      "price": 3.99,
       "updated": null,
       "is_estimate": true
     }
