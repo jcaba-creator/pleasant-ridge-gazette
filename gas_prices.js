@@ -1,15 +1,24 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-25T15:00:06.461270",
-  "last_updated_human": "Wednesday, November 25, 2026 - 03:00 PM",
-  "date_header": "Wednesday, Nov 25, 2026",
+  "last_updated_iso": "2026-11-26T05:47:41.304426",
+  "last_updated_human": "Thursday, November 26, 2026 - 05:47 AM",
+  "date_header": "Thursday, Nov 26, 2026",
   "cheapest_station": {
-    "name": "Fav Trip",
-    "loc": "1300 S 4th St (Leavenworth)",
+    "name": "7-Eleven",
+    "loc": "Metropolitan Ave (Leavenworth)",
     "price": 3.29
   },
   "max_tank_savings": 9.3,
   "stations": [
+    {
+      "id": "204958",
+      "name": "7-Eleven",
+      "loc": "Metropolitan Ave (Leavenworth)",
+      "address": "609 Metropolitan Ave (Leavenworth)",
+      "price": 3.29,
+      "updated": "2026-11-25T21:15:22.470Z",
+      "is_estimate": false
+    },
     {
       "id": "103082",
       "name": "Fav Trip",
@@ -25,7 +34,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.29,
-      "updated": "2026-11-25T18:53:35.625Z",
+      "updated": "2026-11-26T03:28:29.625Z",
       "is_estimate": false
     },
     {
@@ -34,7 +43,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.33,
-      "updated": "2026-11-25T20:31:28.916Z",
+      "updated": "2026-11-26T11:30:40.056Z",
       "is_estimate": false
     },
     {
@@ -52,16 +61,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Main Post (Ft. Leavenworth)",
       "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.35,
-      "updated": "2026-11-24T16:03:48.690Z",
-      "is_estimate": false
-    },
-    {
-      "id": "204958",
-      "name": "7-Eleven",
-      "loc": "Metropolitan Ave (Leavenworth)",
-      "address": "609 Metropolitan Ave (Leavenworth)",
-      "price": 3.35,
-      "updated": "2026-11-25T08:42:06.048Z",
+      "updated": "2026-11-25T22:37:05.669Z",
       "is_estimate": false
     },
     {
@@ -70,7 +70,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.36,
-      "updated": "2026-11-25T20:46:09.790Z",
+      "updated": "2026-11-26T11:46:27.000Z",
       "is_estimate": false
     },
     {
@@ -79,7 +79,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.36,
-      "updated": "2026-11-25T20:45:50.481Z",
+      "updated": "2026-11-26T10:46:21.048Z",
       "is_estimate": false
     },
     {
@@ -88,7 +88,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.39,
-      "updated": "2026-11-24T16:37:31.676Z",
+      "updated": "2026-11-26T02:21:50.055Z",
       "is_estimate": false
     },
     {
