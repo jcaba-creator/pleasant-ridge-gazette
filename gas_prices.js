@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-26T15:00:06.450525",
-  "last_updated_human": "Thursday, November 26, 2026 - 03:00 PM",
-  "date_header": "Thursday, Nov 26, 2026",
+  "last_updated_iso": "2026-11-27T05:00:05.268117",
+  "last_updated_human": "Friday, November 27, 2026 - 05:00 AM",
+  "date_header": "Friday, Nov 27, 2026",
   "cheapest_station": {
     "name": "7-Eleven",
     "loc": "Metropolitan Ave (Leavenworth)",
@@ -25,7 +25,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-11-25T12:35:41.954Z",
+      "updated": "2026-11-27T10:38:36.715Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.33,
-      "updated": "2026-11-26T19:31:20.106Z",
+      "updated": "2026-11-27T10:31:19.438Z",
       "is_estimate": false
     },
     {
@@ -70,7 +70,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.36,
-      "updated": "2026-11-26T19:46:00.633Z",
+      "updated": "2026-11-27T09:46:48.041Z",
       "is_estimate": false
     },
     {
@@ -79,7 +79,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.36,
-      "updated": "2026-11-26T20:46:01.277Z",
+      "updated": "2026-11-27T10:46:48.772Z",
       "is_estimate": false
     },
     {
