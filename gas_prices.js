@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-11-28T15:00:06.577890",
-  "last_updated_human": "Saturday, November 28, 2026 - 03:00 PM",
-  "date_header": "Saturday, Nov 28, 2026",
+  "last_updated_iso": "2026-11-29T05:00:05.872610",
+  "last_updated_human": "Sunday, November 29, 2026 - 05:00 AM",
+  "date_header": "Sunday, Nov 29, 2026",
   "cheapest_station": {
     "name": "Sam's Club Fuel",
     "loc": "Parallel Pkwy Corridor",
@@ -16,7 +16,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.25,
-      "updated": "2026-11-27T16:58:37.798Z",
+      "updated": "2026-11-29T03:48:52.618Z",
       "is_estimate": false
     },
     {
@@ -25,7 +25,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.27,
-      "updated": "2026-11-28T19:00:38.397Z",
+      "updated": "2026-11-29T09:31:39.413Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-11-28T12:49:03.009Z",
+      "updated": "2026-11-28T21:57:05.895Z",
       "is_estimate": false
     },
     {
@@ -79,7 +79,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.31,
-      "updated": "2026-11-28T20:45:43.073Z",
+      "updated": "2026-11-29T10:51:54.030Z",
       "is_estimate": false
     },
     {
@@ -88,7 +88,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.31,
-      "updated": "2026-11-28T20:45:29.766Z",
+      "updated": "2026-11-29T09:46:38.811Z",
       "is_estimate": false
     },
     {
