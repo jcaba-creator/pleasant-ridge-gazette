@@ -1,31 +1,31 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-12-03T05:08:11.994558",
-  "last_updated_human": "Thursday, December 03, 2026 - 05:08 AM",
+  "last_updated_iso": "2026-12-03T15:00:05.865635",
+  "last_updated_human": "Thursday, December 03, 2026 - 03:00 PM",
   "date_header": "Thursday, Dec 03, 2026",
   "cheapest_station": {
-    "name": "Sam's Club Fuel",
-    "loc": "Parallel Pkwy Corridor",
+    "name": "Murphy USA (Walmart)",
+    "loc": "10th Ave / Eisenhower (Leavenworth)",
     "price": 3.15
   },
   "max_tank_savings": 11.4,
   "stations": [
+    {
+      "id": "186732",
+      "name": "Murphy USA (Walmart)",
+      "loc": "10th Ave / Eisenhower (Leavenworth)",
+      "address": "1050 Eisenhower Road (Leavenworth)",
+      "price": 3.15,
+      "updated": "2026-12-03T20:30:34.989Z",
+      "is_estimate": false
+    },
     {
       "id": "155402",
       "name": "Sam's Club Fuel",
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.15,
-      "updated": "2026-12-02T19:26:18.758Z",
-      "is_estimate": false
-    },
-    {
-      "id": "186732",
-      "name": "Murphy USA (Walmart)",
-      "loc": "10th Ave / Eisenhower (Leavenworth)",
-      "address": "1050 Eisenhower Road (Leavenworth)",
-      "price": 3.17,
-      "updated": "2026-12-03T10:31:49.616Z",
+      "updated": "2026-12-03T14:23:43.552Z",
       "is_estimate": false
     },
     {
@@ -34,7 +34,16 @@ window.GAZETTE_GAS_FEED = {
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
       "price": 3.19,
-      "updated": "2026-12-03T09:22:42.938Z",
+      "updated": "2026-12-03T19:16:21.504Z",
+      "is_estimate": false
+    },
+    {
+      "id": "96594",
+      "name": "AAFES Express",
+      "loc": "Main Post (Ft. Leavenworth)",
+      "address": "335 Kansas Ave (Fort Leavenworth)",
+      "price": 3.19,
+      "updated": "2026-12-03T19:26:33.138Z",
       "is_estimate": false
     },
     {
@@ -43,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.19,
-      "updated": "2026-12-03T08:11:13.827Z",
+      "updated": "2026-12-03T19:24:47.962Z",
       "is_estimate": false
     },
     {
@@ -61,7 +70,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.23,
-      "updated": "2026-12-02T19:12:41.904Z",
+      "updated": "2026-12-03T19:13:49.883Z",
       "is_estimate": false
     },
     {
@@ -70,7 +79,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.23,
-      "updated": "2026-12-03T10:46:35.972Z",
+      "updated": "2026-12-03T20:46:20.050Z",
       "is_estimate": false
     },
     {
@@ -79,16 +88,16 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.23,
-      "updated": "2026-12-03T09:46:43.429Z",
+      "updated": "2026-12-03T19:45:32.511Z",
       "is_estimate": false
     },
     {
-      "id": "96594",
-      "name": "AAFES Express",
-      "loc": "Main Post (Ft. Leavenworth)",
-      "address": "335 Kansas Ave (Fort Leavenworth)",
-      "price": 3.29,
-      "updated": "2026-12-03T08:24:45.199Z",
+      "id": "147917",
+      "name": "BP / Amoco",
+      "loc": "601 S Main St (Lansing)",
+      "address": "601 S Main St (Lansing)",
+      "price": 3.23,
+      "updated": "2026-12-03T19:10:42.567Z",
       "is_estimate": false
     },
     {
@@ -97,7 +106,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-12-03T08:24:29.630Z",
+      "updated": "2026-12-03T19:18:57.426Z",
       "is_estimate": false
     },
     {
@@ -108,15 +117,6 @@ window.GAZETTE_GAS_FEED = {
       "price": 3.29,
       "updated": "2026-12-03T08:11:45.001Z",
       "is_estimate": false
-    },
-    {
-      "id": "147917",
-      "name": "BP / Amoco",
-      "loc": "601 S Main St (Lansing)",
-      "address": "601 S Main St (Lansing)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
     },
     {
       "id": "129028",
