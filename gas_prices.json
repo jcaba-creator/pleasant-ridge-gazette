@@ -1,22 +1,31 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-12-01T05:00:04.919883",
-  "last_updated_human": "Tuesday, December 01, 2026 - 05:00 AM",
-  "date_header": "Tuesday, Dec 01, 2026",
+  "last_updated_iso": "2026-12-03T05:08:11.994558",
+  "last_updated_human": "Thursday, December 03, 2026 - 05:08 AM",
+  "date_header": "Thursday, Dec 03, 2026",
   "cheapest_station": {
-    "name": "Murphy USA (Walmart)",
-    "loc": "10th Ave / Eisenhower (Leavenworth)",
-    "price": 3.22
+    "name": "Sam's Club Fuel",
+    "loc": "Parallel Pkwy Corridor",
+    "price": 3.15
   },
-  "max_tank_savings": 10.35,
+  "max_tank_savings": 11.4,
   "stations": [
+    {
+      "id": "155402",
+      "name": "Sam's Club Fuel",
+      "loc": "Parallel Pkwy Corridor",
+      "address": "10580 Parallel Pkwy (Kansas City)",
+      "price": 3.15,
+      "updated": "2026-12-02T19:26:18.758Z",
+      "is_estimate": false
+    },
     {
       "id": "186732",
       "name": "Murphy USA (Walmart)",
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
-      "price": 3.22,
-      "updated": "2026-12-01T09:31:20.177Z",
+      "price": 3.17,
+      "updated": "2026-12-03T10:31:49.616Z",
       "is_estimate": false
     },
     {
@@ -24,44 +33,8 @@
       "name": "Sunoco",
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
-      "price": 3.25,
-      "updated": "2026-11-30T17:14:13.652Z",
-      "is_estimate": false
-    },
-    {
-      "id": "96594",
-      "name": "AAFES Express",
-      "loc": "Main Post (Ft. Leavenworth)",
-      "address": "335 Kansas Ave (Fort Leavenworth)",
-      "price": 3.25,
-      "updated": "2026-11-29T13:38:42.633Z",
-      "is_estimate": false
-    },
-    {
-      "id": "155402",
-      "name": "Sam's Club Fuel",
-      "loc": "Parallel Pkwy Corridor",
-      "address": "10580 Parallel Pkwy (Kansas City)",
-      "price": 3.25,
-      "updated": "2026-11-30T22:09:54.712Z",
-      "is_estimate": false
-    },
-    {
-      "id": "124378",
-      "name": "Casey's General Store",
-      "loc": "2100 S 4th St (Leavenworth)",
-      "address": "2100 S 4th St (Leavenworth)",
-      "price": 3.28,
-      "updated": "2026-12-01T10:47:07.364Z",
-      "is_estimate": false
-    },
-    {
-      "id": "35573",
-      "name": "Casey's",
-      "loc": "2004 Spruce St (Leavenworth)",
-      "address": "2004 Spruce St (Leavenworth)",
-      "price": 3.28,
-      "updated": "2026-12-01T10:46:30.376Z",
+      "price": 3.19,
+      "updated": "2026-12-03T09:22:42.938Z",
       "is_estimate": false
     },
     {
@@ -69,17 +42,53 @@
       "name": "7-Eleven",
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
-      "price": 3.29,
-      "updated": "2026-11-30T17:21:38.691Z",
+      "price": 3.19,
+      "updated": "2026-12-03T08:11:13.827Z",
       "is_estimate": false
     },
     {
-      "id": "147917",
-      "name": "BP / Amoco",
-      "loc": "601 S Main St (Lansing)",
-      "address": "601 S Main St (Lansing)",
+      "id": "132625",
+      "name": "Dillons Fuel Center",
+      "loc": "Eisenhower Rd (Leavenworth)",
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.2,
+      "updated": "2026-12-03T01:10:14.153Z",
+      "is_estimate": false
+    },
+    {
+      "id": "202132",
+      "name": "QuikTrip",
+      "loc": "1205 N Main St (Lansing)",
+      "address": "1205 N Main St (Lansing)",
+      "price": 3.23,
+      "updated": "2026-12-02T19:12:41.904Z",
+      "is_estimate": false
+    },
+    {
+      "id": "124378",
+      "name": "Casey's General Store",
+      "loc": "2100 S 4th St (Leavenworth)",
+      "address": "2100 S 4th St (Leavenworth)",
+      "price": 3.23,
+      "updated": "2026-12-03T10:46:35.972Z",
+      "is_estimate": false
+    },
+    {
+      "id": "35573",
+      "name": "Casey's",
+      "loc": "2004 Spruce St (Leavenworth)",
+      "address": "2004 Spruce St (Leavenworth)",
+      "price": 3.23,
+      "updated": "2026-12-03T09:46:43.429Z",
+      "is_estimate": false
+    },
+    {
+      "id": "96594",
+      "name": "AAFES Express",
+      "loc": "Main Post (Ft. Leavenworth)",
+      "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.29,
-      "updated": "2026-12-01T00:58:31.394Z",
+      "updated": "2026-12-03T08:24:45.199Z",
       "is_estimate": false
     },
     {
@@ -88,7 +97,7 @@
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-12-01T07:29:38.082Z",
+      "updated": "2026-12-03T08:24:29.630Z",
       "is_estimate": false
     },
     {
@@ -97,23 +106,14 @@
       "loc": "Spruce St (Leavenworth)",
       "address": "788 Spruce St (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-12-01T07:29:29.505Z",
+      "updated": "2026-12-03T08:11:45.001Z",
       "is_estimate": false
     },
     {
-      "id": "202132",
-      "name": "QuikTrip",
-      "loc": "1205 N Main St (Lansing)",
-      "address": "1205 N Main St (Lansing)",
-      "price": 3.31,
-      "updated": "2026-12-01T07:28:41.510Z",
-      "is_estimate": false
-    },
-    {
-      "id": "132625",
-      "name": "Dillons Fuel Center",
-      "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "720 Eisenhower Rd (Leavenworth)",
+      "id": "147917",
+      "name": "BP / Amoco",
+      "loc": "601 S Main St (Lansing)",
+      "address": "601 S Main St (Lansing)",
       "price": 3.89,
       "updated": null,
       "is_estimate": true
