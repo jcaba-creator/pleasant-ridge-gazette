@@ -1,22 +1,31 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-12-04T05:00:05.215679",
-  "last_updated_human": "Friday, December 04, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-12-04T15:00:05.342341",
+  "last_updated_human": "Friday, December 04, 2026 - 03:00 PM",
   "date_header": "Friday, Dec 04, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
     "loc": "10th Ave / Eisenhower (Leavenworth)",
-    "price": 3.15
+    "price": 3.13
   },
-  "max_tank_savings": 11.4,
+  "max_tank_savings": 11.7,
   "stations": [
     {
       "id": "186732",
       "name": "Murphy USA (Walmart)",
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
+      "price": 3.13,
+      "updated": "2026-12-04T20:00:59.888Z",
+      "is_estimate": false
+    },
+    {
+      "id": "103082",
+      "name": "Fav Trip",
+      "loc": "1300 S 4th St (Leavenworth)",
+      "address": "1300 S 4th St (Leavenworth)",
       "price": 3.15,
-      "updated": "2026-12-04T10:31:31.832Z",
+      "updated": "2026-12-04T16:26:49.278Z",
       "is_estimate": false
     },
     {
@@ -47,12 +56,21 @@
       "is_estimate": false
     },
     {
+      "id": "132625",
+      "name": "Dillons Fuel Center",
+      "loc": "Eisenhower Rd (Leavenworth)",
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.18,
+      "updated": "2026-12-04T14:48:40.632Z",
+      "is_estimate": false
+    },
+    {
       "id": "124378",
       "name": "Casey's General Store",
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.18,
-      "updated": "2026-12-04T10:46:40.602Z",
+      "updated": "2026-12-04T20:46:41.952Z",
       "is_estimate": false
     },
     {
@@ -61,7 +79,7 @@
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.18,
-      "updated": "2026-12-04T09:46:14.442Z",
+      "updated": "2026-12-04T20:46:06.637Z",
       "is_estimate": false
     },
     {
@@ -74,21 +92,12 @@
       "is_estimate": false
     },
     {
-      "id": "132625",
-      "name": "Dillons Fuel Center",
-      "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "720 Eisenhower Rd (Leavenworth)",
-      "price": 3.2,
-      "updated": "2026-12-03T01:10:14.153Z",
-      "is_estimate": false
-    },
-    {
       "id": "202132",
       "name": "QuikTrip",
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
-      "price": 3.23,
-      "updated": "2026-12-03T21:50:12.363Z",
+      "price": 3.19,
+      "updated": "2026-12-04T15:10:26.626Z",
       "is_estimate": false
     },
     {
@@ -96,8 +105,8 @@
       "name": "BP / Amoco",
       "loc": "601 S Main St (Lansing)",
       "address": "601 S Main St (Lansing)",
-      "price": 3.23,
-      "updated": "2026-12-03T21:55:08.352Z",
+      "price": 3.19,
+      "updated": "2026-12-04T17:21:23.187Z",
       "is_estimate": false
     },
     {
@@ -107,15 +116,6 @@
       "address": "109 4H Rd (Lansing)",
       "price": 3.28,
       "updated": "2026-12-03T21:55:32.083Z",
-      "is_estimate": false
-    },
-    {
-      "id": "103082",
-      "name": "Fav Trip",
-      "loc": "1300 S 4th St (Leavenworth)",
-      "address": "1300 S 4th St (Leavenworth)",
-      "price": 3.29,
-      "updated": "2026-12-04T10:20:07.934Z",
       "is_estimate": false
     },
     {
