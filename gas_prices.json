@@ -1,8 +1,8 @@
 {
   "status": "success",
-  "last_updated_iso": "2026-12-03T15:00:05.865635",
-  "last_updated_human": "Thursday, December 03, 2026 - 03:00 PM",
-  "date_header": "Thursday, Dec 03, 2026",
+  "last_updated_iso": "2026-12-04T05:00:05.215679",
+  "last_updated_human": "Friday, December 04, 2026 - 05:00 AM",
+  "date_header": "Friday, Dec 04, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
     "loc": "10th Ave / Eisenhower (Leavenworth)",
@@ -16,7 +16,7 @@
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.15,
-      "updated": "2026-12-03T20:30:34.989Z",
+      "updated": "2026-12-04T10:31:31.832Z",
       "is_estimate": false
     },
     {
@@ -25,7 +25,7 @@
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.15,
-      "updated": "2026-12-03T14:23:43.552Z",
+      "updated": "2026-12-04T04:29:15.238Z",
       "is_estimate": false
     },
     {
@@ -33,8 +33,35 @@
       "name": "Sunoco",
       "loc": "501 Limit St (Leavenworth)",
       "address": "501 Limit St (Leavenworth)",
-      "price": 3.19,
-      "updated": "2026-12-03T19:16:21.504Z",
+      "price": 3.17,
+      "updated": "2026-12-04T03:10:40.616Z",
+      "is_estimate": false
+    },
+    {
+      "id": "204958",
+      "name": "7-Eleven",
+      "loc": "Metropolitan Ave (Leavenworth)",
+      "address": "609 Metropolitan Ave (Leavenworth)",
+      "price": 3.17,
+      "updated": "2026-12-03T21:34:49.951Z",
+      "is_estimate": false
+    },
+    {
+      "id": "124378",
+      "name": "Casey's General Store",
+      "loc": "2100 S 4th St (Leavenworth)",
+      "address": "2100 S 4th St (Leavenworth)",
+      "price": 3.18,
+      "updated": "2026-12-04T10:46:40.602Z",
+      "is_estimate": false
+    },
+    {
+      "id": "35573",
+      "name": "Casey's",
+      "loc": "2004 Spruce St (Leavenworth)",
+      "address": "2004 Spruce St (Leavenworth)",
+      "price": 3.18,
+      "updated": "2026-12-04T09:46:14.442Z",
       "is_estimate": false
     },
     {
@@ -43,16 +70,7 @@
       "loc": "Main Post (Ft. Leavenworth)",
       "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.19,
-      "updated": "2026-12-03T19:26:33.138Z",
-      "is_estimate": false
-    },
-    {
-      "id": "204958",
-      "name": "7-Eleven",
-      "loc": "Metropolitan Ave (Leavenworth)",
-      "address": "609 Metropolitan Ave (Leavenworth)",
-      "price": 3.19,
-      "updated": "2026-12-03T19:24:47.962Z",
+      "updated": "2026-12-03T21:23:47.448Z",
       "is_estimate": false
     },
     {
@@ -70,25 +88,7 @@
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.23,
-      "updated": "2026-12-03T19:13:49.883Z",
-      "is_estimate": false
-    },
-    {
-      "id": "124378",
-      "name": "Casey's General Store",
-      "loc": "2100 S 4th St (Leavenworth)",
-      "address": "2100 S 4th St (Leavenworth)",
-      "price": 3.23,
-      "updated": "2026-12-03T20:46:20.050Z",
-      "is_estimate": false
-    },
-    {
-      "id": "35573",
-      "name": "Casey's",
-      "loc": "2004 Spruce St (Leavenworth)",
-      "address": "2004 Spruce St (Leavenworth)",
-      "price": 3.23,
-      "updated": "2026-12-03T19:45:32.511Z",
+      "updated": "2026-12-03T21:50:12.363Z",
       "is_estimate": false
     },
     {
@@ -97,7 +97,16 @@
       "loc": "601 S Main St (Lansing)",
       "address": "601 S Main St (Lansing)",
       "price": 3.23,
-      "updated": "2026-12-03T19:10:42.567Z",
+      "updated": "2026-12-03T21:55:08.352Z",
+      "is_estimate": false
+    },
+    {
+      "id": "129028",
+      "name": "Cenex",
+      "loc": "109 4H Rd (Lansing)",
+      "address": "109 4H Rd (Lansing)",
+      "price": 3.28,
+      "updated": "2026-12-03T21:55:32.083Z",
       "is_estimate": false
     },
     {
@@ -106,7 +115,7 @@
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-12-03T19:18:57.426Z",
+      "updated": "2026-12-04T10:20:07.934Z",
       "is_estimate": false
     },
     {
@@ -115,17 +124,8 @@
       "loc": "Spruce St (Leavenworth)",
       "address": "788 Spruce St (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-12-03T08:11:45.001Z",
+      "updated": "2026-12-04T10:19:59.159Z",
       "is_estimate": false
-    },
-    {
-      "id": "129028",
-      "name": "Cenex",
-      "loc": "109 4H Rd (Lansing)",
-      "address": "109 4H Rd (Lansing)",
-      "price": 3.89,
-      "updated": null,
-      "is_estimate": true
     },
     {
       "id": "143099",
