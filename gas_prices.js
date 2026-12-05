@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-12-04T15:00:05.342341",
-  "last_updated_human": "Friday, December 04, 2026 - 03:00 PM",
-  "date_header": "Friday, Dec 04, 2026",
+  "last_updated_iso": "2026-12-05T05:00:04.907896",
+  "last_updated_human": "Saturday, December 05, 2026 - 05:00 AM",
+  "date_header": "Saturday, Dec 05, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
     "loc": "10th Ave / Eisenhower (Leavenworth)",
@@ -16,7 +16,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.13,
-      "updated": "2026-12-04T20:00:59.888Z",
+      "updated": "2026-12-05T09:31:23.659Z",
       "is_estimate": false
     },
     {
@@ -25,7 +25,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1300 S 4th St (Leavenworth)",
       "address": "1300 S 4th St (Leavenworth)",
       "price": 3.15,
-      "updated": "2026-12-04T16:26:49.278Z",
+      "updated": "2026-12-04T22:56:37.116Z",
       "is_estimate": false
     },
     {
@@ -34,7 +34,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.15,
-      "updated": "2026-12-04T04:29:15.238Z",
+      "updated": "2026-12-05T04:06:18.678Z",
       "is_estimate": false
     },
     {
@@ -52,7 +52,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Metropolitan Ave (Leavenworth)",
       "address": "609 Metropolitan Ave (Leavenworth)",
       "price": 3.17,
-      "updated": "2026-12-03T21:34:49.951Z",
+      "updated": "2026-12-04T22:56:44.518Z",
       "is_estimate": false
     },
     {
@@ -70,7 +70,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.18,
-      "updated": "2026-12-04T20:46:41.952Z",
+      "updated": "2026-12-05T09:46:21.352Z",
       "is_estimate": false
     },
     {
@@ -79,7 +79,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.18,
-      "updated": "2026-12-04T20:46:06.637Z",
+      "updated": "2026-12-05T10:46:53.313Z",
       "is_estimate": false
     },
     {
@@ -88,7 +88,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Main Post (Ft. Leavenworth)",
       "address": "335 Kansas Ave (Fort Leavenworth)",
       "price": 3.19,
-      "updated": "2026-12-03T21:23:47.448Z",
+      "updated": "2026-12-04T22:57:37.832Z",
       "is_estimate": false
     },
     {
@@ -97,7 +97,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "1205 N Main St (Lansing)",
       "address": "1205 N Main St (Lansing)",
       "price": 3.19,
-      "updated": "2026-12-04T15:10:26.626Z",
+      "updated": "2026-12-04T22:57:30.945Z",
       "is_estimate": false
     },
     {
@@ -124,7 +124,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Spruce St (Leavenworth)",
       "address": "788 Spruce St (Leavenworth)",
       "price": 3.29,
-      "updated": "2026-12-04T10:19:59.159Z",
+      "updated": "2026-12-05T06:56:52.504Z",
       "is_estimate": false
     },
     {
