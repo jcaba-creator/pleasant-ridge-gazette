@@ -1,7 +1,7 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-12-06T05:00:05.512062",
-  "last_updated_human": "Sunday, December 06, 2026 - 05:00 AM",
+  "last_updated_iso": "2026-12-06T15:00:06.200001",
+  "last_updated_human": "Sunday, December 06, 2026 - 03:00 PM",
   "date_header": "Sunday, Dec 06, 2026",
   "cheapest_station": {
     "name": "Murphy USA (Walmart)",
@@ -16,7 +16,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "10th Ave / Eisenhower (Leavenworth)",
       "address": "1050 Eisenhower Road (Leavenworth)",
       "price": 3.13,
-      "updated": "2026-12-06T10:02:34.154Z",
+      "updated": "2026-12-06T20:30:39.489Z",
       "is_estimate": false
     },
     {
@@ -43,7 +43,16 @@ window.GAZETTE_GAS_FEED = {
       "loc": "Parallel Pkwy Corridor",
       "address": "10580 Parallel Pkwy (Kansas City)",
       "price": 3.15,
-      "updated": "2026-12-06T04:02:11.250Z",
+      "updated": "2026-12-06T20:07:37.949Z",
+      "is_estimate": false
+    },
+    {
+      "id": "132625",
+      "name": "Dillons Fuel Center",
+      "loc": "Eisenhower Rd (Leavenworth)",
+      "address": "720 Eisenhower Rd (Leavenworth)",
+      "price": 3.16,
+      "updated": "2026-12-06T20:50:27.099Z",
       "is_estimate": false
     },
     {
@@ -70,7 +79,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2100 S 4th St (Leavenworth)",
       "address": "2100 S 4th St (Leavenworth)",
       "price": 3.17,
-      "updated": "2026-12-06T10:01:32.563Z",
+      "updated": "2026-12-06T19:45:35.950Z",
       "is_estimate": false
     },
     {
@@ -79,16 +88,7 @@ window.GAZETTE_GAS_FEED = {
       "loc": "2004 Spruce St (Leavenworth)",
       "address": "2004 Spruce St (Leavenworth)",
       "price": 3.17,
-      "updated": "2026-12-06T09:59:49.915Z",
-      "is_estimate": false
-    },
-    {
-      "id": "132625",
-      "name": "Dillons Fuel Center",
-      "loc": "Eisenhower Rd (Leavenworth)",
-      "address": "720 Eisenhower Rd (Leavenworth)",
-      "price": 3.18,
-      "updated": "2026-12-04T14:48:40.632Z",
+      "updated": "2026-12-06T20:46:34.588Z",
       "is_estimate": false
     },
     {
@@ -101,15 +101,6 @@ window.GAZETTE_GAS_FEED = {
       "is_estimate": false
     },
     {
-      "id": "147917",
-      "name": "BP / Amoco",
-      "loc": "601 S Main St (Lansing)",
-      "address": "601 S Main St (Lansing)",
-      "price": 3.19,
-      "updated": "2026-12-04T17:21:23.187Z",
-      "is_estimate": false
-    },
-    {
       "id": "132624",
       "name": "Shell",
       "loc": "Spruce St (Leavenworth)",
@@ -117,6 +108,15 @@ window.GAZETTE_GAS_FEED = {
       "price": 3.29,
       "updated": "2026-12-06T10:40:02.330Z",
       "is_estimate": false
+    },
+    {
+      "id": "147917",
+      "name": "BP / Amoco",
+      "loc": "601 S Main St (Lansing)",
+      "address": "601 S Main St (Lansing)",
+      "price": 3.89,
+      "updated": null,
+      "is_estimate": true
     },
     {
       "id": "129028",
