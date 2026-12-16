@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T08:56:12.157565-06:00",
-  "updatedHuman": "Wednesday, Dec 16, 2026 · 8:56 AM CT",
+  "updatedAt": "2026-12-16T09:02:49.818847-06:00",
+  "updatedHuman": "Wednesday, Dec 16, 2026 · 9:02 AM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 4,
   "exceptions": [
@@ -49,16 +49,24 @@
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 24°F (soil 23°F), max gust 28 mph, Stranger Creek 3.1 ft, US AQI 38.",
+      "detail": "48h low 24°F (soil 23°F), max gust 28 mph, Stranger Creek 3.1 ft, US AQI 37.",
       "status": "amber"
     }
   ],
   "signals": {
     "strangerCreekFt": 3.1,
+    "strangerCreekTonganoxieFt": 2.96,
+    "kansasRiverDeSotoFt": 6.82,
+    "spcConvective": "None",
+    "spcFireWeather": "None",
+    "eiaFuelTrend": {
+      "usRegular": null,
+      "usDiesel": null
+    },
     "minAirTemp48hF": 23.9,
     "minSoilTemp48hF": 22.8,
     "maxWindGust24hMph": 28.2,
-    "usAqi": 38,
+    "usAqi": 37,
     "usd449Upcoming72h": [
       "Thu, Dec 17: PRES Holiday Parties @ 2:15",
       "Fri, Dec 18: 1/2 Day Grading",
@@ -79,6 +87,6 @@
   },
   "notification": {
     "sent": false,
-    "channels": []
+    "reason": "no_new_alerts"
   }
 }

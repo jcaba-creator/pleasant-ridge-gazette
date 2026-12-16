@@ -21,6 +21,7 @@ import re
 import smtplib
 import ssl
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 
@@ -39,7 +40,11 @@ STATE_PATH = os.path.join(GAZETTE_DIR, "data", "alert_state.json")
 # Upstream endpoints
 NWS_GRID_URL = "https://api.weather.gov/gridpoints/EAX/34,68/forecast/hourly"
 NWS_ALERTS_URL = "https://api.weather.gov/alerts/active?zone=KSZ103"
-USGS_URL = "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=06891850&parameterCd=00065"
+USGS_URL = "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=06891850,06892000,06892350&parameterCd=00065"
+SPC_CONV_URL = "https://www.spc.noaa.gov/products/outlook/day1otlk_cat.lyr.geojson"
+SPC_FIRE_URL = "https://www.spc.noaa.gov/products/fire_wx/day1fw_windrh.lyr.geojson"
+EIA_RSS_URL = "https://www.eia.gov/petroleum/gasdiesel/includes/gas_diesel_rss.xml"
+EASTON_LON, EASTON_LAT = -95.115, 39.345
 OPEN_METEO_URL = (
     "https://api.open-meteo.com/v1/forecast"
     "?latitude=39.345&longitude=-95.115"
@@ -71,6 +76,61 @@ def load_local_json(rel_path):
         except Exception:
             pass
     return {}
+
+
+def _point_in_ring(lon, lat, ring):
+    inside = False
+    n = len(ring)
+    if n < 3:
+        return False
+    j = n - 1
+    for i in range(n):
+        xi, yi = ring[i][0], ring[i][1]
+        xj, yj = ring[j][0], ring[j][1]
+        if ((yi > lat) != (yj > lat)) and (lon < (xj - xi) * (lat - yi) / ((yj - yi) or 1e-12) + xi):
+            inside = not inside
+        j = i
+    return inside
+
+
+def _point_in_geom(lon, lat, geom):
+    if not geom:
+        return False
+    gtype = geom.get("type")
+    coords = geom.get("coordinates", [])
+    if gtype == "Polygon":
+        return bool(coords and _point_in_ring(lon, lat, coords[0]))
+    if gtype == "MultiPolygon":
+        return any(poly and _point_in_ring(lon, lat, poly[0]) for poly in coords)
+    if gtype == "GeometryCollection":
+        return any(_point_in_geom(lon, lat, g) for g in geom.get("geometries", []))
+    return False
+
+
+def check_spc_outlook(url):
+    gj = fetch_json(url, timeout=10)
+    matched = []
+    for feat in gj.get("features", []):
+        if _point_in_geom(EASTON_LON, EASTON_LAT, feat.get("geometry")):
+            props = feat.get("properties", {})
+            lbl = props.get("LABEL") or props.get("LABEL2") or props.get("DN")
+            if lbl:
+                matched.append(str(lbl))
+    return matched
+
+
+def fetch_eia_fuel_trend():
+    req = urllib.request.Request(EIA_RSS_URL, headers={"User-Agent": "ThePleasantRidgeGazette/2.0"})
+    with urllib.request.urlopen(req, timeout=10) as r:
+        xml_bytes = r.read()
+    root = ET.fromstring(xml_bytes)
+    text = " ".join((el.text or "") for el in root.iter() if el.text)
+    reg_m = re.search(r"Regular.*?\$(\d+\.\d+)", text, re.I | re.S)
+    dsl_m = re.search(r"Diesel.*?\$(\d+\.\d+)", text, re.I | re.S)
+    return {
+        "usRegular": float(reg_m.group(1)) if reg_m else None,
+        "usDiesel": float(dsl_m.group(1)) if dsl_m else None,
+    }
 
 
 def parse_usd449_upcoming(usd449, now_ct):
@@ -169,19 +229,30 @@ def main():
     exceptions = []
     signals = {}
 
-    # 1. USGS Stranger Creek (06891850)
+    # 1. USGS Multi-Gauge Hydrology (06891850 Easton, 06892000 Tonganoxie, 06892350 DeSoto)
     creek_ft = None
+    tong_ft = None
+    desoto_ft = None
     try:
         u = fetch_json(USGS_URL)
-        series = u.get("value", {}).get("timeSeries", [])
-        if series:
-            val = series[0].get("values", [{}])[0].get("value", [{}])[0].get("value")
-            if val is not None:
-                creek_ft = float(val)
+        for s in u.get("value", {}).get("timeSeries", []):
+            code = s.get("sourceInfo", {}).get("siteCode", [{}])[0].get("value")
+            val = s.get("values", [{}])[0].get("value", [{}])[0].get("value")
+            if val is None:
+                continue
+            fval = float(val)
+            if code == "06891850":
+                creek_ft = fval
+            elif code == "06892000":
+                tong_ft = fval
+            elif code == "06892350":
+                desoto_ft = fval
     except Exception as e:
         print(f"[WARN] USGS fetch: {e}")
 
     signals["strangerCreekFt"] = creek_ft
+    signals["strangerCreekTonganoxieFt"] = tong_ft
+    signals["kansasRiverDeSotoFt"] = desoto_ft
     if creek_ft is not None:
         if creek_ft >= 15.0:
             exceptions.append({
@@ -201,6 +272,56 @@ def main():
                 "summary": "Monitor Easton bridge approaches; avoid low-water crossings after heavy rain.",
                 "zone": "Zone 4: On the Road",
             })
+    if (tong_ft is not None and tong_ft >= 15.0) or (desoto_ft is not None and desoto_ft >= 18.0):
+        exceptions.append({
+            "id": "hydro-basin-amber",
+            "severity": "AMBER",
+            "category": "Basin Hydrology",
+            "title": "Downstream River Basin Elevated",
+            "summary": f"Tonganoxie {tong_ft or 0:.1f} ft / DeSoto {desoto_ft or 0:.1f} ft — monitor corridor bridges.",
+            "zone": "Zone 4: On the Road",
+        })
+
+    # 1b. NOAA SPC Day-1 Convective & Fire Weather Outlooks
+    spc_conv = []
+    spc_fire = []
+    try:
+        spc_conv = check_spc_outlook(SPC_CONV_URL)
+    except Exception as e:
+        print(f"[WARN] SPC Convective fetch: {e}")
+    try:
+        spc_fire = check_spc_outlook(SPC_FIRE_URL)
+    except Exception as e:
+        print(f"[WARN] SPC Fire fetch: {e}")
+
+    signals["spcConvective"] = spc_conv[-1] if spc_conv else "None"
+    signals["spcFireWeather"] = spc_fire[-1] if spc_fire else "None"
+    if any(x in ("SLGT", "ENH", "MDT", "HIGH") for x in spc_conv):
+        lvl = spc_conv[-1]
+        exceptions.append({
+            "id": f"spc-conv-{lvl.lower()}",
+            "severity": "RED" if lvl in ("ENH", "MDT", "HIGH") else "AMBER",
+            "category": "NOAA SPC Outlook",
+            "title": f"Severe Storm Risk ({lvl})",
+            "summary": "Easton/Leavenworth is inside a NOAA SPC Day-1 severe thunderstorm outlook.",
+            "zone": "Zone 1: AM Shift / Zone 4: On the Road",
+        })
+    if any(x in ("ELEV", "CRIT", "EXTM") for x in spc_fire):
+        lvl = spc_fire[-1]
+        exceptions.append({
+            "id": f"spc-fire-{lvl.lower()}",
+            "severity": "RED" if lvl in ("CRIT", "EXTM") else "AMBER",
+            "category": "NOAA Fire Weather",
+            "title": f"Fire Weather Risk ({lvl})",
+            "summary": "NOAA SPC Day-1 Fire Weather outlook active; strict no-burn posture.",
+            "zone": "Zone 3: PM Shift",
+        })
+
+    # 1c. EIA US Retail Gas & Diesel Trend
+    try:
+        signals["eiaFuelTrend"] = fetch_eia_fuel_trend()
+    except Exception as e:
+        print(f"[WARN] EIA RSS fetch: {e}")
 
     # 2. Open-Meteo 72h Air, Soil Temp, Wind Gusts
     min_temp_48h = None

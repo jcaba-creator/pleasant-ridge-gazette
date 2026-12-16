@@ -4684,6 +4684,10 @@
         if (sig.minSoilTemp48hF != null) chips.push(`🌱 Soil: <strong>${Math.round(sig.minSoilTemp48hF)}°F</strong>`);
         if (sig.maxWindGust24hMph != null) chips.push(`💨 24h Gust: <strong>${Math.round(sig.maxWindGust24hMph)} mph</strong>`);
         if (sig.strangerCreekFt != null) chips.push(`🌊 Stranger Creek: <strong>${Number(sig.strangerCreekFt).toFixed(1)} ft</strong>`);
+        if (sig.strangerCreekTonganoxieFt != null) chips.push(`🌊 Tonganoxie: <strong>${Number(sig.strangerCreekTonganoxieFt).toFixed(1)} ft</strong>`);
+        if (sig.spcConvective) chips.push(`⛈️ SPC Storm: <strong>${sig.spcConvective}</strong>`);
+        if (sig.spcFireWeather) chips.push(`🔥 Fire Wx: <strong>${sig.spcFireWeather}</strong>`);
+        if (sig.eiaFuelTrend && sig.eiaFuelTrend.usDiesel != null) chips.push(`🚛 EIA Diesel: <strong>$${Number(sig.eiaFuelTrend.usDiesel).toFixed(2)}</strong>`);
         if (sig.usAqi != null) chips.push(`🌬️ US AQI: <strong>${sig.usAqi}</strong>`);
         strip.innerHTML = chips.map(c => `<span style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:4px;padding:3px 8px;">${c}</span>`).join('');
       }
