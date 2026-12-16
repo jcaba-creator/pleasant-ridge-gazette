@@ -4711,11 +4711,6 @@
     function renderSchoolDispatch() {
       if (!activeSchoolData) return;
 
-      const weekBadge = document.getElementById('schoolWeekBadge');
-      if (weekBadge && activeSchoolData.meta && activeSchoolData.meta.dateRange) {
-        weekBadge.innerHTML = `<strong>Active Week:</strong> ${activeSchoolData.meta.dateRange} (Live Verified)`;
-      }
-
       // Update meta badge
       const weekBadge = document.getElementById('schoolWeekBadge');
       if (weekBadge && activeSchoolData.meta && activeSchoolData.meta.dateRange) {
