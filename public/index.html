@@ -3105,7 +3105,7 @@
 
     async function pollWeatherBanners() {
       try {
-        const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette.vercel.app/api/weather-forecast' : '/api/weather-forecast';
+        const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette-public.vercel.app/api/weather-forecast/' : '/api/weather-forecast';
         const resp = await fetch(fetchUrl);
         if (!resp.ok) return;
         const data = await resp.json();
@@ -3130,7 +3130,7 @@
 
     async function pollStatusBoard() {
       try {
-        const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette.vercel.app/api/status' : '/api/status';
+        const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette-public.vercel.app/api/status/' : '/api/status';
         const resp = await fetch(fetchUrl);
         if (!resp.ok) return;
         const json = await resp.json();
@@ -3151,7 +3151,7 @@
 
     async function pollIncidentsAndHydrology() {
       try {
-        const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette.vercel.app/api/incidents' : '/api/incidents';
+        const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette-public.vercel.app/api/incidents/' : '/api/incidents';
         const resp = await fetch(fetchUrl);
         if (!resp.ok) return;
         const data = await resp.json();
@@ -3218,7 +3218,7 @@
     async function pollPathogenRadar() {
       try {
         const fetchUrl = isExternalMirror 
-          ? 'https://pleasant-ridge-gazette.vercel.app/api/pathogen-radar' 
+          ? 'https://pleasant-ridge-gazette-public.vercel.app/api/pathogen-radar/' 
           : '/api/pathogen-radar';
         const resp = await fetch(fetchUrl);
         if (!resp.ok) return;
@@ -3229,6 +3229,10 @@
         const title = document.getElementById('pathogenTitle');
         const desc = document.getElementById('pathogenStatusText');
         const card = document.getElementById('pathogenCard');
+        const asOfEl = document.getElementById('pathogenAsOfText');
+        if (asOfEl && data.sampleDate) {
+          asOfEl.textContent = `As of: Week ending ${data.sampleDate} · CDC Site ID: 2697 (Daily 3 PM Sweep)`;
+        }
 
         const fluEl = document.getElementById('target_flu');
         const rsvEl = document.getElementById('target_rsv');
@@ -3273,7 +3277,7 @@
     }
 
     function dispatchAnonymousTelemetry() {
-      const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette.vercel.app/api/telemetry' : '/api/telemetry';
+      const fetchUrl = isExternalMirror ? 'https://pleasant-ridge-gazette-public.vercel.app/api/telemetry/' : '/api/telemetry';
       fetch(fetchUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -3413,16 +3417,10 @@
       }
 
       try {
-        // Try KFLV (Sherman Army Airfield / Fort Leavenworth) first
-        let obsResp = await fetch('https://api.weather.gov/stations/KFLV/observations/latest', {
+        // Use KMCI (Kansas City International, primary county reporting station)
+        const obsResp = await fetch('https://api.weather.gov/stations/KMCI/observations/latest', {
           headers: { 'Accept': 'application/geo+json' }
         });
-        if (!obsResp.ok) {
-          // Graceful fallback to KMCI (Kansas City International, primary county reporting station)
-          obsResp = await fetch('https://api.weather.gov/stations/KMCI/observations/latest', {
-            headers: { 'Accept': 'application/geo+json' }
-          });
-        }
         if (obsResp.ok) {
           const obsJson = await obsResp.json();
           obsProps = obsJson.properties || null;

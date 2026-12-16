@@ -4,7 +4,7 @@ color 0A
 cd /d "%~dp0"
 
 echo ========================================================
-echo   REFRESHING CIVIC PRICE FEEDS & DEPLOYING
+echo   REFRESHING CIVIC PRICE FEEDS ^& DEPLOYING
 echo   1. Military/Gov Mirror: https://jcaba-creator.github.io/pleasant-ridge-gazette/
 echo   2. Civilian Mobile:    https://pleasant-ridge-gazette-public.vercel.app
 echo ========================================================
