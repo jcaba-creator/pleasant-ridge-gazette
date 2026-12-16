@@ -8,7 +8,7 @@
       ]
     },
     {
-      "source": "/data/(groceries\\.js|groceries\\.json)",
+      "source": "/data/(groceries\\.js|groceries\\.json|usd449\\.js|usd449\\.json|playbook\\.js|playbook\\.json)",
       "headers": [
         { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
       ]

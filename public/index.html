@@ -2178,6 +2178,22 @@
       <div class="gazette-edition">Vol. II · Issue 42 — Easton · Fort Leavenworth · Leavenworth · Lansing</div>
     </header>
 
+    <!-- CORRIDOR PLAYBOOK & EXCEPTION RADAR -->
+    <section id="corridorPlaybookSection" style="background: #fffdf7; border: 2px solid #0f172a; border-radius: 6px; padding: 14px 16px; margin-bottom: 14px; box-shadow: 3px 3px 0 #0f172a;">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px;">
+        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+          <span id="playbookStatusPill" class="status-pill amber" style="font-size: 11px; letter-spacing: 0.04em;">EVALUATING...</span>
+          <strong style="font-family: 'Playfair Display', Georgia, serif; font-size: 17px; color: #0f172a;">Corridor Playbook &amp; Exception Radar</strong>
+          <span id="playbookUpdatedText" style="font-size: 11px; color: #475569; font-weight: 600;">Syncing live thresholds...</span>
+        </div>
+        <button type="button" id="playbookNotifyBtn" onclick="enableGazetteNotifications()" style="background: #0f172a; color: #ffffff; border: none; border-radius: 4px; padding: 6px 12px; font-size: 11px; font-weight: 700; cursor: pointer;">
+          🔔 Enable Browser Alerts
+        </button>
+      </div>
+      <div id="playbookSignalsStrip" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-size: 11px; color: #334155;"></div>
+      <div id="playbookCardsGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px;"></div>
+    </section>
+
     <!-- TOP-LEVEL DASHBOARD NAVIGATION TABS -->
     <nav class="gazette-tab-nav" aria-label="Dashboard Views">
       <button type="button" class="tab-btn active" id="tabBtnFuel" onclick="switchTab('fuel')">
@@ -2999,6 +3015,7 @@
       // Initialize Grocery & USD 449 Dispatch Engines
       initGroceryData();
       initSchoolData();
+      initPlaybookRadar();
 
       const currentHash = window.location.hash.toLowerCase();
       if (currentHash === '#groceries' || currentHash === '#market-basket' || currentHash === '#procurement') {
@@ -4603,6 +4620,108 @@
       syncFilterInputsWithState();
       syncGradeFilterUI();
       renderSchoolDispatch();
+    }
+
+    function updatePlaybookNotifyBtn() {
+      const btn = document.getElementById('playbookNotifyBtn');
+      if (!btn || typeof Notification === 'undefined') return;
+      if (Notification.permission === 'granted') {
+        btn.textContent = '🔔 Browser Alerts Active';
+        btn.style.background = '#15803d';
+      } else if (Notification.permission === 'denied') {
+        btn.textContent = '🔕 Alerts Blocked in Browser';
+        btn.style.background = '#64748b';
+      }
+    }
+
+    async function enableGazetteNotifications() {
+      if (typeof Notification === 'undefined') {
+        alert('Browser notifications are not supported in this browser.');
+        return;
+      }
+      try {
+        const perm = await Notification.requestPermission();
+        updatePlaybookNotifyBtn();
+        if (perm === 'granted') {
+          new Notification('Pleasant Ridge Gazette Alerts Active', {
+            body: 'You will be alerted when new AMBER or RED corridor exceptions trigger.'
+          });
+        }
+      } catch (e) {
+        console.warn('Notification permission error:', e);
+      }
+    }
+
+    async function initPlaybookRadar() {
+      updatePlaybookNotifyBtn();
+      let pb = window.GAZETTE_PLAYBOOK_DATA || null;
+      try {
+        const resp = await fetch(`data/playbook.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (resp.ok) pb = await resp.json();
+      } catch (e) {
+        console.warn('Playbook fetch notice:', e);
+      }
+      if (!pb) return;
+
+      const pill = document.getElementById('playbookStatusPill');
+      const upd = document.getElementById('playbookUpdatedText');
+      const strip = document.getElementById('playbookSignalsStrip');
+      const grid = document.getElementById('playbookCardsGrid');
+
+      if (pill) {
+        const st = (pb.overallStatus || 'GREEN').toUpperCase();
+        pill.className = `status-pill ${st === 'RED' ? 'red' : (st === 'AMBER' ? 'amber' : 'green')}`;
+        pill.textContent = st === 'GREEN' ? 'ALL CLEAR' : `${st} · ${pb.exceptionCount || 0} EXCEPTION${pb.exceptionCount === 1 ? '' : 'S'}`;
+      }
+      if (upd && pb.updatedHuman) {
+        upd.textContent = `Evaluated: ${pb.updatedHuman}`;
+      }
+
+      const sig = pb.signals || {};
+      if (strip) {
+        const chips = [];
+        if (sig.minAirTemp48hF != null) chips.push(`🌡️ 48h Low: <strong>${Math.round(sig.minAirTemp48hF)}°F</strong>`);
+        if (sig.minSoilTemp48hF != null) chips.push(`🌱 Soil: <strong>${Math.round(sig.minSoilTemp48hF)}°F</strong>`);
+        if (sig.maxWindGust24hMph != null) chips.push(`💨 24h Gust: <strong>${Math.round(sig.maxWindGust24hMph)} mph</strong>`);
+        if (sig.strangerCreekFt != null) chips.push(`🌊 Stranger Creek: <strong>${Number(sig.strangerCreekFt).toFixed(1)} ft</strong>`);
+        if (sig.usAqi != null) chips.push(`🌬️ US AQI: <strong>${sig.usAqi}</strong>`);
+        strip.innerHTML = chips.map(c => `<span style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:4px;padding:3px 8px;">${c}</span>`).join('');
+      }
+
+      if (grid) {
+        const exCards = (pb.exceptions || []).map(ex => {
+          const border = ex.severity === 'RED' ? '#dc2626' : '#d97706';
+          const bg = ex.severity === 'RED' ? '#fef2f2' : '#fffbeb';
+          return `<div style="background:${bg};border:1px solid ${border};border-left:4px solid ${border};border-radius:4px;padding:10px 12px;">
+            <div style="display:flex;justify-content:space-between;gap:6px;font-size:10px;font-weight:800;text-transform:uppercase;color:${border};margin-bottom:4px;">
+              <span>${ex.severity} · ${ex.category}</span>
+              <span style="color:#334155;">${ex.zone || ''}</span>
+            </div>
+            <div style="font-weight:700;font-size:13px;color:#0f172a;margin-bottom:3px;">${ex.title}</div>
+            <div style="font-size:12px;color:#334155;line-height:1.4;">${ex.summary}</div>
+          </div>`;
+        });
+        const playCards = (pb.playbookCards || []).map(pc => `<div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #0f172a;border-radius:4px;padding:10px 12px;">
+          <div style="display:flex;justify-content:space-between;gap:6px;font-size:10px;font-weight:800;text-transform:uppercase;color:#0f172a;margin-bottom:4px;">
+            <span>PLAYBOOK</span>
+            <span style="color:#475569;">${pc.zone || ''}</span>
+          </div>
+          <div style="font-weight:700;font-size:13px;color:#0f172a;margin-bottom:3px;">${pc.title}</div>
+          <div style="font-size:12px;color:#334155;line-height:1.4;">${pc.detail}</div>
+        </div>`);
+        grid.innerHTML = [...exCards, ...playCards].join('');
+      }
+
+      if (typeof Notification !== 'undefined' && Notification.permission === 'granted' && (pb.exceptions || []).length > 0) {
+        try {
+          const seen = JSON.parse(localStorage.getItem('gazette_notified_ids') || '[]');
+          const fresh = pb.exceptions.filter(e => !seen.includes(e.id));
+          if (fresh.length > 0) {
+            new Notification(`Gazette ${pb.overallStatus}: ${fresh[0].title}`, { body: fresh[0].summary });
+            localStorage.setItem('gazette_notified_ids', JSON.stringify(pb.exceptions.map(e => e.id)));
+          }
+        } catch (e) {}
+      }
     }
 
     function syncFilterInputsWithState() {
