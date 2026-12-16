@@ -1,0 +1,8 @@
+{
+  "status": "NORMAL",
+  "label": "Normal",
+  "lastAlertSubject": "Outage Restored",
+  "lastAlertAt": "2026-11-16T12:55:14Z",
+  "checkedAt": "2026-12-16T15:31:27Z",
+  "source": "Evergy Alerts (Sanitized)"
+}

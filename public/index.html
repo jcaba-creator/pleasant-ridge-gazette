@@ -4688,6 +4688,7 @@
         if (sig.spcConvective) chips.push(`⛈️ SPC Storm: <strong>${sig.spcConvective}</strong>`);
         if (sig.spcFireWeather) chips.push(`🔥 Fire Wx: <strong>${sig.spcFireWeather}</strong>`);
         if (sig.eiaFuelTrend && sig.eiaFuelTrend.usDiesel != null) chips.push(`🚛 EIA Diesel: <strong>$${Number(sig.eiaFuelTrend.usDiesel).toFixed(2)}</strong>`);
+        if (sig.powerStatus && sig.powerStatus.label) chips.push(`⚡ Evergy Power: <strong>${sig.powerStatus.label}</strong>`);
         if (sig.usAqi != null) chips.push(`🌬️ US AQI: <strong>${sig.usAqi}</strong>`);
         strip.innerHTML = chips.map(c => `<span style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:4px;padding:3px 8px;">${c}</span>`).join('');
       }

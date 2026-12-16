@@ -231,6 +231,7 @@ def main():
     gas = load_local_json("gas_prices.json")
     groceries = load_local_json(os.path.join("data", "groceries.json"))
     usd449 = load_local_json(os.path.join("data", "usd449.json"))
+    power = load_local_json(os.path.join("data", "power_status.json"))
 
     exceptions = []
     signals = {}
@@ -328,6 +329,23 @@ def main():
         signals["eiaFuelTrend"] = fetch_eia_fuel_trend()
     except Exception as e:
         print(f"[WARN] EIA RSS fetch: {e}")
+
+    # 1d. Evergy Power Status (Sanitized from Gmail Alerts)
+    if power:
+        signals["powerStatus"] = {
+            "status": power.get("status", "NORMAL"),
+            "label": power.get("label", "Normal"),
+            "lastAlertAt": power.get("lastAlertAt"),
+        }
+        if power.get("status") == "OUTAGE_ACTIVE":
+            exceptions.append({
+                "id": f"evergy-outage-{power.get('lastAlertAt', 'active')}",
+                "severity": "RED",
+                "category": "Evergy Power",
+                "title": "Evergy Power Outage Active",
+                "summary": "Evergy alert indicates an active outage. Verify backup generator, well pump, and freezer power.",
+                "zone": "Zone 1: AM Shift / Zone 3: PM Shift",
+            })
 
     # 2. Open-Meteo 72h Air, Soil Temp, Wind Gusts
     min_temp_48h = None
