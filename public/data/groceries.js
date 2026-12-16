@@ -48,7 +48,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright Web Scraper",
-      "lastUpdated": "2026-12-16T14:34:01Z"
+      "lastUpdated": "2026-12-16T21:00:23Z"
     },
     {
       "id": "price_chopper",
@@ -59,7 +59,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Store #61 Native Circular API & Flipp Feed",
-      "lastUpdated": "2026-12-16T14:33:59Z"
+      "lastUpdated": "2026-12-16T21:00:22Z"
     },
     {
       "id": "dillons",
@@ -70,7 +70,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Kroger Calypso SSR Engine (Real-Time Shelf JSON)",
-      "lastUpdated": "2026-12-16T14:33:56Z"
+      "lastUpdated": "2026-12-16T21:00:19Z"
     },
     {
       "id": "walmart",
@@ -81,7 +81,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright / Headless Scraper",
-      "lastUpdated": "2026-12-16T14:34:03Z"
+      "lastUpdated": "2026-12-16T21:00:26Z"
     },
     {
       "id": "commissary",
@@ -92,12 +92,12 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.05,
       "isManual": false,
       "ingestionMode": "DeCA Click2Go API (NCR Freshop native JSON)",
-      "lastUpdated": "2026-12-16T14:33:50Z"
+      "lastUpdated": "2026-12-16T21:00:07Z"
     }
   ],
   "currentBasket": {
     "weekId": "2026-W42",
-    "publishedAt": "2026-12-16T14:34:03Z",
+    "publishedAt": "2026-12-16T21:00:26Z",
     "gasPricePerGal": 2.72,
     "prices": {
       "aldi": {
@@ -117,7 +117,7 @@ window.GAZETTE_GROCERY_DATA = {
       "dillons": {
         "ground_beef": 4.99,
         "eggs_dozen": 2.19,
-        "whole_milk": 4.19,
+        "whole_milk": 3.19,
         "russet_potatoes": 2.99,
         "sandwich_bread": 1.69
       },
@@ -137,11 +137,11 @@ window.GAZETTE_GROCERY_DATA = {
       }
     },
     "storeTimestamps": {
-      "commissary": "2026-12-16T14:33:50Z",
-      "dillons": "2026-12-16T14:33:56Z",
-      "price_chopper": "2026-12-16T14:33:59Z",
-      "aldi": "2026-12-16T14:34:01Z",
-      "walmart": "2026-12-16T14:34:03Z"
+      "commissary": "2026-12-16T21:00:07Z",
+      "dillons": "2026-12-16T21:00:19Z",
+      "price_chopper": "2026-12-16T21:00:22Z",
+      "aldi": "2026-12-16T21:00:23Z",
+      "walmart": "2026-12-16T21:00:26Z"
     }
   }
 };
