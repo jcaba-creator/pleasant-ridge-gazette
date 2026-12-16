@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T09:02:49.818847-06:00",
-  "updatedHuman": "Wednesday, Dec 16, 2026 · 9:02 AM CT",
+  "updatedAt": "2026-12-16T09:23:16.997114-06:00",
+  "updatedHuman": "Wednesday, Dec 16, 2026 · 9:23 AM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 4,
   "exceptions": [
@@ -60,8 +60,8 @@
     "spcConvective": "None",
     "spcFireWeather": "None",
     "eiaFuelTrend": {
-      "usRegular": null,
-      "usDiesel": null
+      "usRegular": 3.13,
+      "usDiesel": 4.828
     },
     "minAirTemp48hF": 23.9,
     "minSoilTemp48hF": 22.8,

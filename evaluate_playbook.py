@@ -124,12 +124,18 @@ def fetch_eia_fuel_trend():
     with urllib.request.urlopen(req, timeout=10) as r:
         xml_bytes = r.read()
     root = ET.fromstring(xml_bytes)
-    text = " ".join((el.text or "") for el in root.iter() if el.text)
-    reg_m = re.search(r"Regular.*?\$(\d+\.\d+)", text, re.I | re.S)
-    dsl_m = re.search(r"Diesel.*?\$(\d+\.\d+)", text, re.I | re.S)
+    desc_el = root.find("./channel/item/description")
+    text = desc_el.text if desc_el is not None and desc_el.text else ""
+    parts = re.split(r"On-Highway Diesel", text, flags=re.I)
+    gas_sec = parts[0] if parts else ""
+    dsl_sec = parts[1] if len(parts) > 1 else ""
+    reg_mw = re.search(r"(\d+\.\d+)\s+\.{2,4}\s*Midwest", gas_sec, re.I)
+    reg_us = re.search(r"(\d+\.\d+)\s+\.{2,4}\s*U\.S\.", gas_sec, re.I)
+    dsl_mw = re.search(r"(\d+\.\d+)\s+\.{2,4}\s*Midwest", dsl_sec, re.I)
+    dsl_us = re.search(r"(\d+\.\d+)\s+\.{2,4}\s*U\.S\.", dsl_sec, re.I)
     return {
-        "usRegular": float(reg_m.group(1)) if reg_m else None,
-        "usDiesel": float(dsl_m.group(1)) if dsl_m else None,
+        "usRegular": float((reg_mw or reg_us).group(1)) if (reg_mw or reg_us) else None,
+        "usDiesel": float((dsl_mw or dsl_us).group(1)) if (dsl_mw or dsl_us) else None,
     }
 
 
