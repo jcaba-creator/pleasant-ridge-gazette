@@ -4592,7 +4592,7 @@
         activeSchoolData = window.GAZETTE_USD449_DATA;
       } else {
         try {
-          const resp = await fetch('data/usd449.json');
+          const resp = await fetch(`data/usd449.json?t=${Date.now()}`, { cache: 'no-store' });
           if (resp.ok) {
             activeSchoolData = await resp.json();
           }
@@ -4710,6 +4710,11 @@
 
     function renderSchoolDispatch() {
       if (!activeSchoolData) return;
+
+      const weekBadge = document.getElementById('schoolWeekBadge');
+      if (weekBadge && activeSchoolData.meta && activeSchoolData.meta.dateRange) {
+        weekBadge.innerHTML = `<strong>Active Week:</strong> ${activeSchoolData.meta.dateRange} (Live Verified)`;
+      }
 
       // Update meta badge
       const weekBadge = document.getElementById('schoolWeekBadge');

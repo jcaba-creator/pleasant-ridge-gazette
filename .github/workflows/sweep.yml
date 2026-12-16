@@ -24,16 +24,17 @@ jobs:
       - name: Install scraper dependencies
         run: pip install --no-cache-dir curl_cffi
 
-      - name: Run fuel and grocery scrapers
+      - name: Run fuel, grocery, and USD 449 scrapers
         run: |
           python update_gas_feed.py
           python update_groceries_feed.py
+          python update_usd449_feed.py
 
       - name: Commit and push updated feeds
         run: |
           git config user.name "Pleasant Ridge Gazette Bot"
           git config user.email "bot@pleasant-ridge-gazette.local"
-          git add gas_prices.json gas_prices.js gas_prices.csv data/groceries.json data/groceries.js public/gas_prices.json public/gas_prices.js public/gas_prices.csv public/data/groceries.json public/data/groceries.js
+          git add gas_prices.json gas_prices.js gas_prices.csv data/groceries.json data/groceries.js data/usd449.json data/usd449.js public/gas_prices.json public/gas_prices.js public/gas_prices.csv public/data/groceries.json public/data/groceries.js public/data/usd449.json public/data/usd449.js
           if ! git diff --cached --quiet; then
             git commit -m "Automated price refresh"
             git push
