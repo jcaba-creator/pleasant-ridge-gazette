@@ -1,0 +1,42 @@
+name: Automated Corridor Sweep
+
+on:
+  schedule:
+    # 5:00 AM & 3:00 PM CST (11:00 & 21:00 UTC)
+    - cron: '0 11,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install scraper dependencies
+        run: pip install --no-cache-dir curl_cffi
+
+      - name: Run fuel and grocery scrapers
+        run: |
+          python update_gas_feed.py
+          python update_groceries_feed.py
+
+      - name: Commit and push updated feeds
+        run: |
+          git config user.name "Pleasant Ridge Gazette Bot"
+          git config user.email "bot@pleasant-ridge-gazette.local"
+          git add gas_prices.json gas_prices.js gas_prices.csv data/groceries.json data/groceries.js public/gas_prices.json public/gas_prices.js public/gas_prices.csv public/data/groceries.json public/data/groceries.js
+          if ! git diff --cached --quiet; then
+            git commit -m "Automated price refresh"
+            git push
+          else
+            echo "No feed changes to commit."
+          fi

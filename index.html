@@ -2147,8 +2147,10 @@
       background: rgba(30, 58, 138, 0.08);
     }
   </style>
-  <script src="gas_prices.js"></script>
-  <script src="data/groceries.js"></script>
+  <script>
+    document.write('<script src="gas_prices.js?t=' + Date.now() + '"><\/script>');
+    document.write('<script src="data/groceries.js?t=' + Date.now() + '"><\/script>');
+  </script>
   <script src="data/usd449.js"></script>
   <script src="data/outings.js"></script>
   <script src="data/corridor_nodes.js"></script>
@@ -3041,7 +3043,7 @@
       } else {
         // 2. Fallback to fetch gas_prices.json if running on web
         try {
-          const resp = await fetch('gas_prices.json', { cache: 'no-store' });
+          const resp = await fetch(`gas_prices.json?t=${Date.now()}`, { cache: 'no-store' });
           if (resp.ok) {
             const feed = await resp.json();
             if (feed.stations && feed.stations.length > 0) {
@@ -4464,7 +4466,7 @@
         activeGroceryData = window.GAZETTE_GROCERY_DATA;
       } else {
         try {
-          const resp = await fetch('data/groceries.json');
+          const resp = await fetch(`data/groceries.json?t=${Date.now()}`, { cache: 'no-store' });
           if (resp.ok) {
             activeGroceryData = await resp.json();
           }

@@ -1,5 +1,19 @@
 {
   "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/(gas_prices\\.js|gas_prices\\.json|gas_prices\\.csv)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/data/(groceries\\.js|groceries\\.json)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+      ]
+    }
+  ],
   "rewrites": [
     {
       "source": "/arcade/parent_commands/",
@@ -512,6 +526,102 @@
     {
       "source": "/decision/",
       "destination": "/449_decision_tool.html"
+    },
+    {
+      "source": "/arcade/slingshot",
+      "destination": "/arcade/slingshot.html"
+    },
+    {
+      "source": "/arcade/slingshot/",
+      "destination": "/arcade/slingshot.html"
+    },
+    {
+      "source": "/slingshot",
+      "destination": "/arcade/slingshot.html"
+    },
+    {
+      "source": "/slingshot/",
+      "destination": "/arcade/slingshot.html"
+    },
+    {
+      "source": "/arcade/bio_command",
+      "destination": "/arcade/bio_command.html"
+    },
+    {
+      "source": "/arcade/bio_command/",
+      "destination": "/arcade/bio_command.html"
+    },
+    {
+      "source": "/bio_command",
+      "destination": "/arcade/bio_command.html"
+    },
+    {
+      "source": "/bio_command/",
+      "destination": "/arcade/bio_command.html"
+    },
+    {
+      "source": "/arcade/haul_dynamics",
+      "destination": "/arcade/haul_dynamics.html"
+    },
+    {
+      "source": "/arcade/haul_dynamics/",
+      "destination": "/arcade/haul_dynamics.html"
+    },
+    {
+      "source": "/haul_dynamics",
+      "destination": "/arcade/haul_dynamics.html"
+    },
+    {
+      "source": "/haul_dynamics/",
+      "destination": "/arcade/haul_dynamics.html"
+    },
+    {
+      "source": "/arcade/pasture_biome",
+      "destination": "/arcade/pasture_biome.html"
+    },
+    {
+      "source": "/arcade/pasture_biome/",
+      "destination": "/arcade/pasture_biome.html"
+    },
+    {
+      "source": "/pasture_biome",
+      "destination": "/arcade/pasture_biome.html"
+    },
+    {
+      "source": "/pasture_biome/",
+      "destination": "/arcade/pasture_biome.html"
+    },
+    {
+      "source": "/arcade/age_of_sail",
+      "destination": "/arcade/age_of_sail.html"
+    },
+    {
+      "source": "/arcade/age_of_sail/",
+      "destination": "/arcade/age_of_sail.html"
+    },
+    {
+      "source": "/age_of_sail",
+      "destination": "/arcade/age_of_sail.html"
+    },
+    {
+      "source": "/age_of_sail/",
+      "destination": "/arcade/age_of_sail.html"
+    },
+    {
+      "source": "/arcade/snowman_stack",
+      "destination": "/arcade/snowman_stack.html"
+    },
+    {
+      "source": "/arcade/snowman_stack/",
+      "destination": "/arcade/snowman_stack.html"
+    },
+    {
+      "source": "/snowman_stack",
+      "destination": "/arcade/snowman_stack.html"
+    },
+    {
+      "source": "/snowman_stack/",
+      "destination": "/arcade/snowman_stack.html"
     }
   ]
 }

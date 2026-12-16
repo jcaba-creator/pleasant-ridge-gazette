@@ -17,7 +17,7 @@ python update_groceries_feed.py
 echo.
 echo [2/3] Publishing to GitHub Pages...
 rem Safely stage ONLY public price data
-git add gas_prices.json gas_prices.js gas_prices.csv data/groceries.json data/groceries.js
+git add gas_prices.json gas_prices.js gas_prices.csv data/groceries.json data/groceries.js public/gas_prices.json public/gas_prices.js public/gas_prices.csv public/data/groceries.json public/data/groceries.js
 git commit -m "Automated price refresh" >nul 2>&1
 git push origin main >nul 2>&1
 

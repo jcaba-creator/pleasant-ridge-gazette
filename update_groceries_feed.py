@@ -18,7 +18,7 @@ import urllib.parse
 from datetime import datetime, timezone
 from curl_cffi import requests
 
-GAZETTE_DIR = r"G:\My Drive\pleasant-ridge-gazette-public"
+GAZETTE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_JSON_PATH = os.path.join(GAZETTE_DIR, "data", "groceries.json")
 PUBLIC_DATA_JSON_PATH = os.path.join(GAZETTE_DIR, "public", "data", "groceries.json")
 DATA_JS_PATH = os.path.join(GAZETTE_DIR, "data", "groceries.js")
