@@ -4,8 +4,8 @@ window.GAZETTE_USD449_DATA = {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 51 Dispatch (Live District Feed)",
-    "dateRange": "Dec 16 – Dec 29, 2026",
-    "asOf": "2026-12-17T01:40:38Z",
+    "dateRange": "Dec 17 – Dec 30, 2026",
+    "asOf": "2026-12-17T17:01:11Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -416,25 +416,6 @@ window.GAZETTE_USD449_DATA = {
     }
   ],
   "tier2_gear_deadlines_action": [
-    {
-      "id": "usd449-83093221@parentsquare.com",
-      "title": "NHS Induction Ceremony @ 6:00 PM",
-      "date": "Wed, Dec 16",
-      "startTime": "6:00 PM",
-      "endTime": "",
-      "time": "6:00 PM",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Parent / Student Info",
-      "badgeType": "green"
-    },
     {
       "id": "usd449-93382020@parentsquare.com",
       "title": "PRES Hot Chocolate with a Hero and Grinchmas for students",
