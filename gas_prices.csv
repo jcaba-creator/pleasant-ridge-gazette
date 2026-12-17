@@ -1,15 +1,15 @@
 Station,Location,Regular_Price,Status,Last_Posted
-Fav Trip,1300 S 4th St (Leavenworth),2.97,Live,2026-12-16T13:47:21.685Z
-Murphy USA (Walmart),10th Ave / Eisenhower (Leavenworth),2.99,Live,2026-12-16T20:00:43.433Z
-Casey's General Store,2100 S 4th St (Leavenworth),3.02,Live,2026-12-16T19:45:57.811Z
-Casey's,2004 Spruce St (Leavenworth),3.02,Live,2026-12-16T19:45:42.999Z
-Sam's Club Fuel,Parallel Pkwy Corridor,3.02,Live,2026-12-16T16:09:44.192Z
-Sunoco,501 Limit St (Leavenworth),3.03,Live,2026-12-15T17:13:05.627Z
-AAFES Express,Main Post (Ft. Leavenworth),3.03,Live,2026-12-15T15:20:58.638Z
-Cenex,109 4H Rd (Lansing),3.03,Live,2026-12-16T12:10:46.842Z
-7-Eleven,Metropolitan Ave (Leavenworth),3.05,Live,2026-12-15T18:27:58.632Z
-QuikTrip,1205 N Main St (Lansing),3.08,Live,2026-12-16T07:53:22.856Z
+Sunoco,501 Limit St (Leavenworth),3.85,Estimated,N/A
+Murphy USA (Walmart),10th Ave / Eisenhower (Leavenworth),3.87,Estimated,N/A
+AAFES Express,Main Post (Ft. Leavenworth),3.89,Estimated,N/A
+QuikTrip,1205 N Main St (Lansing),3.89,Estimated,N/A
 Dillons Fuel Center,Eisenhower Rd (Leavenworth),3.89,Estimated,N/A
+7-Eleven,Metropolitan Ave (Leavenworth),3.89,Estimated,N/A
+Casey's General Store,2100 S 4th St (Leavenworth),3.89,Estimated,N/A
+Casey's,2004 Spruce St (Leavenworth),3.89,Estimated,N/A
 BP / Amoco,601 S Main St (Lansing),3.89,Estimated,N/A
+Cenex,109 4H Rd (Lansing),3.89,Estimated,N/A
+Fav Trip,1300 S 4th St (Leavenworth),3.89,Estimated,N/A
 Hilltop Market / 66,Easton-Tongie Loop (Easton),3.91,Estimated,N/A
+Sam's Club Fuel,Parallel Pkwy Corridor,3.97,Estimated,N/A
 Shell,Spruce St (Leavenworth),3.99,Estimated,N/A

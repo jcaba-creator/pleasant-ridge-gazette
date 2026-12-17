@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T15:00:29.832587-06:00",
-  "updatedHuman": "Wednesday, Dec 16, 2026 · 3:00 PM CT",
+  "updatedAt": "2026-12-16T19:40:38.897847-06:00",
+  "updatedHuman": "Wednesday, Dec 16, 2026 · 7:40 PM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 4,
   "exceptions": [
@@ -16,7 +16,7 @@
       "id": "wind-burn-amber",
       "severity": "AMBER",
       "category": "Burn & Property",
-      "title": "High Wind Gusts (27 mph)",
+      "title": "High Wind Gusts (24 mph)",
       "summary": "Hold brush burns and outdoor spraying over the next 24 hours.",
       "zone": "Zone 3: PM Shift"
     },
@@ -49,14 +49,14 @@
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 24°F (soil 23°F), max gust 27 mph, Stranger Creek 0.0 ft, US AQI 33.",
+      "detail": "48h low 24°F (soil 23°F), max gust 24 mph, Stranger Creek 3.1 ft, US AQI 41.",
       "status": "amber"
     }
   ],
   "signals": {
-    "strangerCreekFt": null,
-    "strangerCreekTonganoxieFt": null,
-    "kansasRiverDeSotoFt": null,
+    "strangerCreekFt": 3.08,
+    "strangerCreekTonganoxieFt": 2.94,
+    "kansasRiverDeSotoFt": 6.86,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "eiaFuelTrend": {
@@ -70,8 +70,8 @@
     },
     "minAirTemp48hF": 23.9,
     "minSoilTemp48hF": 22.8,
-    "maxWindGust24hMph": 26.8,
-    "usAqi": 33,
+    "maxWindGust24hMph": 24.2,
+    "usAqi": 41,
     "usd449Upcoming72h": [
       "Thu, Dec 17: PRES Holiday Parties @ 2:15",
       "Fri, Dec 18: 1/2 Day Grading",
@@ -81,9 +81,9 @@
     "pathogenWarning": true,
     "pathogenSampleDate": "2026-11-28",
     "cheapestFuel": {
-      "name": "Fav Trip",
-      "price": 2.97,
-      "savings15Gal": 15.3
+      "name": "Sunoco",
+      "price": 3.85,
+      "savings15Gal": 2.1
     },
     "optimalGrocery": {
       "name": "ALDI",
