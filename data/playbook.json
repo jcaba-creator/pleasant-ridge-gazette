@@ -1,35 +1,27 @@
 {
-  "updatedAt": "2026-12-17T18:04:56.530070-06:00",
-  "updatedHuman": "Thursday, Dec 17, 2026 · 6:04 PM CT",
+  "updatedAt": "2026-12-18T10:34:51.986939-06:00",
+  "updatedHuman": "Friday, Dec 18, 2026 · 10:34 AM CT",
   "overallStatus": "AMBER",
-  "exceptionCount": 4,
+  "exceptionCount": 3,
   "exceptions": [
     {
       "id": "freeze-amber",
       "severity": "AMBER",
       "category": "Homestead & Weather",
-      "title": "Hard Freeze Window (25°F Low / 28°F Soil)",
+      "title": "Hard Freeze Window (27°F Low / 27°F Soil)",
       "summary": "Check livestock waterers, outdoor spigots, and barn heat lamps before nightfall.",
       "zone": "Zone 1: AM Shift / Zone 3: PM Shift"
     },
     {
-      "id": "wind-burn-amber",
-      "severity": "AMBER",
-      "category": "Burn & Property",
-      "title": "High Wind Gusts (21 mph)",
-      "summary": "Hold brush burns and outdoor spraying over the next 24 hours.",
-      "zone": "Zone 3: PM Shift"
-    },
-    {
-      "id": "usd449-72h-2026-12-17",
+      "id": "usd449-72h-2026-12-18",
       "severity": "AMBER",
       "category": "USD 449 Schedule",
       "title": "4 School Schedule Shift(s) in Next 72h",
-      "summary": "PRES Holiday Parties @ 2:15 (Thu, Dec 17); 1/2 Day Grading (Fri, Dec 18); 1/2 Day for Students (Fri, Dec 18)",
+      "summary": "1/2 Day Grading (Fri, Dec 18); 1/2 Day for Students (Fri, Dec 18); End of 2nd Quarter/1st Semester (Fri, Dec 18)",
       "zone": "Zone 2: W2 Office / Family Logistics"
     },
     {
-      "id": "pathogen-2026-11-28",
+      "id": "pathogen-2026-12-12",
       "severity": "AMBER",
       "category": "Pathogen Radar",
       "title": "COVID-19 Surge (Very High)",
@@ -42,20 +34,20 @@
       "id": "play-school-prep",
       "zone": "Zone 2: W2 Office",
       "title": "72-Hour School Schedule Shift",
-      "detail": "Adjust pickup/childcare coverage for: PRES Holiday Parties @ 2:15 (Thu, Dec 17); 1/2 Day Grading (Fri, Dec 18); 1/2 Day for Students (Fri, Dec 18).",
+      "detail": "Adjust pickup/childcare coverage for: 1/2 Day Grading (Fri, Dec 18); 1/2 Day for Students (Fri, Dec 18); End of 2nd Quarter/1st Semester (Fri, Dec 18).",
       "status": "amber"
     },
     {
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 25°F (soil 28°F), max gust 21 mph, Stranger Creek 3.1 ft, US AQI 26.",
+      "detail": "48h low 27°F (soil 27°F), max gust 17 mph, Stranger Creek 3.0 ft, US AQI 30.",
       "status": "amber"
     }
   ],
   "signals": {
-    "strangerCreekFt": 3.06,
-    "strangerCreekTonganoxieFt": 2.92,
+    "strangerCreekFt": 3.04,
+    "strangerCreekTonganoxieFt": 2.9,
     "kansasRiverDeSotoFt": 6.83,
     "spcConvective": "None",
     "spcFireWeather": "None",
@@ -68,18 +60,18 @@
       "label": "Normal",
       "lastAlertAt": "2026-11-16T12:55:14Z"
     },
-    "minAirTemp48hF": 25.2,
-    "minSoilTemp48hF": 28.4,
-    "maxWindGust24hMph": 20.8,
-    "usAqi": 26,
+    "minAirTemp48hF": 27.0,
+    "minSoilTemp48hF": 27.3,
+    "maxWindGust24hMph": 17.4,
+    "usAqi": 30,
     "usd449Upcoming72h": [
-      "Thu, Dec 17: PRES Holiday Parties @ 2:15",
       "Fri, Dec 18: 1/2 Day Grading",
       "Fri, Dec 18: 1/2 Day for Students",
-      "Fri, Dec 18: End of 2nd Quarter/1st Semester"
+      "Fri, Dec 18: End of 2nd Quarter/1st Semester",
+      "Mon, Dec 21: No School - Winter Break"
     ],
     "pathogenWarning": true,
-    "pathogenSampleDate": "2026-11-28",
+    "pathogenSampleDate": "2026-12-12",
     "cheapestFuel": {
       "name": "Sunoco",
       "price": 3.85,
@@ -92,6 +84,6 @@
   },
   "notification": {
     "sent": false,
-    "reason": "no_new_alerts"
+    "channels": []
   }
 }

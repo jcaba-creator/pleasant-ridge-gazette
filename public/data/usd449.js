@@ -4,8 +4,8 @@ window.GAZETTE_USD449_DATA = {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 51 Dispatch (Live District Feed)",
-    "dateRange": "Dec 17 – Dec 30, 2026",
-    "asOf": "2026-12-18T00:04:56Z",
+    "dateRange": "Dec 18 – Dec 31, 2026",
+    "asOf": "2026-12-18T16:34:51Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -52,26 +52,6 @@ window.GAZETTE_USD449_DATA = {
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-93381878@parentsquare.com",
-      "title": "PRES Holiday Parties @ 2:15",
-      "date": "Thu, Dec 17",
-      "startTime": "2:15",
-      "endTime": "",
-      "time": "2:15",
-      "scope": [
-        "pres",
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "PK–5, 9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093290@parentsquare.com",
       "title": "1/2 Day Grading",
@@ -415,69 +395,8 @@ window.GAZETTE_USD449_DATA = {
       "badgeType": "amber"
     }
   ],
-  "tier2_gear_deadlines_action": [
-    {
-      "id": "usd449-93382020@parentsquare.com",
-      "title": "PRES Hot Chocolate with a Hero and Grinchmas for students",
-      "date": "Thu, Dec 17",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "pres",
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "PK–5, 9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Parent / Student Info",
-      "badgeType": "green"
-    }
-  ],
+  "tier2_gear_deadlines_action": [],
   "tier3_marquee_gatherings": [
-    {
-      "id": "usd449-83093225@parentsquare.com",
-      "title": "HS Basketball vs Oskaloosa 4:00 PM",
-      "date": "Thu, Dec 17",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Athletics & Gatherings",
-      "badgeType": "blue",
-      "admission": "See District Listing"
-    },
-    {
-      "id": "usd449-83093247@parentsquare.com",
-      "title": "HS Wrestling @ Rossville",
-      "date": "Thu, Dec 17",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Athletics & Gatherings",
-      "badgeType": "blue",
-      "admission": "See District Listing"
-    },
     {
       "id": "usd449-83093303@parentsquare.com",
       "title": "HS Basketball @ Horton 4:00 PM",
@@ -642,6 +561,26 @@ window.GAZETTE_USD449_DATA = {
       "id": "usd449-83093323@parentsquare.com_day_2026-12-27",
       "title": "KSHSAA Moratorium Non-Practice Dates",
       "date": "Sun, Dec 27",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093354@parentsquare.com",
+      "title": "New Year's Eve",
+      "date": "Thu, Dec 31",
       "startTime": "",
       "endTime": "",
       "time": "See District Calendar",
