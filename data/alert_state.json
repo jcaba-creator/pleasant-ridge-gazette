@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-19T09:39:47.269435-06:00",
+  "updated_at": "2026-12-19T17:40:25.348030-06:00",
   "overall_status": "AMBER",
   "active_ids": [
     "freeze-amber",
     "wind-burn-amber",
-    "usd449-72h-2026-12-21",
-    "pathogen-2026-12-12"
+    "usd449-72h-2026-12-21"
   ]
 }
