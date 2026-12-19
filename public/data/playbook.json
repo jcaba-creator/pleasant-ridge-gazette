@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T10:34:51.986939-06:00",
-  "updatedHuman": "Friday, Dec 18, 2026 · 10:34 AM CT",
+  "updatedAt": "2026-12-18T18:00:55.149558-06:00",
+  "updatedHuman": "Friday, Dec 18, 2026 · 6:00 PM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 3,
   "exceptions": [
@@ -8,7 +8,7 @@
       "id": "freeze-amber",
       "severity": "AMBER",
       "category": "Homestead & Weather",
-      "title": "Hard Freeze Window (27°F Low / 27°F Soil)",
+      "title": "Hard Freeze Window (27°F Low / 26°F Soil)",
       "summary": "Check livestock waterers, outdoor spigots, and barn heat lamps before nightfall.",
       "zone": "Zone 1: AM Shift / Zone 3: PM Shift"
     },
@@ -41,29 +41,25 @@
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 27°F (soil 27°F), max gust 17 mph, Stranger Creek 3.0 ft, US AQI 30.",
+      "detail": "48h low 27°F (soil 26°F), max gust 19 mph, Stranger Creek 3.0 ft, US AQI 36.",
       "status": "amber"
     }
   ],
   "signals": {
-    "strangerCreekFt": 3.04,
-    "strangerCreekTonganoxieFt": 2.9,
-    "kansasRiverDeSotoFt": 6.83,
+    "strangerCreekFt": 3.03,
+    "strangerCreekTonganoxieFt": 2.89,
+    "kansasRiverDeSotoFt": 6.79,
     "spcConvective": "None",
     "spcFireWeather": "None",
-    "eiaFuelTrend": {
-      "usRegular": 3.13,
-      "usDiesel": 4.828
-    },
     "powerStatus": {
       "status": "NORMAL",
       "label": "Normal",
       "lastAlertAt": "2026-11-16T12:55:14Z"
     },
-    "minAirTemp48hF": 27.0,
-    "minSoilTemp48hF": 27.3,
-    "maxWindGust24hMph": 17.4,
-    "usAqi": 30,
+    "minAirTemp48hF": 26.6,
+    "minSoilTemp48hF": 26.5,
+    "maxWindGust24hMph": 19.0,
+    "usAqi": 36,
     "usd449Upcoming72h": [
       "Fri, Dec 18: 1/2 Day Grading",
       "Fri, Dec 18: 1/2 Day for Students",
@@ -84,6 +80,6 @@
   },
   "notification": {
     "sent": false,
-    "channels": []
+    "reason": "no_new_alerts"
   }
 }

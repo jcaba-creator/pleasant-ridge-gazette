@@ -48,7 +48,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright Web Scraper",
-      "lastUpdated": "2026-12-18T16:34:49Z"
+      "lastUpdated": "2026-12-19T00:00:53Z"
     },
     {
       "id": "price_chopper",
@@ -59,7 +59,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Store #61 Native Circular API & Flipp Feed",
-      "lastUpdated": "2026-12-18T16:34:48Z"
+      "lastUpdated": "2026-12-19T00:00:52Z"
     },
     {
       "id": "dillons",
@@ -70,7 +70,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Kroger Calypso SSR Engine (Real-Time Shelf JSON)",
-      "lastUpdated": "2026-12-18T16:34:37Z"
+      "lastUpdated": "2026-12-19T00:00:51Z"
     },
     {
       "id": "walmart",
@@ -81,7 +81,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright / Headless Scraper",
-      "lastUpdated": "2026-12-18T16:34:49Z"
+      "lastUpdated": "2026-12-19T00:00:53Z"
     },
     {
       "id": "commissary",
@@ -92,12 +92,12 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.05,
       "isManual": false,
       "ingestionMode": "DeCA Click2Go API (NCR Freshop native JSON)",
-      "lastUpdated": "2026-12-18T16:34:30Z"
+      "lastUpdated": "2026-12-19T00:00:44Z"
     }
   ],
   "currentBasket": {
     "weekId": "2026-W42",
-    "publishedAt": "2026-12-18T16:34:49Z",
+    "publishedAt": "2026-12-19T00:00:53Z",
     "gasPricePerGal": 2.72,
     "prices": {
       "aldi": {
@@ -109,7 +109,7 @@ window.GAZETTE_GROCERY_DATA = {
       },
       "price_chopper": {
         "ground_beef": 4.99,
-        "eggs_dozen": 3.49,
+        "eggs_dozen": 3.79,
         "whole_milk": 2.49,
         "russet_potatoes": 2.99,
         "sandwich_bread": 1.99
@@ -117,7 +117,7 @@ window.GAZETTE_GROCERY_DATA = {
       "dillons": {
         "ground_beef": 4.99,
         "eggs_dozen": 2.19,
-        "whole_milk": 3.29,
+        "whole_milk": 3.59,
         "russet_potatoes": 2.99,
         "sandwich_bread": 1.69
       },
@@ -137,11 +137,11 @@ window.GAZETTE_GROCERY_DATA = {
       }
     },
     "storeTimestamps": {
-      "commissary": "2026-12-18T16:34:30Z",
-      "dillons": "2026-12-18T16:34:37Z",
-      "price_chopper": "2026-12-18T16:34:48Z",
-      "aldi": "2026-12-18T16:34:49Z",
-      "walmart": "2026-12-18T16:34:49Z"
+      "commissary": "2026-12-19T00:00:44Z",
+      "dillons": "2026-12-19T00:00:51Z",
+      "price_chopper": "2026-12-19T00:00:52Z",
+      "aldi": "2026-12-19T00:00:53Z",
+      "walmart": "2026-12-19T00:00:53Z"
     }
   }
 };
