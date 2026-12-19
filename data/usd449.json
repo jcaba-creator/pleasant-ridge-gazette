@@ -3,8 +3,8 @@
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 51 Dispatch (Live District Feed)",
-    "dateRange": "Dec 18 – Dec 31, 2026",
-    "asOf": "2026-12-19T00:00:54Z",
+    "dateRange": "Dec 19 – Jan 1, 2027",
+    "asOf": "2026-12-19T15:39:47Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -51,63 +51,6 @@
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-83093290@parentsquare.com",
-      "title": "1/2 Day Grading",
-      "date": "Fri, Dec 18",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
-    {
-      "id": "usd449-83093286@parentsquare.com",
-      "title": "1/2 Day for Students",
-      "date": "Fri, Dec 18",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
-    {
-      "id": "usd449-83093259@parentsquare.com",
-      "title": "End of 2nd Quarter/1st Semester",
-      "date": "Fri, Dec 18",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093348@parentsquare.com_day_2026-12-21",
       "title": "No School - Winter Break",
@@ -397,26 +340,6 @@
   "tier2_gear_deadlines_action": [],
   "tier3_marquee_gatherings": [
     {
-      "id": "usd449-83093303@parentsquare.com",
-      "title": "HS Basketball @ Horton 4:00 PM",
-      "date": "Fri, Dec 18",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Athletics & Gatherings",
-      "badgeType": "blue",
-      "admission": "See District Listing"
-    },
-    {
       "id": "usd449-83093307@parentsquare.com",
       "title": "HS Girls Wrestling @ ACCHS",
       "date": "Sat, Dec 19",
@@ -580,6 +503,26 @@
       "id": "usd449-83093354@parentsquare.com",
       "title": "New Year's Eve",
       "date": "Thu, Dec 31",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093360@parentsquare.com",
+      "title": "New Year's Day",
+      "date": "Fri, Jan 1",
       "startTime": "",
       "endTime": "",
       "time": "See District Calendar",
