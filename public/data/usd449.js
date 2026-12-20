@@ -4,8 +4,8 @@ window.GAZETTE_USD449_DATA = {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 51 Dispatch (Live District Feed)",
-    "dateRange": "Dec 19 – Jan 1, 2027",
-    "asOf": "2026-12-19T23:40:24Z",
+    "dateRange": "Dec 20 – Jan 2, 2027",
+    "asOf": "2026-12-20T15:55:32Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -340,26 +340,6 @@ window.GAZETTE_USD449_DATA = {
   ],
   "tier2_gear_deadlines_action": [],
   "tier3_marquee_gatherings": [
-    {
-      "id": "usd449-83093307@parentsquare.com",
-      "title": "HS Girls Wrestling @ ACCHS",
-      "date": "Sat, Dec 19",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Athletics & Gatherings",
-      "badgeType": "blue",
-      "admission": "See District Listing"
-    },
     {
       "id": "usd449-83093323@parentsquare.com_day_2026-12-23",
       "title": "KSHSAA Moratorium Non-Practice Dates",
