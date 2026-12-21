@@ -3,9 +3,9 @@ window.GAZETTE_USD449_DATA = {
   "meta": {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
-    "edition": "Vol. II · Week 51 Dispatch (Live District Feed)",
-    "dateRange": "Dec 20 – Jan 2, 2027",
-    "asOf": "2026-12-21T00:04:16Z",
+    "edition": "Vol. II · Week 52 Dispatch (Live District Feed)",
+    "dateRange": "Dec 21 – Jan 3, 2027",
+    "asOf": "2026-12-21T20:00:33Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
