@@ -1,7 +1,7 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-12-22T02:30:09.359102",
-  "last_updated_human": "Tuesday, December 22, 2026 - 02:30 AM",
+  "last_updated_iso": "2026-12-22T17:48:12.529089",
+  "last_updated_human": "Tuesday, December 22, 2026 - 05:48 PM",
   "date_header": "Tuesday, Dec 22, 2026",
   "cheapest_station": {
     "name": "Sunoco",

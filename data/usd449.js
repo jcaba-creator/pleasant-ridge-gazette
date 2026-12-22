@@ -4,8 +4,8 @@ window.GAZETTE_USD449_DATA = {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 52 Dispatch (Live District Feed)",
-    "dateRange": "Dec 21 – Jan 3, 2027",
-    "asOf": "2026-12-22T02:30:33Z",
+    "dateRange": "Dec 22 – Jan 4, 2027",
+    "asOf": "2026-12-22T17:48:24Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -52,25 +52,6 @@ window.GAZETTE_USD449_DATA = {
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-83093348@parentsquare.com_day_2026-12-21",
-      "title": "No School - Winter Break",
-      "date": "Mon, Dec 21",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093348@parentsquare.com_day_2026-12-22",
       "title": "No School - Winter Break",
@@ -504,6 +485,87 @@ window.GAZETTE_USD449_DATA = {
       "id": "usd449-83093360@parentsquare.com",
       "title": "New Year's Day",
       "date": "Fri, Jan 1",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093383@parentsquare.com",
+      "title": "HS Basketball @ Maur Hill 4:00 PM",
+      "date": "Mon, Jan 4",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093376@parentsquare.com",
+      "title": "MS Boys Basketball vs Jackson Heights 4:30 PM",
+      "date": "Mon, Jan 4",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prms",
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "6–8, 9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093368@parentsquare.com",
+      "title": "Professional Learning",
+      "date": "Mon, Jan 4",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-93382152@parentsquare.com",
+      "title": "Start of 3rd quarter",
+      "date": "Mon, Jan 4",
       "startTime": "",
       "endTime": "",
       "time": "See District Calendar",
