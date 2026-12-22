@@ -1,16 +1,24 @@
 {
-  "updatedAt": "2026-12-21T14:00:33.532390-06:00",
-  "updatedHuman": "Monday, Dec 21, 2026 · 2:00 PM CT",
+  "updatedAt": "2026-12-21T20:30:34.128362-06:00",
+  "updatedHuman": "Monday, Dec 21, 2026 · 8:30 PM CT",
   "overallStatus": "AMBER",
-  "exceptionCount": 3,
+  "exceptionCount": 4,
   "exceptions": [
     {
       "id": "wind-burn-amber",
       "severity": "AMBER",
       "category": "Burn & Property",
-      "title": "High Wind Gusts (41 mph)",
+      "title": "High Wind Gusts (42 mph)",
       "summary": "Hold brush burns and outdoor spraying over the next 24 hours.",
       "zone": "Zone 3: PM Shift"
+    },
+    {
+      "id": "nws-winter-weather-advisory",
+      "severity": "AMBER",
+      "category": "NWS Alert",
+      "title": "Winter Weather Advisory",
+      "summary": "Winter Weather Advisory issued December 21 at 12:12PM CST until December 23 at 3:00PM CST by NWS Kansas City/Pleasant Hill MO",
+      "zone": "Zone 4: On the Road"
     },
     {
       "id": "usd449-72h-2026-12-21",
@@ -39,9 +47,9 @@
     }
   ],
   "signals": {
-    "strangerCreekFt": 2.98,
-    "strangerCreekTonganoxieFt": 2.8,
-    "kansasRiverDeSotoFt": 6.78,
+    "strangerCreekFt": 2.96,
+    "strangerCreekTonganoxieFt": 2.75,
+    "kansasRiverDeSotoFt": 6.79,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -51,8 +59,8 @@
     },
     "minAirTemp48hF": 33.7,
     "minSoilTemp48hF": 28.0,
-    "maxWindGust24hMph": 41.2,
-    "usAqi": 44,
+    "maxWindGust24hMph": 42.5,
+    "usAqi": 45,
     "usd449Upcoming72h": [
       "Mon, Dec 21: No School - Winter Break",
       "Tue, Dec 22: No School - Winter Break",
@@ -73,6 +81,6 @@
   },
   "notification": {
     "sent": false,
-    "reason": "no_new_alerts"
+    "channels": []
   }
 }
