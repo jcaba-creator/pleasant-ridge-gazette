@@ -1,8 +1,8 @@
 window.GAZETTE_GAS_FEED = {
   "status": "success",
-  "last_updated_iso": "2026-12-22T17:48:12.529089",
-  "last_updated_human": "Tuesday, December 22, 2026 - 05:48 PM",
-  "date_header": "Tuesday, Dec 22, 2026",
+  "last_updated_iso": "2026-12-23T00:55:04.227068",
+  "last_updated_human": "Wednesday, December 23, 2026 - 12:55 AM",
+  "date_header": "Wednesday, Dec 23, 2026",
   "cheapest_station": {
     "name": "Sunoco",
     "loc": "501 Limit St (Leavenworth)",

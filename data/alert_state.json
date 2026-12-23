@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T11:48:24.813967-06:00",
-  "overall_status": "AMBER",
+  "updated_at": "2026-12-22T18:55:31.687561-06:00",
+  "overall_status": "RED",
   "active_ids": [
-    "freeze-amber",
+    "freeze-red",
     "wind-burn-amber",
     "nws-winter-weather-advisory",
     "usd449-72h-2026-12-22",
