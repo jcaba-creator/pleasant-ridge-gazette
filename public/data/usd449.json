@@ -3,8 +3,8 @@
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 52 Dispatch (Live District Feed)",
-    "dateRange": "Dec 23 – Jan 5, 2027",
-    "asOf": "2026-12-24T01:02:26Z",
+    "dateRange": "Dec 24 – Jan 6, 2027",
+    "asOf": "2026-12-24T17:30:15Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -51,25 +51,6 @@
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-83093348@parentsquare.com_day_2026-12-23",
-      "title": "No School - Winter Break",
-      "date": "Wed, Dec 23",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093348@parentsquare.com_day_2026-12-24",
       "title": "No School - Winter Break",
@@ -301,26 +282,6 @@
   ],
   "tier2_gear_deadlines_action": [],
   "tier3_marquee_gatherings": [
-    {
-      "id": "usd449-83093323@parentsquare.com_day_2026-12-23",
-      "title": "KSHSAA Moratorium Non-Practice Dates",
-      "date": "Wed, Dec 23",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Athletics & Gatherings",
-      "badgeType": "blue",
-      "admission": "See District Listing"
-    },
     {
       "id": "usd449-83093323@parentsquare.com_day_2026-12-24",
       "title": "KSHSAA Moratorium Non-Practice Dates",

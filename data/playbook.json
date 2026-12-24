@@ -1,22 +1,14 @@
 {
-  "updatedAt": "2026-12-23T19:02:27.142801-06:00",
-  "updatedHuman": "Wednesday, Dec 23, 2026 · 7:02 PM CT",
-  "overallStatus": "RED",
-  "exceptionCount": 5,
+  "updatedAt": "2026-12-24T11:30:15.669941-06:00",
+  "updatedHuman": "Thursday, Dec 24, 2026 · 11:30 AM CT",
+  "overallStatus": "AMBER",
+  "exceptionCount": 4,
   "exceptions": [
     {
-      "id": "hydro-amber",
+      "id": "freeze-amber",
       "severity": "AMBER",
-      "category": "Hydrology",
-      "title": "Stranger Creek Rising (12.9 ft)",
-      "summary": "Monitor Easton bridge approaches; avoid low-water crossings after heavy rain.",
-      "zone": "Zone 4: On the Road"
-    },
-    {
-      "id": "freeze-red",
-      "severity": "RED",
       "category": "Homestead & Weather",
-      "title": "Hard Freeze Window (19°F Low / 26°F Soil)",
+      "title": "Hard Freeze Window (20°F Low / 26°F Soil)",
       "summary": "Check livestock waterers, outdoor spigots, and barn heat lamps before nightfall.",
       "zone": "Zone 1: AM Shift / Zone 3: PM Shift"
     },
@@ -24,16 +16,16 @@
       "id": "wind-burn-amber",
       "severity": "AMBER",
       "category": "Burn & Property",
-      "title": "High Wind Gusts (48 mph)",
+      "title": "High Wind Gusts (33 mph)",
       "summary": "Hold brush burns and outdoor spraying over the next 24 hours.",
       "zone": "Zone 3: PM Shift"
     },
     {
-      "id": "usd449-72h-2026-12-23",
+      "id": "usd449-72h-2026-12-24",
       "severity": "AMBER",
       "category": "USD 449 Schedule",
       "title": "4 School Schedule Shift(s) in Next 72h",
-      "summary": "No School - Winter Break (Wed, Dec 23); No School - Winter Break (Thu, Dec 24); No School - Winter Break (Fri, Dec 25)",
+      "summary": "No School - Winter Break (Thu, Dec 24); No School - Winter Break (Fri, Dec 25); No School - Winter Break (Sat, Dec 26)",
       "zone": "Zone 2: W2 Office / Family Logistics"
     },
     {
@@ -50,21 +42,21 @@
       "id": "play-school-prep",
       "zone": "Zone 2: W2 Office",
       "title": "72-Hour School Schedule Shift",
-      "detail": "Adjust pickup/childcare coverage for: No School - Winter Break (Wed, Dec 23); No School - Winter Break (Thu, Dec 24); No School - Winter Break (Fri, Dec 25).",
+      "detail": "Adjust pickup/childcare coverage for: No School - Winter Break (Thu, Dec 24); No School - Winter Break (Fri, Dec 25); No School - Winter Break (Sat, Dec 26).",
       "status": "amber"
     },
     {
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 19°F (soil 26°F), max gust 48 mph, Stranger Creek 12.9 ft, US AQI 31.",
+      "detail": "48h low 20°F (soil 26°F), max gust 33 mph, Stranger Creek 6.6 ft, US AQI 34.",
       "status": "amber"
     }
   ],
   "signals": {
-    "strangerCreekFt": 12.92,
-    "strangerCreekTonganoxieFt": 11.09,
-    "kansasRiverDeSotoFt": 8.3,
+    "strangerCreekFt": 6.62,
+    "strangerCreekTonganoxieFt": 11.03,
+    "kansasRiverDeSotoFt": 8.19,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -72,15 +64,15 @@
       "label": "Normal",
       "lastAlertAt": "2026-11-16T12:55:14Z"
     },
-    "minAirTemp48hF": 18.6,
-    "minSoilTemp48hF": 26.0,
-    "maxWindGust24hMph": 48.1,
-    "usAqi": 31,
+    "minAirTemp48hF": 20.3,
+    "minSoilTemp48hF": 25.9,
+    "maxWindGust24hMph": 33.3,
+    "usAqi": 34,
     "usd449Upcoming72h": [
-      "Wed, Dec 23: No School - Winter Break",
       "Thu, Dec 24: No School - Winter Break",
       "Fri, Dec 25: No School - Winter Break",
-      "Sat, Dec 26: No School - Winter Break"
+      "Sat, Dec 26: No School - Winter Break",
+      "Sun, Dec 27: No School - Winter Break"
     ],
     "pathogenWarning": true,
     "pathogenSampleDate": "2026-12-12",
