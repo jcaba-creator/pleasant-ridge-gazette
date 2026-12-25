@@ -5,7 +5,7 @@ window.GAZETTE_USD449_DATA = {
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 52 Dispatch (Live District Feed)",
     "dateRange": "Dec 24 – Jan 6, 2027",
-    "asOf": "2026-12-24T17:30:15Z",
+    "asOf": "2026-12-25T00:59:22Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {

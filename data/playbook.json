@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T11:30:15.669941-06:00",
-  "updatedHuman": "Thursday, Dec 24, 2026 · 11:30 AM CT",
+  "updatedAt": "2026-12-24T18:59:22.925083-06:00",
+  "updatedHuman": "Thursday, Dec 24, 2026 · 6:59 PM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 4,
   "exceptions": [
@@ -49,14 +49,14 @@
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 20°F (soil 26°F), max gust 33 mph, Stranger Creek 6.6 ft, US AQI 34.",
+      "detail": "48h low 20°F (soil 26°F), max gust 33 mph, Stranger Creek 5.6 ft, US AQI 34.",
       "status": "amber"
     }
   ],
   "signals": {
-    "strangerCreekFt": 6.62,
-    "strangerCreekTonganoxieFt": 11.03,
-    "kansasRiverDeSotoFt": 8.19,
+    "strangerCreekFt": 5.64,
+    "strangerCreekTonganoxieFt": 8.56,
+    "kansasRiverDeSotoFt": 8.09,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -64,8 +64,8 @@
       "label": "Normal",
       "lastAlertAt": "2026-11-16T12:55:14Z"
     },
-    "minAirTemp48hF": 20.3,
-    "minSoilTemp48hF": 25.9,
+    "minAirTemp48hF": 20.5,
+    "minSoilTemp48hF": 26.2,
     "maxWindGust24hMph": 33.3,
     "usAqi": 34,
     "usd449Upcoming72h": [
@@ -77,9 +77,9 @@
     "pathogenWarning": true,
     "pathogenSampleDate": "2026-12-12",
     "cheapestFuel": {
-      "name": "Sunoco",
-      "price": 3.85,
-      "savings15Gal": 2.1
+      "name": "Shell",
+      "price": 2.79,
+      "savings15Gal": 16.8
     },
     "optimalGrocery": {
       "name": "ALDI",
@@ -88,6 +88,6 @@
   },
   "notification": {
     "sent": false,
-    "channels": []
+    "reason": "no_new_alerts"
   }
 }
