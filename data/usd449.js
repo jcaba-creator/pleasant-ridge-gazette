@@ -4,8 +4,8 @@ window.GAZETTE_USD449_DATA = {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 52 Dispatch (Live District Feed)",
-    "dateRange": "Dec 26 – Jan 8, 2027",
-    "asOf": "2026-12-27T00:16:13Z",
+    "dateRange": "Dec 27 – Jan 9, 2027",
+    "asOf": "2026-12-27T17:13:41Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -52,25 +52,6 @@ window.GAZETTE_USD449_DATA = {
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-83093348@parentsquare.com_day_2026-12-26",
-      "title": "No School - Winter Break",
-      "date": "Sat, Dec 26",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093348@parentsquare.com_day_2026-12-27",
       "title": "No School - Winter Break",
@@ -245,26 +226,6 @@ window.GAZETTE_USD449_DATA = {
   ],
   "tier2_gear_deadlines_action": [],
   "tier3_marquee_gatherings": [
-    {
-      "id": "usd449-83093323@parentsquare.com_day_2026-12-26",
-      "title": "KSHSAA Moratorium Non-Practice Dates",
-      "date": "Sat, Dec 26",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Athletics & Gatherings",
-      "badgeType": "blue",
-      "admission": "See District Listing"
-    },
     {
       "id": "usd449-83093323@parentsquare.com_day_2026-12-27",
       "title": "KSHSAA Moratorium Non-Practice Dates",
@@ -471,6 +432,26 @@ window.GAZETTE_USD449_DATA = {
       "id": "usd449-83093415@parentsquare.com",
       "title": "HS Basketball @ McLouth 4:00 PM",
       "date": "Fri, Jan 8",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093417@parentsquare.com",
+      "title": "HS Wrestling @ Rossville",
+      "date": "Sat, Jan 9",
       "startTime": "",
       "endTime": "",
       "time": "See District Calendar",
