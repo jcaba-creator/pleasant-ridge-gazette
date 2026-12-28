@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T11:13:41.998282-06:00",
-  "updatedHuman": "Sunday, Dec 27, 2026 · 11:13 AM CT",
+  "updatedAt": "2026-12-27T18:27:49.773644-06:00",
+  "updatedHuman": "Sunday, Dec 27, 2026 · 6:27 PM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 2,
   "exceptions": [
@@ -33,14 +33,14 @@
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 30°F (soil 28°F), max gust 14 mph, Stranger Creek 4.5 ft, US AQI 48.",
+      "detail": "48h low 30°F (soil 27°F), max gust 14 mph, Stranger Creek 5.2 ft, US AQI 45.",
       "status": "green"
     }
   ],
   "signals": {
-    "strangerCreekFt": 4.55,
-    "strangerCreekTonganoxieFt": 4.21,
-    "kansasRiverDeSotoFt": 7.19,
+    "strangerCreekFt": 5.2,
+    "strangerCreekTonganoxieFt": 4.23,
+    "kansasRiverDeSotoFt": 7.16,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -49,9 +49,9 @@
       "lastAlertAt": "2026-11-16T12:55:14Z"
     },
     "minAirTemp48hF": 30.0,
-    "minSoilTemp48hF": 28.3,
+    "minSoilTemp48hF": 26.7,
     "maxWindGust24hMph": 13.9,
-    "usAqi": 48,
+    "usAqi": 45,
     "usd449Upcoming72h": [
       "Sun, Dec 27: No School - Winter Break",
       "Mon, Dec 28: No School - Winter Break",
@@ -72,6 +72,6 @@
   },
   "notification": {
     "sent": false,
-    "channels": []
+    "reason": "no_new_alerts"
   }
 }
