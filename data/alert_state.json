@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-28T15:17:43.893899-06:00",
+  "updated_at": "2026-12-29T12:27:34.325443-06:00",
   "overall_status": "AMBER",
   "active_ids": [
-    "usd449-72h-2026-12-28",
-    "pathogen-2026-12-12"
+    "nws-dense-fog-advisory",
+    "usd449-72h-2026-12-29",
+    "pathogen-2026-12-19"
   ]
 }

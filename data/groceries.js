@@ -48,7 +48,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright Web Scraper",
-      "lastUpdated": "2026-12-28T21:17:40Z"
+      "lastUpdated": "2026-12-29T18:27:30Z"
     },
     {
       "id": "price_chopper",
@@ -59,7 +59,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Store #61 Native Circular API & Flipp Feed",
-      "lastUpdated": "2026-12-28T21:17:38Z"
+      "lastUpdated": "2026-12-29T18:27:28Z"
     },
     {
       "id": "dillons",
@@ -70,7 +70,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Kroger Calypso SSR Engine (Real-Time Shelf JSON)",
-      "lastUpdated": "2026-12-28T21:17:25Z"
+      "lastUpdated": "2026-12-29T18:27:16Z"
     },
     {
       "id": "walmart",
@@ -81,7 +81,7 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright / Headless Scraper",
-      "lastUpdated": "2026-12-28T21:17:42Z"
+      "lastUpdated": "2026-12-29T18:27:33Z"
     },
     {
       "id": "commissary",
@@ -92,12 +92,12 @@ window.GAZETTE_GROCERY_DATA = {
       "surchargeRate": 0.05,
       "isManual": false,
       "ingestionMode": "DeCA Click2Go API (NCR Freshop native JSON)",
-      "lastUpdated": "2026-12-28T21:17:18Z"
+      "lastUpdated": "2026-12-29T18:27:10Z"
     }
   ],
   "currentBasket": {
     "weekId": "2026-W42",
-    "publishedAt": "2026-12-28T21:17:42Z",
+    "publishedAt": "2026-12-29T18:27:33Z",
     "gasPricePerGal": 2.72,
     "prices": {
       "aldi": {
@@ -137,11 +137,11 @@ window.GAZETTE_GROCERY_DATA = {
       }
     },
     "storeTimestamps": {
-      "commissary": "2026-12-28T21:17:18Z",
-      "dillons": "2026-12-28T21:17:25Z",
-      "price_chopper": "2026-12-28T21:17:38Z",
-      "aldi": "2026-12-28T21:17:40Z",
-      "walmart": "2026-12-28T21:17:42Z"
+      "commissary": "2026-12-29T18:27:10Z",
+      "dillons": "2026-12-29T18:27:16Z",
+      "price_chopper": "2026-12-29T18:27:28Z",
+      "aldi": "2026-12-29T18:27:30Z",
+      "walmart": "2026-12-29T18:27:33Z"
     }
   }
 };
