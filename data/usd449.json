@@ -3,8 +3,8 @@
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 53 Dispatch (Live District Feed)",
-    "dateRange": "Dec 29 – Jan 11, 2027",
-    "asOf": "2026-12-30T01:44:46Z",
+    "dateRange": "Dec 30 – Jan 12, 2027",
+    "asOf": "2026-12-30T18:12:37Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -51,25 +51,6 @@
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-83093348@parentsquare.com_day_2026-12-29",
-      "title": "No School - Winter Break",
-      "date": "Tue, Dec 29",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093348@parentsquare.com_day_2026-12-30",
       "title": "No School - Winter Break",
@@ -422,6 +403,26 @@
       ],
       "grades": [],
       "gradesLabel": "6–8, 9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093457@parentsquare.com",
+      "title": "HS Basketball vs ACCHS 4:00 PM",
+      "date": "Tue, Jan 12",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
       "location": "USD 449 / Easton Campus",
       "description": "Official USD 449 district calendar event (High School).",
       "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
