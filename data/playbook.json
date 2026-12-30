@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T12:27:34.325443-06:00",
-  "updatedHuman": "Tuesday, Dec 29, 2026 · 12:27 PM CT",
+  "updatedAt": "2026-12-29T19:44:46.230217-06:00",
+  "updatedHuman": "Tuesday, Dec 29, 2026 · 7:44 PM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 3,
   "exceptions": [
@@ -41,14 +41,14 @@
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 30°F (soil 26°F), max gust 15 mph, Stranger Creek 0.0 ft, US AQI 43.",
+      "detail": "48h low 30°F (soil 26°F), max gust 18 mph, Stranger Creek 3.9 ft, US AQI 47.",
       "status": "green"
     }
   ],
   "signals": {
-    "strangerCreekFt": null,
-    "strangerCreekTonganoxieFt": null,
-    "kansasRiverDeSotoFt": null,
+    "strangerCreekFt": 3.94,
+    "strangerCreekTonganoxieFt": 3.96,
+    "kansasRiverDeSotoFt": 7.22,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -58,8 +58,8 @@
     },
     "minAirTemp48hF": 29.7,
     "minSoilTemp48hF": 26.5,
-    "maxWindGust24hMph": 15.0,
-    "usAqi": 43,
+    "maxWindGust24hMph": 17.9,
+    "usAqi": 47,
     "usd449Upcoming72h": [
       "Tue, Dec 29: No School - Winter Break",
       "Wed, Dec 30: No School - Winter Break",
@@ -69,9 +69,9 @@
     "pathogenWarning": true,
     "pathogenSampleDate": "2026-12-19",
     "cheapestFuel": {
-      "name": "Sunoco",
-      "price": 3.85,
-      "savings15Gal": 2.1
+      "name": "Murphy USA (Walmart)",
+      "price": 2.69,
+      "savings15Gal": 18.3
     },
     "optimalGrocery": {
       "name": "ALDI",
@@ -80,6 +80,6 @@
   },
   "notification": {
     "sent": false,
-    "channels": []
+    "reason": "no_new_alerts"
   }
 }
