@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T12:12:37.450140-06:00",
-  "updatedHuman": "Wednesday, Dec 30, 2026 · 12:12 PM CT",
+  "updatedAt": "2026-12-30T19:27:52.365979-06:00",
+  "updatedHuman": "Wednesday, Dec 30, 2026 · 7:27 PM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 3,
   "exceptions": [
@@ -8,7 +8,7 @@
       "id": "wind-burn-amber",
       "severity": "AMBER",
       "category": "Burn & Property",
-      "title": "High Wind Gusts (27 mph)",
+      "title": "High Wind Gusts (25 mph)",
       "summary": "Hold brush burns and outdoor spraying over the next 24 hours.",
       "zone": "Zone 3: PM Shift"
     },
@@ -41,14 +41,14 @@
       "id": "play-homestead-freeze",
       "zone": "Zone 1: AM Shift",
       "title": "Homestead Freeze & Soil Check",
-      "detail": "48h low 31°F (soil 30°F), max gust 27 mph, Stranger Creek 3.8 ft, US AQI 54.",
+      "detail": "48h low 31°F (soil 30°F), max gust 25 mph, Stranger Creek 3.7 ft, US AQI 55.",
       "status": "green"
     }
   ],
   "signals": {
-    "strangerCreekFt": 3.76,
-    "strangerCreekTonganoxieFt": 3.74,
-    "kansasRiverDeSotoFt": 7.14,
+    "strangerCreekFt": 3.7,
+    "strangerCreekTonganoxieFt": 3.66,
+    "kansasRiverDeSotoFt": 7.17,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -57,9 +57,9 @@
       "lastAlertAt": "2026-11-16T12:55:14Z"
     },
     "minAirTemp48hF": 31.2,
-    "minSoilTemp48hF": 30.4,
-    "maxWindGust24hMph": 26.8,
-    "usAqi": 54,
+    "minSoilTemp48hF": 29.8,
+    "maxWindGust24hMph": 25.3,
+    "usAqi": 55,
     "usd449Upcoming72h": [
       "Wed, Dec 30: No School - Winter Break",
       "Thu, Dec 31: No School - Winter Break",
@@ -69,9 +69,9 @@
     "pathogenWarning": true,
     "pathogenSampleDate": "2026-12-19",
     "cheapestFuel": {
-      "name": "Murphy USA (Walmart)",
-      "price": 2.66,
-      "savings15Gal": 18.75
+      "name": "Sunoco",
+      "price": 3.85,
+      "savings15Gal": 2.1
     },
     "optimalGrocery": {
       "name": "ALDI",
@@ -80,6 +80,6 @@
   },
   "notification": {
     "sent": false,
-    "channels": []
+    "reason": "no_new_alerts"
   }
 }
