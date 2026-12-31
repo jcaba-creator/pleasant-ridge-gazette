@@ -4,8 +4,8 @@ window.GAZETTE_USD449_DATA = {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 53 Dispatch (Live District Feed)",
-    "dateRange": "Dec 30 – Jan 12, 2027",
-    "asOf": "2026-12-31T01:27:52Z",
+    "dateRange": "Dec 31 – Jan 13, 2027",
+    "asOf": "2026-12-31T18:20:59Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -52,25 +52,6 @@ window.GAZETTE_USD449_DATA = {
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-83093348@parentsquare.com_day_2026-12-30",
-      "title": "No School - Winter Break",
-      "date": "Wed, Dec 30",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093348@parentsquare.com_day_2026-12-31",
       "title": "No School - Winter Break",
@@ -167,7 +148,27 @@ window.GAZETTE_USD449_DATA = {
       "badgeType": "amber"
     }
   ],
-  "tier2_gear_deadlines_action": [],
+  "tier2_gear_deadlines_action": [
+    {
+      "id": "usd449-83093462@parentsquare.com",
+      "title": "BOE Meeting 6 PM",
+      "date": "Wed, Jan 13",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Parent / Student Info",
+      "badgeType": "green"
+    }
+  ],
   "tier3_marquee_gatherings": [
     {
       "id": "usd449-83093354@parentsquare.com",
