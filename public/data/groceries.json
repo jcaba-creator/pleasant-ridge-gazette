@@ -47,7 +47,7 @@
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright Web Scraper",
-      "lastUpdated": "2026-12-31T18:20:55Z"
+      "lastUpdated": "2027-01-01T01:45:38Z"
     },
     {
       "id": "price_chopper",
@@ -58,7 +58,7 @@
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Store #61 Native Circular API & Flipp Feed",
-      "lastUpdated": "2026-12-31T18:20:54Z"
+      "lastUpdated": "2027-01-01T01:45:36Z"
     },
     {
       "id": "dillons",
@@ -69,7 +69,7 @@
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Kroger Calypso SSR Engine (Real-Time Shelf JSON)",
-      "lastUpdated": "2026-12-31T18:20:42Z"
+      "lastUpdated": "2027-01-01T01:45:24Z"
     },
     {
       "id": "walmart",
@@ -80,7 +80,7 @@
       "surchargeRate": 0.0,
       "isManual": false,
       "ingestionMode": "Playwright / Headless Scraper",
-      "lastUpdated": "2026-12-31T18:20:57Z"
+      "lastUpdated": "2027-01-01T01:45:41Z"
     },
     {
       "id": "commissary",
@@ -91,12 +91,12 @@
       "surchargeRate": 0.05,
       "isManual": false,
       "ingestionMode": "DeCA Click2Go API (NCR Freshop native JSON)",
-      "lastUpdated": "2026-12-31T18:20:35Z"
+      "lastUpdated": "2027-01-01T01:45:19Z"
     }
   ],
   "currentBasket": {
     "weekId": "2026-W42",
-    "publishedAt": "2026-12-31T18:20:57Z",
+    "publishedAt": "2027-01-01T01:45:41Z",
     "gasPricePerGal": 2.72,
     "prices": {
       "aldi": {
@@ -136,11 +136,11 @@
       }
     },
     "storeTimestamps": {
-      "commissary": "2026-12-31T18:20:35Z",
-      "dillons": "2026-12-31T18:20:42Z",
-      "price_chopper": "2026-12-31T18:20:54Z",
-      "aldi": "2026-12-31T18:20:55Z",
-      "walmart": "2026-12-31T18:20:57Z"
+      "commissary": "2027-01-01T01:45:19Z",
+      "dillons": "2027-01-01T01:45:24Z",
+      "price_chopper": "2027-01-01T01:45:36Z",
+      "aldi": "2027-01-01T01:45:38Z",
+      "walmart": "2027-01-01T01:45:41Z"
     }
   }
 }
