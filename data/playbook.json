@@ -1,23 +1,15 @@
 {
-  "updatedAt": "2026-12-31T19:45:42.369348-06:00",
-  "updatedHuman": "Thursday, Dec 31, 2026 · 7:45 PM CT",
+  "updatedAt": "2027-01-01T12:41:04.647857-06:00",
+  "updatedHuman": "Friday, Jan 1, 2027 · 12:41 PM CT",
   "overallStatus": "AMBER",
-  "exceptionCount": 3,
+  "exceptionCount": 2,
   "exceptions": [
     {
-      "id": "wind-burn-amber",
-      "severity": "AMBER",
-      "category": "Burn & Property",
-      "title": "High Wind Gusts (27 mph)",
-      "summary": "Hold brush burns and outdoor spraying over the next 24 hours.",
-      "zone": "Zone 3: PM Shift"
-    },
-    {
-      "id": "usd449-72h-2026-12-31",
+      "id": "usd449-72h-2027-01-01",
       "severity": "AMBER",
       "category": "USD 449 Schedule",
       "title": "4 School Schedule Shift(s) in Next 72h",
-      "summary": "No School - Winter Break (Thu, Dec 31); No School - Winter Break (Fri, Jan 1); No School - Winter Break (Sat, Jan 2)",
+      "summary": "No School - Winter Break (Fri, Jan 1); No School - Winter Break (Sat, Jan 2); No School - Winter Break (Sun, Jan 3)",
       "zone": "Zone 2: W2 Office / Family Logistics"
     },
     {
@@ -34,14 +26,14 @@
       "id": "play-school-prep",
       "zone": "Zone 2: W2 Office",
       "title": "72-Hour School Schedule Shift",
-      "detail": "Adjust pickup/childcare coverage for: No School - Winter Break (Thu, Dec 31); No School - Winter Break (Fri, Jan 1); No School - Winter Break (Sat, Jan 2).",
+      "detail": "Adjust pickup/childcare coverage for: No School - Winter Break (Fri, Jan 1); No School - Winter Break (Sat, Jan 2); No School - Winter Break (Sun, Jan 3).",
       "status": "amber"
     }
   ],
   "signals": {
-    "strangerCreekFt": 3.57,
-    "strangerCreekTonganoxieFt": 3.5,
-    "kansasRiverDeSotoFt": 7.13,
+    "strangerCreekFt": 3.48,
+    "strangerCreekTonganoxieFt": 3.42,
+    "kansasRiverDeSotoFt": 7.08,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -49,22 +41,22 @@
       "label": "Normal",
       "lastAlertAt": "2026-11-16T12:55:14Z"
     },
-    "minAirTemp48hF": 36.4,
+    "minAirTemp48hF": 36.5,
     "minSoilTemp48hF": 32.2,
-    "maxWindGust24hMph": 26.8,
-    "usAqi": 26,
+    "maxWindGust24hMph": 12.3,
+    "usAqi": 59,
     "usd449Upcoming72h": [
-      "Thu, Dec 31: No School - Winter Break",
       "Fri, Jan 1: No School - Winter Break",
       "Sat, Jan 2: No School - Winter Break",
-      "Sun, Jan 3: No School - Winter Break"
+      "Sun, Jan 3: No School - Winter Break",
+      "Mon, Jan 4: No School - Winter Break"
     ],
     "pathogenWarning": true,
     "pathogenSampleDate": "2026-12-19",
     "cheapestFuel": {
-      "name": "Sunoco",
-      "price": 3.85,
-      "savings15Gal": 2.1
+      "name": "AAFES Express",
+      "price": 2.59,
+      "savings15Gal": 19.8
     },
     "optimalGrocery": {
       "name": "ALDI",
@@ -73,6 +65,6 @@
   },
   "notification": {
     "sent": false,
-    "reason": "no_new_alerts"
+    "channels": []
   }
 }

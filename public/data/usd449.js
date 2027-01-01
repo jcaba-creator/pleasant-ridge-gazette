@@ -4,8 +4,8 @@ window.GAZETTE_USD449_DATA = {
     "district": "USD 449 Easton / Pleasant Ridge",
     "campus": "Easton Footprint (32502 Easton Rd, Easton, KS 66020)",
     "edition": "Vol. II · Week 53 Dispatch (Live District Feed)",
-    "dateRange": "Dec 31 – Jan 13, 2027",
-    "asOf": "2027-01-01T01:45:42Z",
+    "dateRange": "Jan 1 – Jan 14, 2027",
+    "asOf": "2027-01-01T18:41:04Z",
     "source": "https://www.easton449.org/page/page_calendar?calID=133491",
     "buildings": [
       {
@@ -52,25 +52,6 @@ window.GAZETTE_USD449_DATA = {
     }
   },
   "tier1_schedule_disruptions": [
-    {
-      "id": "usd449-83093348@parentsquare.com_day_2026-12-31",
-      "title": "No School - Winter Break",
-      "date": "Thu, Dec 31",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Schedule / Calendar",
-      "badgeType": "amber"
-    },
     {
       "id": "usd449-83093348@parentsquare.com_day_2027-01-01",
       "title": "No School - Winter Break",
@@ -170,26 +151,6 @@ window.GAZETTE_USD449_DATA = {
     }
   ],
   "tier3_marquee_gatherings": [
-    {
-      "id": "usd449-83093354@parentsquare.com",
-      "title": "New Year's Eve",
-      "date": "Thu, Dec 31",
-      "startTime": "",
-      "endTime": "",
-      "time": "See District Calendar",
-      "scope": [
-        "prhs"
-      ],
-      "grades": [],
-      "gradesLabel": "9–12",
-      "location": "USD 449 / Easton Campus",
-      "description": "Official USD 449 district calendar event (High School).",
-      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
-      "actionLabel": "District Calendar",
-      "badge": "Athletics & Gatherings",
-      "badgeType": "blue",
-      "admission": "See District Listing"
-    },
     {
       "id": "usd449-83093360@parentsquare.com",
       "title": "New Year's Day",
@@ -417,6 +378,67 @@ window.GAZETTE_USD449_DATA = {
       "id": "usd449-83093457@parentsquare.com",
       "title": "HS Basketball vs ACCHS 4:00 PM",
       "date": "Tue, Jan 12",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093480@parentsquare.com",
+      "title": "HS Basketball @ Troy 4:00 PM",
+      "date": "Thu, Jan 14",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-83093474@parentsquare.com",
+      "title": "MS Boys Basketball vs JCN 4:30 PM",
+      "date": "Thu, Jan 14",
+      "startTime": "",
+      "endTime": "",
+      "time": "See District Calendar",
+      "scope": [
+        "prms",
+        "prhs"
+      ],
+      "grades": [],
+      "gradesLabel": "6–8, 9–12",
+      "location": "USD 449 / Easton Campus",
+      "description": "Official USD 449 district calendar event (High School).",
+      "actionUrl": "https://www.easton449.org/page/page_calendar?calID=133491",
+      "actionLabel": "District Calendar",
+      "badge": "Athletics & Gatherings",
+      "badgeType": "blue",
+      "admission": "See District Listing"
+    },
+    {
+      "id": "usd449-87542433@parentsquare.com",
+      "title": "Scholars bowl at Home 4:00 PM",
+      "date": "Thu, Jan 14",
       "startTime": "",
       "endTime": "",
       "time": "See District Calendar",
