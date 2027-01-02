@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T12:41:04.647857-06:00",
-  "updatedHuman": "Friday, Jan 1, 2027 · 12:41 PM CT",
+  "updatedAt": "2027-01-01T19:46:45.570289-06:00",
+  "updatedHuman": "Friday, Jan 1, 2027 · 7:46 PM CT",
   "overallStatus": "AMBER",
   "exceptionCount": 2,
   "exceptions": [
@@ -31,9 +31,9 @@
     }
   ],
   "signals": {
-    "strangerCreekFt": 3.48,
-    "strangerCreekTonganoxieFt": 3.42,
-    "kansasRiverDeSotoFt": 7.08,
+    "strangerCreekFt": 3.46,
+    "strangerCreekTonganoxieFt": 3.38,
+    "kansasRiverDeSotoFt": 7.02,
     "spcConvective": "None",
     "spcFireWeather": "None",
     "powerStatus": {
@@ -43,8 +43,8 @@
     },
     "minAirTemp48hF": 36.5,
     "minSoilTemp48hF": 32.2,
-    "maxWindGust24hMph": 12.3,
-    "usAqi": 59,
+    "maxWindGust24hMph": 17.7,
+    "usAqi": 63,
     "usd449Upcoming72h": [
       "Fri, Jan 1: No School - Winter Break",
       "Sat, Jan 2: No School - Winter Break",
@@ -54,9 +54,9 @@
     "pathogenWarning": true,
     "pathogenSampleDate": "2026-12-19",
     "cheapestFuel": {
-      "name": "AAFES Express",
-      "price": 2.59,
-      "savings15Gal": 19.8
+      "name": "Sunoco",
+      "price": 3.85,
+      "savings15Gal": 2.1
     },
     "optimalGrocery": {
       "name": "ALDI",
@@ -65,6 +65,6 @@
   },
   "notification": {
     "sent": false,
-    "channels": []
+    "reason": "no_new_alerts"
   }
 }
